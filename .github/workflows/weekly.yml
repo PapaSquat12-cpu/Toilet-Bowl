@@ -1,0 +1,56 @@
+name: Weekly Team of the Week & Forecast Refresh
+
+on:
+  schedule:
+    - cron: "0 13 * * 1" # Mondays 8:00 AM EST / 9:00 AM EDT
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages-build"
+  cancel-in-progress: true
+
+jobs:
+  weekly-update-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+      - name: Install Python pipeline dependencies
+        run: pip install -r pipeline/requirements.txt
+      - name: Refresh full weekly report, Team of the Week, Forecast (10k sims) & History
+        run: python3 pipeline/build_site_data.py --mode weekly --sims 10000
+      - name: Commit updated weekly snapshots
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data pipeline/state pipeline/two_way_contracts.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: weekly league forecast, awards & TOTW refresh ($(date -u +%Y-%m-%d))"
+            git pull --rebase
+            git push
+          fi
+      - name: Install JS dependencies & build static site
+        run: npm ci && npm run build
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
