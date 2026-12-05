@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-05T08:36:44-05:00",
+  "asof_et": "2026-12-05T11:52:33-05:00",
   "asof_date": "2026-12-05",
   "season_monday": "2026-10-19",
   "current_week": 7,
@@ -1299,29 +1299,6 @@
           "dynasty_value": 19.01
         },
         {
-          "id": "2492",
-          "name": "Dominick Barlow",
-          "positions": [
-            "C",
-            "PF"
-          ],
-          "nba_team": "PHI",
-          "age": 23,
-          "storage": "active",
-          "injury_status": null,
-          "mu": 14.74,
-          "sigma": 9.18,
-          "mu_unc": 2.0,
-          "play_prob": 0.404,
-          "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
-          },
-          "dynasty_value": 17.13
-        },
-        {
           "id": "1433",
           "name": "Kevin Durant",
           "positions": [
@@ -1343,6 +1320,29 @@
             "kind": "no current Out tag"
           },
           "dynasty_value": 16.22
+        },
+        {
+          "id": "2582",
+          "name": "Taylor Hendricks",
+          "positions": [
+            "C",
+            "PF"
+          ],
+          "nba_team": "MEM",
+          "age": 23,
+          "storage": "active",
+          "injury_status": null,
+          "mu": 12.13,
+          "sigma": 9.65,
+          "mu_unc": 1.76,
+          "play_prob": 0.771,
+          "inj": {
+            "low": 0,
+            "mode": 0,
+            "high": 0,
+            "kind": "no current Out tag"
+          },
+          "dynasty_value": 14.65
         },
         {
           "id": "1362",
@@ -1921,9 +1921,9 @@
           "mu_unc": 2.15,
           "play_prob": 0.742,
           "inj": {
-            "low": 2,
-            "mode": 3,
-            "high": 7,
+            "low": 6,
+            "mode": 7,
+            "high": 13,
             "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 30.82
@@ -5128,16 +5128,16 @@
           "nba_team": "SAS",
           "age": 34,
           "storage": "reserve",
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "mu": 21.89,
           "sigma": 9.5,
           "mu_unc": 2.45,
           "play_prob": 0.3,
           "inj": {
-            "low": 7,
-            "mode": 8,
-            "high": 15,
-            "kind": "ESPN estimate / next opportunity"
+            "low": 0,
+            "mode": 0,
+            "high": 6,
+            "kind": "day-to-day"
           },
           "dynasty_value": 14.07
         },
