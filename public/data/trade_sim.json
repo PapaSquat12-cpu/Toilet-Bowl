@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-07T09:39:54-05:00",
+  "asof_et": "2026-12-07T16:29:45-05:00",
   "asof_date": "2026-12-07",
   "season_monday": "2026-10-19",
   "current_week": 8,
@@ -145,7 +145,7 @@
           ],
           "nba_team": "TOR",
           "age": 26,
-          "storage": "reserve",
+          "storage": "active",
           "injury_status": "GTD",
           "mu": 27.23,
           "sigma": 8.56,
@@ -456,30 +456,6 @@
             "kind": "no current Out tag"
           },
           "dynasty_value": 13.14
-        },
-        {
-          "id": "2482",
-          "name": "Ousmane Dieng",
-          "positions": [
-            "PF",
-            "SF",
-            "SG"
-          ],
-          "nba_team": "MIL",
-          "age": 23,
-          "storage": "active",
-          "injury_status": null,
-          "mu": 10.26,
-          "sigma": 10.08,
-          "mu_unc": 1.87,
-          "play_prob": 0.616,
-          "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
-          },
-          "dynasty_value": 11.98
         }
       ],
       "picks": [
@@ -573,7 +549,7 @@
           "nba_team": "DEN",
           "age": 29,
           "storage": "active",
-          "injury_status": null,
+          "injury_status": "DTD",
           "mu": 35.19,
           "sigma": 11.8,
           "mu_unc": 2.0,
@@ -581,8 +557,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
+            "high": 6,
+            "kind": "day-to-day"
           },
           "dynasty_value": 35.59
         },
@@ -641,16 +617,16 @@
           "nba_team": "CLE",
           "age": 25,
           "storage": "reserve",
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "mu": 29.43,
           "sigma": 10.9,
           "mu_unc": 2.1,
-          "play_prob": 0.657,
+          "play_prob": 0.594,
           "inj": {
             "low": 0,
-            "mode": 3,
-            "high": 7,
-            "kind": "reported duration range"
+            "mode": 0,
+            "high": 6,
+            "kind": "day-to-day"
           },
           "dynasty_value": 31.85
         },
@@ -846,16 +822,16 @@
           "nba_team": "CHI",
           "age": 33,
           "storage": "active",
-          "injury_status": "GTD",
+          "injury_status": "Out",
           "mu": 24.77,
           "sigma": 10.0,
           "mu_unc": 1.89,
           "play_prob": 0.648,
           "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "low": 2,
+            "mode": 3,
+            "high": 7,
+            "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 18.52
         },
@@ -2481,16 +2457,16 @@
           "nba_team": "MIN",
           "age": 25,
           "storage": "active",
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "mu": 26.2,
           "sigma": 11.35,
           "mu_unc": 1.95,
-          "play_prob": 0.839,
+          "play_prob": 0.812,
           "inj": {
-            "low": 2,
-            "mode": 3,
-            "high": 7,
-            "kind": "ESPN estimate / next opportunity"
+            "low": 0,
+            "mode": 0,
+            "high": 6,
+            "kind": "day-to-day"
           },
           "dynasty_value": 27.84
         },
@@ -2644,7 +2620,7 @@
           "nba_team": "BKN",
           "age": 20,
           "storage": "active",
-          "injury_status": "GTD",
+          "injury_status": null,
           "mu": 13.17,
           "sigma": 9.67,
           "mu_unc": 1.86,
@@ -2652,8 +2628,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "high": 0,
+            "kind": "no current Out tag"
           },
           "dynasty_value": 15.84
         },
@@ -2672,12 +2648,12 @@
           "mu_unc": 2.92,
           "play_prob": 0.3,
           "inj": {
-            "low": 6,
-            "mode": 7,
-            "high": 13,
-            "kind": "ESPN estimate / next opportunity"
+            "low": 14,
+            "mode": 21,
+            "high": 35,
+            "kind": "reported re-evaluation, not return"
           },
-          "dynasty_value": 15.6
+          "dynasty_value": 14.85
         },
         {
           "id": "4742",
@@ -2771,29 +2747,6 @@
           "dynasty_value": 11.04
         },
         {
-          "id": "1128",
-          "name": "Bradley Beal",
-          "positions": [
-            "SF",
-            "SG"
-          ],
-          "nba_team": "LAC",
-          "age": 33,
-          "storage": "reserve",
-          "injury_status": "Out",
-          "mu": 11.59,
-          "sigma": 11.75,
-          "mu_unc": 3.92,
-          "play_prob": 0.67,
-          "inj": {
-            "low": 2,
-            "mode": 3,
-            "high": 7,
-            "kind": "ESPN estimate / next opportunity"
-          },
-          "dynasty_value": 5.78
-        },
-        {
           "id": "1178",
           "name": "Brook Lopez",
           "positions": [
@@ -2814,6 +2767,29 @@
             "kind": "no current Out tag"
           },
           "dynasty_value": 5.39
+        },
+        {
+          "id": "1128",
+          "name": "Bradley Beal",
+          "positions": [
+            "SF",
+            "SG"
+          ],
+          "nba_team": "LAC",
+          "age": 33,
+          "storage": "reserve",
+          "injury_status": "Out",
+          "mu": 11.59,
+          "sigma": 11.75,
+          "mu_unc": 3.92,
+          "play_prob": 0.67,
+          "inj": {
+            "low": 23,
+            "mode": 24,
+            "high": 39,
+            "kind": "ESPN estimate / next opportunity"
+          },
+          "dynasty_value": 4.92
         }
       ],
       "picks": [
@@ -4143,6 +4119,29 @@
           "dynasty_value": 17.37
         },
         {
+          "id": "2012",
+          "name": "Jordan Poole",
+          "positions": [
+            "PG",
+            "SG"
+          ],
+          "nba_team": "NOP",
+          "age": 27,
+          "storage": "active",
+          "injury_status": null,
+          "mu": 15.4,
+          "sigma": 11.32,
+          "mu_unc": 2.0,
+          "play_prob": 0.75,
+          "inj": {
+            "low": 0,
+            "mode": 0,
+            "high": 0,
+            "kind": "no current Out tag"
+          },
+          "dynasty_value": 17.03
+        },
+        {
           "id": "2716",
           "name": "Terrence Shannon Jr.",
           "positions": [
@@ -4165,29 +4164,6 @@
             "kind": "no current Out tag"
           },
           "dynasty_value": 14.24
-        },
-        {
-          "id": "2139",
-          "name": "Sam Merrill",
-          "positions": [
-            "SF",
-            "SG"
-          ],
-          "nba_team": "CLE",
-          "age": 30,
-          "storage": "active",
-          "injury_status": null,
-          "mu": 14.65,
-          "sigma": 8.57,
-          "mu_unc": 1.51,
-          "play_prob": 0.719,
-          "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
-          },
-          "dynasty_value": 13.2
         }
       ],
       "picks": [
