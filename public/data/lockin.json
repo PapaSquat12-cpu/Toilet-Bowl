@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-08T11:09:21-05:00",
+  "asof_et": "2026-12-08T15:05:50-05:00",
   "current_week": 8,
   "week_start": "2026-12-07",
   "week_end": "2026-12-13",
@@ -1916,7 +1916,7 @@
           "locked": null,
           "mu": 23.11,
           "sigma": 10.54,
-          "play_prob": 0.75,
+          "play_prob": 0.3,
           "season_n": 4,
           "season_avg": 15.59,
           "season_best": 32.2,
@@ -1931,7 +1931,7 @@
               "opp": "LAL",
               "home": false,
               "b2b": false,
-              "play_prob": 0.03
+              "play_prob": 0.0
             },
             {
               "date_et": "2026-12-12",
@@ -1940,13 +1940,13 @@
               "opp": "DEN",
               "home": true,
               "b2b": false,
-              "play_prob": 0.12
+              "play_prob": 0.0
             }
           ],
-          "dp_ev_remaining": 3.44,
-          "lock_threshold_next": 2.83,
+          "dp_ev_remaining": 0.0,
+          "lock_threshold_next": 0.0,
           "dp_thresholds": [
-            2.83,
+            0.0,
             0.0
           ]
         }
@@ -6865,8 +6865,8 @@
       "roster_id": 7,
       "team_name": "Oui Oui Buckets",
       "owner": "Dawniscoming",
-      "optimal_proj_total": 296.69,
-      "weakest_starter_val": 22.1,
+      "optimal_proj_total": 296.21,
+      "weakest_starter_val": 21.62,
       "optimal_lineup": [
         {
           "slot": "PG",
@@ -6897,13 +6897,14 @@
         },
         {
           "slot": "G",
-          "id": "2090",
-          "name": "Ty Jerome",
+          "id": "2145",
+          "name": "Tre Jones",
           "positions": [
             "PG",
+            "SF",
             "SG"
           ],
-          "value": 22.1,
+          "value": 25.35,
           "age": null,
           "confidence": "unknown",
           "injury_status": null,
@@ -6925,13 +6926,14 @@
         },
         {
           "slot": "PF",
-          "id": "2445",
-          "name": "Jabari Smith Jr.",
+          "id": "2494",
+          "name": "Julian Champagnie",
           "positions": [
-            "C",
-            "PF"
+            "PF",
+            "SF",
+            "SG"
           ],
-          "value": 26.93,
+          "value": 21.62,
           "age": null,
           "confidence": "unknown",
           "injury_status": null,
@@ -6954,12 +6956,13 @@
         },
         {
           "slot": "C",
-          "id": "2441",
-          "name": "Walker Kessler",
+          "id": "2445",
+          "name": "Jabari Smith Jr.",
           "positions": [
-            "C"
+            "C",
+            "PF"
           ],
-          "value": 25.31,
+          "value": 26.93,
           "age": null,
           "confidence": "unknown",
           "injury_status": null,
@@ -6980,14 +6983,12 @@
         },
         {
           "slot": "UTIL",
-          "id": "2145",
-          "name": "Tre Jones",
+          "id": "2441",
+          "name": "Walker Kessler",
           "positions": [
-            "PG",
-            "SF",
-            "SG"
+            "C"
           ],
-          "value": 25.35,
+          "value": 25.31,
           "age": null,
           "confidence": "unknown",
           "injury_status": null,
@@ -7395,55 +7396,6 @@
           ]
         },
         {
-          "id": "2090",
-          "name": "Ty Jerome",
-          "positions": [
-            "PG",
-            "SG"
-          ],
-          "nba_team": "MEM",
-          "age": 29,
-          "storage": "active",
-          "injury_status": "GTD",
-          "current_slot": "BN",
-          "locked": null,
-          "mu": 26.58,
-          "sigma": 11.19,
-          "play_prob": 0.79,
-          "season_n": 19,
-          "season_avg": 27.85,
-          "season_best": 59.7,
-          "played_games": [],
-          "latest_final_fp": null,
-          "live_fp": null,
-          "remaining_games": [
-            {
-              "date_et": "2026-12-08",
-              "day_label": "Tue Dec 8",
-              "time_et": "9:30 PM ET",
-              "opp": "SAS",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.57
-            },
-            {
-              "date_et": "2026-12-12",
-              "day_label": "Sat Dec 12",
-              "time_et": "5:00 PM ET",
-              "opp": "MIL",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.57
-            }
-          ],
-          "dp_ev_remaining": 22.1,
-          "lock_threshold_next": 15.36,
-          "dp_thresholds": [
-            15.36,
-            0.0
-          ]
-        },
-        {
           "id": "2494",
           "name": "Julian Champagnie",
           "positions": [
@@ -7791,6 +7743,55 @@
           "lock_threshold_next": 9.18,
           "dp_thresholds": [
             9.18,
+            0.0
+          ]
+        },
+        {
+          "id": "2090",
+          "name": "Ty Jerome",
+          "positions": [
+            "PG",
+            "SG"
+          ],
+          "nba_team": "MEM",
+          "age": 29,
+          "storage": "active",
+          "injury_status": "Out",
+          "current_slot": "BN",
+          "locked": null,
+          "mu": 26.58,
+          "sigma": 11.19,
+          "play_prob": 0.79,
+          "season_n": 19,
+          "season_avg": 27.85,
+          "season_best": 59.7,
+          "played_games": [],
+          "latest_final_fp": null,
+          "live_fp": null,
+          "remaining_games": [
+            {
+              "date_et": "2026-12-08",
+              "day_label": "Tue Dec 8",
+              "time_et": "9:30 PM ET",
+              "opp": "SAS",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.0
+            },
+            {
+              "date_et": "2026-12-12",
+              "day_label": "Sat Dec 12",
+              "time_et": "5:00 PM ET",
+              "opp": "MIL",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.43
+            }
+          ],
+          "dp_ev_remaining": 11.73,
+          "lock_threshold_next": 11.73,
+          "dp_thresholds": [
+            11.73,
             0.0
           ]
         },
@@ -10551,55 +10552,6 @@
           ]
         },
         {
-          "id": "1752",
-          "name": "Lauri Markkanen",
-          "positions": [
-            "PF",
-            "SF"
-          ],
-          "nba_team": "UTA",
-          "age": 29,
-          "storage": "active",
-          "injury_status": "Out",
-          "current_slot": "BN",
-          "locked": null,
-          "mu": 30.13,
-          "sigma": 12.29,
-          "play_prob": 0.71,
-          "season_n": 8,
-          "season_avg": 24.25,
-          "season_best": 33.7,
-          "played_games": [],
-          "latest_final_fp": null,
-          "live_fp": null,
-          "remaining_games": [
-            {
-              "date_et": "2026-12-10",
-              "day_label": "Thu Dec 10",
-              "time_et": "10:00 PM ET",
-              "opp": "LAL",
-              "home": false,
-              "b2b": false,
-              "play_prob": 0.0
-            },
-            {
-              "date_et": "2026-12-12",
-              "day_label": "Sat Dec 12",
-              "time_et": "9:30 PM ET",
-              "opp": "DEN",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.0
-            }
-          ],
-          "dp_ev_remaining": 0.15,
-          "lock_threshold_next": 0.15,
-          "dp_thresholds": [
-            0.15,
-            0.0
-          ]
-        },
-        {
           "id": "1450",
           "name": "CJ McCollum",
           "positions": [
@@ -10637,6 +10589,55 @@
               "time_et": "10:00 PM ET",
               "opp": "POR",
               "home": false,
+              "b2b": false,
+              "play_prob": 0.0
+            }
+          ],
+          "dp_ev_remaining": 0.0,
+          "lock_threshold_next": 0.0,
+          "dp_thresholds": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "1752",
+          "name": "Lauri Markkanen",
+          "positions": [
+            "PF",
+            "SF"
+          ],
+          "nba_team": "UTA",
+          "age": 29,
+          "storage": "active",
+          "injury_status": "Out",
+          "current_slot": "BN",
+          "locked": null,
+          "mu": 30.13,
+          "sigma": 12.29,
+          "play_prob": 0.45,
+          "season_n": 8,
+          "season_avg": 24.25,
+          "season_best": 33.7,
+          "played_games": [],
+          "latest_final_fp": null,
+          "live_fp": null,
+          "remaining_games": [
+            {
+              "date_et": "2026-12-10",
+              "day_label": "Thu Dec 10",
+              "time_et": "10:00 PM ET",
+              "opp": "LAL",
+              "home": false,
+              "b2b": false,
+              "play_prob": 0.0
+            },
+            {
+              "date_et": "2026-12-12",
+              "day_label": "Sat Dec 12",
+              "time_et": "9:30 PM ET",
+              "opp": "DEN",
+              "home": true,
               "b2b": false,
               "play_prob": 0.0
             }

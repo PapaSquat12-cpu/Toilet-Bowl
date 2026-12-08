@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-08T11:09:21-05:00",
+  "asof_et": "2026-12-08T15:05:50-05:00",
   "asof_date": "2026-12-08",
   "season_monday": "2026-10-19",
   "current_week": 8,
@@ -206,29 +206,6 @@
           "dynasty_value": 26.14
         },
         {
-          "id": "1924",
-          "name": "Jaren Jackson Jr.",
-          "positions": [
-            "C",
-            "PF"
-          ],
-          "nba_team": "UTA",
-          "age": 27,
-          "storage": "reserve",
-          "injury_status": "Out",
-          "mu": 23.11,
-          "sigma": 10.28,
-          "mu_unc": 2.36,
-          "play_prob": 0.746,
-          "inj": {
-            "low": 0,
-            "mode": 7,
-            "high": 14,
-            "kind": "reported duration range"
-          },
-          "dynasty_value": 25.38
-        },
-        {
           "id": "2564",
           "name": "Brandin Podziemski",
           "positions": [
@@ -250,6 +227,29 @@
             "kind": "no current Out tag"
           },
           "dynasty_value": 25.16
+        },
+        {
+          "id": "1924",
+          "name": "Jaren Jackson Jr.",
+          "positions": [
+            "C",
+            "PF"
+          ],
+          "nba_team": "UTA",
+          "age": 27,
+          "storage": "reserve",
+          "injury_status": "Out",
+          "mu": 23.11,
+          "sigma": 10.28,
+          "mu_unc": 2.36,
+          "play_prob": 0.3,
+          "inj": {
+            "low": 14,
+            "mode": 15,
+            "high": 25,
+            "kind": "ESPN estimate / next opportunity"
+          },
+          "dynasty_value": 24.85
         },
         {
           "id": "2714",
@@ -3003,16 +3003,16 @@
           "nba_team": "MEM",
           "age": 29,
           "storage": "active",
-          "injury_status": "GTD",
+          "injury_status": "Out",
           "mu": 26.58,
           "sigma": 11.03,
           "mu_unc": 1.89,
           "play_prob": 0.789,
           "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "low": 2,
+            "mode": 3,
+            "high": 7,
+            "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 26.78
         },
@@ -4340,14 +4340,14 @@
           "mu": 30.13,
           "sigma": 12.03,
           "mu_unc": 2.51,
-          "play_prob": 0.712,
+          "play_prob": 0.445,
           "inj": {
-            "low": 3,
-            "mode": 10,
-            "high": 24,
-            "kind": "reported minimum absence"
+            "low": 26,
+            "mode": 27,
+            "high": 43,
+            "kind": "ESPN estimate / next opportunity"
           },
-          "dynasty_value": 30.59
+          "dynasty_value": 29.63
         },
         {
           "id": "2728",
