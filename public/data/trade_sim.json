@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-09T09:31:23-05:00",
+  "asof_et": "2026-12-09T18:10:34-05:00",
   "asof_date": "2026-12-09",
   "season_monday": "2026-10-19",
   "current_week": 8,
@@ -75,16 +75,16 @@
           "nba_team": "DET",
           "age": 23,
           "storage": "reserve",
-          "injury_status": "DTD",
+          "injury_status": "Out",
           "mu": 29.01,
           "sigma": 11.91,
           "mu_unc": 2.89,
           "play_prob": 0.3,
           "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "low": 6,
+            "mode": 7,
+            "high": 13,
+            "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 33.89
         },
@@ -530,16 +530,16 @@
           "nba_team": "DET",
           "age": 25,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "Out",
           "mu": 35.39,
           "sigma": 12.89,
           "mu_unc": 2.35,
           "play_prob": 0.713,
           "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "low": 3,
+            "mode": 4,
+            "high": 9,
+            "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 37.41
         },
@@ -825,7 +825,7 @@
           "nba_team": "CHI",
           "age": 33,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": null,
           "mu": 24.77,
           "sigma": 10.0,
           "mu_unc": 1.89,
@@ -833,8 +833,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "high": 0,
+            "kind": "no current Out tag"
           },
           "dynasty_value": 18.52
         },
@@ -1227,16 +1227,16 @@
           "nba_team": "DET",
           "age": 27,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "Out",
           "mu": 17.52,
           "sigma": 10.48,
           "mu_unc": 1.75,
           "play_prob": 0.913,
           "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "low": 3,
+            "mode": 4,
+            "high": 9,
+            "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 19.84
         },
@@ -1872,16 +1872,16 @@
           "nba_team": "PHI",
           "age": 30,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "Out",
           "mu": 31.43,
           "sigma": 11.95,
           "mu_unc": 2.15,
           "play_prob": 0.719,
           "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "low": 2,
+            "mode": 3,
+            "high": 7,
+            "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 30.82
         },
@@ -1981,6 +1981,7 @@
           "id": "1803",
           "name": "Josh Hart",
           "positions": [
+            "PF",
             "SF",
             "SG"
           ],
@@ -3101,7 +3102,7 @@
           "nba_team": "PHX",
           "age": 30,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": null,
           "mu": 23.71,
           "sigma": 11.35,
           "mu_unc": 2.32,
@@ -3109,8 +3110,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "high": 0,
+            "kind": "no current Out tag"
           },
           "dynasty_value": 22.94
         },
@@ -4006,7 +4007,7 @@
           "nba_team": "DAL",
           "age": 28,
           "storage": "active",
-          "injury_status": null,
+          "injury_status": "DTD",
           "mu": 21.03,
           "sigma": 10.14,
           "mu_unc": 1.71,
@@ -4014,8 +4015,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
+            "high": 6,
+            "kind": "day-to-day"
           },
           "dynasty_value": 23.27
         },
@@ -5237,8 +5238,10 @@
           "value": 4.0
         }
       ],
-      "current_locks_sum": 0,
-      "locked_ids": []
+      "current_locks_sum": 28.0,
+      "locked_ids": [
+        "2752"
+      ]
     },
     {
       "roster_id": 12,
@@ -5318,9 +5321,9 @@
           "mu_unc": 2.93,
           "play_prob": 0.3,
           "inj": {
-            "low": 3,
-            "mode": 4,
-            "high": 9,
+            "low": 12,
+            "mode": 13,
+            "high": 22,
             "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 28.12
@@ -5376,7 +5379,8 @@
           "id": "1934",
           "name": "Isaiah Hartenstein",
           "positions": [
-            "C"
+            "C",
+            "PF"
           ],
           "nba_team": "OKC",
           "age": 28,
