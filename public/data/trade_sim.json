@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-08T15:05:50-05:00",
+  "asof_et": "2026-12-08T20:59:41-05:00",
   "asof_date": "2026-12-08",
   "season_monday": "2026-10-19",
   "current_week": 8,
@@ -573,7 +573,7 @@
           ],
           "nba_team": "MEM",
           "age": 19,
-          "storage": "active",
+          "storage": "reserve",
           "injury_status": "Out",
           "mu": 26.71,
           "sigma": 9.22,
@@ -618,7 +618,7 @@
           ],
           "nba_team": "CLE",
           "age": 25,
-          "storage": "reserve",
+          "storage": "active",
           "injury_status": "DTD",
           "mu": 29.43,
           "sigma": 10.9,
@@ -1067,7 +1067,7 @@
           "nba_team": "MEM",
           "age": 23,
           "storage": "active",
-          "injury_status": "GTD",
+          "injury_status": null,
           "mu": 24.23,
           "sigma": 9.81,
           "mu_unc": 1.66,
@@ -1075,8 +1075,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "high": 0,
+            "kind": "no current Out tag"
           },
           "dynasty_value": 26.69
         },
@@ -3863,7 +3863,7 @@
           "nba_team": "LAL",
           "age": 28,
           "storage": "active",
-          "injury_status": null,
+          "injury_status": "DTD",
           "mu": 29.07,
           "sigma": 12.81,
           "mu_unc": 2.27,
@@ -3871,8 +3871,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
+            "high": 6,
+            "kind": "day-to-day"
           },
           "dynasty_value": 31.08
         },
@@ -4408,12 +4408,12 @@
           "mu": 23.02,
           "sigma": 10.34,
           "mu_unc": 2.87,
-          "play_prob": 0.478,
+          "play_prob": 0.3,
           "inj": {
-            "low": 0,
-            "mode": 7,
-            "high": 21,
-            "kind": "reported re-evaluation, not return"
+            "low": 7,
+            "mode": 8,
+            "high": 15,
+            "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 27.1
         },
@@ -5006,6 +5006,30 @@
           "dynasty_value": 18.36
         },
         {
+          "id": "4743",
+          "name": "Danny Wolf",
+          "positions": [
+            "C",
+            "PF",
+            "SF"
+          ],
+          "nba_team": "BKN",
+          "age": 22,
+          "storage": "active",
+          "injury_status": null,
+          "mu": 13.81,
+          "sigma": 9.57,
+          "mu_unc": 1.78,
+          "play_prob": 0.757,
+          "inj": {
+            "low": 0,
+            "mode": 0,
+            "high": 0,
+            "kind": "no current Out tag"
+          },
+          "dynasty_value": 16.65
+        },
+        {
           "id": "2144",
           "name": "Aaron Nesmith",
           "positions": [
@@ -5058,7 +5082,7 @@
           ],
           "nba_team": "SAS",
           "age": 34,
-          "storage": "active",
+          "storage": "reserve",
           "injury_status": "Out",
           "mu": 21.89,
           "sigma": 9.5,
@@ -5095,29 +5119,6 @@
             "kind": "no current Out tag"
           },
           "dynasty_value": 12.28
-        },
-        {
-          "id": "1946",
-          "name": "Kenrich Williams",
-          "positions": [
-            "C",
-            "PF"
-          ],
-          "nba_team": "OKC",
-          "age": 32,
-          "storage": "active",
-          "injury_status": null,
-          "mu": 13.16,
-          "sigma": 9.62,
-          "mu_unc": 1.56,
-          "play_prob": 0.924,
-          "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
-          },
-          "dynasty_value": 10.76
         },
         {
           "id": "1081",
@@ -5253,7 +5254,7 @@
           "nba_team": "LAL",
           "age": 27,
           "storage": "active",
-          "injury_status": null,
+          "injury_status": "DTD",
           "mu": 45.61,
           "sigma": 14.95,
           "mu_unc": 2.49,
@@ -5261,8 +5262,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
+            "high": 6,
+            "kind": "day-to-day"
           },
           "dynasty_value": 48.15
         },
@@ -5754,7 +5755,7 @@
   ],
   "nba_week_counts": {
     "ATL": {
-      "8": 2,
+      "8": 1,
       "9": 4,
       "10": 3,
       "11": 3,
@@ -5772,7 +5773,7 @@
       "23": 3
     },
     "BOS": {
-      "8": 2,
+      "8": 1,
       "9": 4,
       "10": 2,
       "11": 4,
