@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-13T01:11:54-05:00",
+  "asof_et": "2026-12-13T17:02:39-05:00",
   "players": {
     "2091": {
       "id": "2091",
@@ -976,7 +976,7 @@
       ],
       "nba": "DAL",
       "age": 23,
-      "inj_st": null,
+      "inj_st": "DTD",
       "mu": 5.04,
       "sigma": 7.64,
       "mu_unc": 1.56,
@@ -984,8 +984,8 @@
       "iw": {
         "low": 0,
         "mode": 0,
-        "high": 0,
-        "kind": "no current Out tag"
+        "high": 6,
+        "kind": "day-to-day"
       },
       "dv": 6.11,
       "sn": 8,
@@ -1032,10 +1032,10 @@
       "mu_unc": 1.72,
       "pp": 0.943,
       "iw": {
-        "low": 0,
-        "mode": 1,
-        "high": 5,
-        "kind": "ESPN estimate / next opportunity"
+        "low": 7,
+        "mode": 14,
+        "high": 28,
+        "kind": "reported re-evaluation, not return"
       },
       "dv": 33.74,
       "sn": 23,
@@ -1150,7 +1150,7 @@
       ],
       "nba": "LAC",
       "age": 23,
-      "inj_st": "DTD",
+      "inj_st": "GTD",
       "mu": 5.59,
       "sigma": 8.41,
       "mu_unc": 1.98,
@@ -1671,7 +1671,7 @@
       "nba": "CLE",
       "age": 30,
       "inj_st": null,
-      "mu": 14.22,
+      "mu": 14.21,
       "sigma": 8.77,
       "mu_unc": 1.5,
       "pp": 0.736,
@@ -1681,9 +1681,9 @@
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 12.78,
+      "dv": 12.77,
       "sn": 19,
-      "sa": 12.82,
+      "sa": 12.81,
       "sb": 27.85
     },
     "2296": {
@@ -2215,7 +2215,8 @@
       "id": "1747",
       "name": "Jamal Murray",
       "pos": [
-        "PG"
+        "PG",
+        "SG"
       ],
       "nba": "DEN",
       "age": 29,
@@ -2396,7 +2397,7 @@
       "nba": "MIA",
       "age": 29,
       "inj_st": null,
-      "mu": 33.47,
+      "mu": 33.44,
       "sigma": 12.57,
       "mu_unc": 1.99,
       "pp": 0.97,
@@ -2406,9 +2407,9 @@
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 34.92,
+      "dv": 34.9,
       "sn": 24,
-      "sa": 33.25,
+      "sa": 33.21,
       "sb": 63.2
     },
     "2255": {
@@ -3061,7 +3062,7 @@
       ],
       "nba": "SAS",
       "age": 34,
-      "inj_st": "DTD",
+      "inj_st": "GTD",
       "mu": 21.89,
       "sigma": 9.81,
       "mu_unc": 2.45,
@@ -3237,16 +3238,16 @@
       ],
       "nba": "ATL",
       "age": 24,
-      "inj_st": "Out",
+      "inj_st": "DTD",
       "mu": 32.81,
       "sigma": 13.01,
       "mu_unc": 2.14,
       "pp": 0.877,
       "iw": {
         "low": 0,
-        "mode": 1,
-        "high": 5,
-        "kind": "ESPN estimate / next opportunity"
+        "mode": 0,
+        "high": 6,
+        "kind": "day-to-day"
       },
       "dv": 35.77,
       "sn": 21,
@@ -4185,16 +4186,16 @@
       ],
       "nba": "BOS",
       "age": 28,
-      "inj_st": null,
+      "inj_st": "Out",
       "mu": 21.38,
       "sigma": 11.4,
       "mu_unc": 1.78,
       "pp": 0.97,
       "iw": {
         "low": 0,
-        "mode": 0,
-        "high": 0,
-        "kind": "no current Out tag"
+        "mode": 1,
+        "high": 5,
+        "kind": "ESPN estimate / next opportunity"
       },
       "dv": 23.0,
       "sn": 25,
@@ -4311,8 +4312,8 @@
       "nba": "GSW",
       "age": 28,
       "inj_st": null,
-      "mu": 16.36,
-      "sigma": 10.31,
+      "mu": 16.33,
+      "sigma": 10.32,
       "mu_unc": 1.72,
       "pp": 0.876,
       "iw": {
@@ -4321,9 +4322,9 @@
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 17.7,
+      "dv": 17.67,
       "sn": 23,
-      "sa": 15.73,
+      "sa": 15.68,
       "sb": 34.5
     },
     "2161": {
@@ -4335,16 +4336,16 @@
       ],
       "nba": "IND",
       "age": 26,
-      "inj_st": "DTD",
+      "inj_st": "Out",
       "mu": 33.63,
       "sigma": 11.49,
       "mu_unc": 2.87,
       "pp": 0.414,
       "iw": {
-        "low": 0,
-        "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "low": 2,
+        "mode": 3,
+        "high": 7,
+        "kind": "ESPN estimate / next opportunity"
       },
       "dv": 35.21,
       "sn": 7,
@@ -4710,16 +4711,16 @@
       ],
       "nba": "TOR",
       "age": 21,
-      "inj_st": "DTD",
+      "inj_st": "Out",
       "mu": 15.63,
       "sigma": 10.06,
       "mu_unc": 1.75,
       "pp": 0.83,
       "iw": {
         "low": 0,
-        "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "mode": 1,
+        "high": 5,
+        "kind": "ESPN estimate / next opportunity"
       },
       "dv": 18.9,
       "sn": 20,
@@ -5903,16 +5904,16 @@
       ],
       "nba": "OKC",
       "age": 28,
-      "inj_st": null,
+      "inj_st": "Out",
       "mu": 22.09,
       "sigma": 9.61,
       "mu_unc": 1.52,
       "pp": 0.902,
       "iw": {
-        "low": 0,
-        "mode": 0,
-        "high": 0,
-        "kind": "no current Out tag"
+        "low": 2,
+        "mode": 3,
+        "high": 7,
+        "kind": "ESPN estimate / next opportunity"
       },
       "dv": 24.16,
       "sn": 24,
@@ -6367,7 +6368,8 @@
       "name": "Pascal Siakam",
       "pos": [
         "C",
-        "PF"
+        "PF",
+        "SF"
       ],
       "nba": "IND",
       "age": 32,
@@ -6595,8 +6597,8 @@
       "nba": "GSW",
       "age": 26,
       "inj_st": null,
-      "mu": 13.46,
-      "sigma": 9.68,
+      "mu": 13.49,
+      "sigma": 9.69,
       "mu_unc": 1.57,
       "pp": 0.782,
       "iw": {
@@ -6605,9 +6607,9 @@
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 15.55,
+      "dv": 15.58,
       "sn": 22,
-      "sa": 15.59,
+      "sa": 15.64,
       "sb": 29.65
     },
     "2579": {
@@ -7292,7 +7294,7 @@
       "nba": "MIA",
       "age": 36,
       "inj_st": null,
-      "mu": 16.79,
+      "mu": 16.82,
       "sigma": 9.27,
       "mu_unc": 1.5,
       "pp": 0.929,
@@ -7302,9 +7304,9 @@
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 5.97,
+      "dv": 6.0,
       "sn": 23,
-      "sa": 17.89,
+      "sa": 17.94,
       "sb": 35.55
     },
     "1883": {
@@ -7636,7 +7638,7 @@
       ],
       "nba": "NOP",
       "age": 25,
-      "inj_st": "DTD",
+      "inj_st": "GTD",
       "mu": 9.08,
       "sigma": 8.55,
       "mu_unc": 1.5,
@@ -7937,16 +7939,16 @@
       ],
       "nba": "SAC",
       "age": 26,
-      "inj_st": "DTD",
+      "inj_st": "Out",
       "mu": 19.09,
       "sigma": 10.08,
       "mu_unc": 1.78,
       "pp": 0.717,
       "iw": {
-        "low": 0,
-        "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "low": 2,
+        "mode": 3,
+        "high": 7,
+        "kind": "ESPN estimate / next opportunity"
       },
       "dv": 20.37,
       "sn": 16,
@@ -8256,7 +8258,8 @@
       "id": "2301",
       "name": "Davion Mitchell",
       "pos": [
-        "PG"
+        "PG",
+        "SG"
       ],
       "nba": "MIA",
       "age": 28,
@@ -8334,16 +8337,16 @@
       ],
       "nba": "IND",
       "age": 22,
-      "inj_st": null,
+      "inj_st": "Out",
       "mu": 8.48,
       "sigma": 8.75,
       "mu_unc": 2.19,
       "pp": 0.3,
       "iw": {
         "low": 0,
-        "mode": 0,
-        "high": 0,
-        "kind": "no current Out tag"
+        "mode": 7,
+        "high": 42,
+        "kind": "Out; no usable return information"
       },
       "dv": 10.15,
       "sn": 0,
@@ -10243,7 +10246,8 @@
       "id": "2179",
       "name": "LaMelo Ball",
       "pos": [
-        "PG"
+        "PG",
+        "SG"
       ],
       "nba": "MIN",
       "age": 25,
@@ -10695,7 +10699,7 @@
       ],
       "nba": "SAS",
       "age": 22,
-      "inj_st": "DTD",
+      "inj_st": "GTD",
       "mu": 47.58,
       "sigma": 14.25,
       "mu_unc": 2.25,
@@ -11294,16 +11298,16 @@
       ],
       "nba": "BOS",
       "age": 36,
-      "inj_st": "DTD",
+      "inj_st": "Out",
       "mu": 26.76,
       "sigma": 10.91,
       "mu_unc": 1.79,
       "pp": 0.826,
       "iw": {
         "low": 0,
-        "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "mode": 1,
+        "high": 5,
+        "kind": "ESPN estimate / next opportunity"
       },
       "dv": 16.35,
       "sn": 21,
@@ -12002,7 +12006,7 @@
       },
       "dv": 19.14,
       "sn": 21,
-      "sa": 16.46,
+      "sa": 16.47,
       "sb": 30.95
     },
     "2818": {
@@ -12867,14 +12871,14 @@
       "mu": 16.32,
       "sigma": 9.02,
       "mu_unc": 1.5,
-      "pp": 0.97,
+      "pp": 0.959,
       "iw": {
-        "low": 18,
-        "mode": 19,
-        "high": 31,
-        "kind": "ESPN estimate / next opportunity"
+        "low": 0,
+        "mode": 7,
+        "high": 42,
+        "kind": "Out; no usable return information"
       },
-      "dv": 16.67,
+      "dv": 17.34,
       "sn": 25,
       "sa": 14.64,
       "sb": 27.7
@@ -12937,16 +12941,16 @@
       ],
       "nba": "BOS",
       "age": 27,
-      "inj_st": "DTD",
+      "inj_st": "Out",
       "mu": 17.77,
       "sigma": 10.26,
       "mu_unc": 1.62,
       "pp": 0.95,
       "iw": {
         "low": 0,
-        "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "mode": 1,
+        "high": 5,
+        "kind": "ESPN estimate / next opportunity"
       },
       "dv": 20.01,
       "sn": 24,
@@ -13458,7 +13462,7 @@
       ],
       "nba": "NOP",
       "age": 24,
-      "inj_st": "DTD",
+      "inj_st": "GTD",
       "mu": 13.92,
       "sigma": 11.95,
       "mu_unc": 2.22,
@@ -13707,16 +13711,16 @@
       ],
       "nba": "CHI",
       "age": 23,
-      "inj_st": "DTD",
+      "inj_st": "Out",
       "mu": 8.81,
       "sigma": 10.25,
       "mu_unc": 1.87,
       "pp": 0.607,
       "iw": {
         "low": 0,
-        "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "mode": 7,
+        "high": 42,
+        "kind": "Out; no usable return information"
       },
       "dv": 11.43,
       "sn": 14,
@@ -13782,7 +13786,7 @@
       ],
       "nba": "SAS",
       "age": 20,
-      "inj_st": "DTD",
+      "inj_st": "GTD",
       "mu": 23.97,
       "sigma": 9.72,
       "mu_unc": 1.67,
@@ -13937,8 +13941,8 @@
       "pp": 0.3,
       "iw": {
         "low": 0,
-        "mode": 0,
-        "high": 4,
+        "mode": 1,
+        "high": 5,
         "kind": "ESPN estimate / next opportunity"
       },
       "dv": 33.89,
