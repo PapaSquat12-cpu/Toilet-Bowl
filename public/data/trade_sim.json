@@ -1,6 +1,6 @@
 {
-  "asof_et": "2026-12-12T18:46:21-05:00",
-  "asof_date": "2026-12-12",
+  "asof_et": "2026-12-13T01:11:54-05:00",
+  "asof_date": "2026-12-13",
   "season_monday": "2026-10-19",
   "current_week": 8,
   "playoff_start": 21,
@@ -14,7 +14,7 @@
       "ties": 0,
       "pf": 1970.1,
       "pa": 2006.45,
-      "top9_mu": 253.96,
+      "top9_mu": 253.2,
       "base_playoff_prob": 0.9512,
       "base_top4_prob": 0.4249,
       "base_title_prob": 0.0493,
@@ -53,18 +53,18 @@
           "nba_team": "ATL",
           "age": 24,
           "storage": "active",
-          "injury_status": null,
-          "mu": 33.69,
-          "sigma": 12.55,
-          "mu_unc": 2.12,
-          "play_prob": 0.874,
+          "injury_status": "Out",
+          "mu": 32.81,
+          "sigma": 12.84,
+          "mu_unc": 2.14,
+          "play_prob": 0.877,
           "inj": {
             "low": 0,
-            "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
+            "mode": 1,
+            "high": 5,
+            "kind": "ESPN estimate / next opportunity"
           },
-          "dynasty_value": 36.57
+          "dynasty_value": 35.77
         },
         {
           "id": "2438",
@@ -82,8 +82,8 @@
           "play_prob": 0.3,
           "inj": {
             "low": 0,
-            "mode": 1,
-            "high": 5,
+            "mode": 0,
+            "high": 4,
             "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 33.89
@@ -123,9 +123,9 @@
           "age": 23,
           "storage": "active",
           "injury_status": null,
-          "mu": 27.21,
-          "sigma": 9.73,
-          "mu_unc": 1.58,
+          "mu": 26.92,
+          "sigma": 9.75,
+          "mu_unc": 1.56,
           "play_prob": 0.97,
           "inj": {
             "low": 0,
@@ -133,7 +133,7 @@
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 30.65
+          "dynasty_value": 30.36
         },
         {
           "id": "2001",
@@ -193,17 +193,17 @@
           "age": 23,
           "storage": "active",
           "injury_status": null,
-          "mu": 23.25,
-          "sigma": 9.92,
-          "mu_unc": 1.65,
-          "play_prob": 0.923,
+          "mu": 23.66,
+          "sigma": 9.97,
+          "mu_unc": 1.64,
+          "play_prob": 0.925,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 25.73
+          "dynasty_value": 26.16
         },
         {
           "id": "4750",
@@ -244,9 +244,9 @@
           "mu_unc": 2.36,
           "play_prob": 0.3,
           "inj": {
-            "low": 10,
-            "mode": 11,
-            "high": 19,
+            "low": 9,
+            "mode": 10,
+            "high": 18,
             "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 25.38
@@ -262,17 +262,17 @@
           "age": 23,
           "storage": "active",
           "injury_status": null,
-          "mu": 21.44,
-          "sigma": 11.0,
-          "mu_unc": 1.76,
-          "play_prob": 0.905,
+          "mu": 21.43,
+          "sigma": 10.95,
+          "mu_unc": 1.73,
+          "play_prob": 0.908,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 24.19
+          "dynasty_value": 24.17
         },
         {
           "id": "2275",
@@ -307,17 +307,17 @@
           "age": 24,
           "storage": "active",
           "injury_status": null,
-          "mu": 18.66,
+          "mu": 18.39,
           "sigma": 11.92,
-          "mu_unc": 1.93,
-          "play_prob": 0.914,
+          "mu_unc": 1.91,
+          "play_prob": 0.917,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 20.89
+          "dynasty_value": 20.62
         },
         {
           "id": "2305",
@@ -330,17 +330,17 @@
           "age": 25,
           "storage": "active",
           "injury_status": null,
-          "mu": 17.98,
-          "sigma": 10.35,
-          "mu_unc": 1.92,
-          "play_prob": 0.657,
+          "mu": 18.26,
+          "sigma": 10.32,
+          "mu_unc": 1.88,
+          "play_prob": 0.668,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 19.36
+          "dynasty_value": 19.64
         },
         {
           "id": "2711",
@@ -353,17 +353,17 @@
           "age": 25,
           "storage": "active",
           "injury_status": null,
-          "mu": 16.55,
-          "sigma": 9.43,
-          "mu_unc": 1.59,
-          "play_prob": 0.914,
+          "mu": 16.7,
+          "sigma": 9.42,
+          "mu_unc": 1.57,
+          "play_prob": 0.917,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 17.71
+          "dynasty_value": 17.85
         },
         {
           "id": "2581",
@@ -377,8 +377,8 @@
           "age": 23,
           "storage": "active",
           "injury_status": null,
-          "mu": 15.07,
-          "sigma": 10.47,
+          "mu": 15.65,
+          "sigma": 10.6,
           "mu_unc": 1.66,
           "play_prob": 0.97,
           "inj": {
@@ -387,7 +387,7 @@
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 16.88
+          "dynasty_value": 17.5
         },
         {
           "id": "2723",
@@ -446,17 +446,17 @@
           "age": 20,
           "storage": "taxi",
           "injury_status": null,
-          "mu": 10.82,
-          "sigma": 8.26,
+          "mu": 10.78,
+          "sigma": 8.22,
           "mu_unc": 1.5,
-          "play_prob": 0.874,
+          "play_prob": 0.878,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 13.13
+          "dynasty_value": 13.08
         }
       ],
       "picks": [
@@ -518,7 +518,7 @@
       "ties": 0,
       "pf": 1985.4,
       "pa": 1833.45,
-      "top9_mu": 253.21,
+      "top9_mu": 253.66,
       "base_playoff_prob": 0.3567,
       "base_top4_prob": 0.017,
       "base_title_prob": 0.0067,
@@ -539,12 +539,12 @@
           "mu_unc": 2.35,
           "play_prob": 0.69,
           "inj": {
-            "low": 12,
-            "mode": 19,
-            "high": 33,
+            "low": 11,
+            "mode": 18,
+            "high": 32,
             "kind": "reported minimum absence"
           },
-          "dynasty_value": 36.73
+          "dynasty_value": 36.77
         },
         {
           "id": "1747",
@@ -556,17 +556,17 @@
           "age": 29,
           "storage": "active",
           "injury_status": null,
-          "mu": 35.06,
-          "sigma": 11.77,
-          "mu_unc": 1.96,
-          "play_prob": 0.942,
+          "mu": 35.43,
+          "sigma": 11.78,
+          "mu_unc": 1.94,
+          "play_prob": 0.944,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 35.45
+          "dynasty_value": 35.83
         },
         {
           "id": "4873",
@@ -584,12 +584,12 @@
           "mu_unc": 1.97,
           "play_prob": 0.855,
           "inj": {
-            "low": 9,
-            "mode": 16,
-            "high": 30,
+            "low": 8,
+            "mode": 15,
+            "high": 29,
             "kind": "reported re-evaluation, not return"
           },
-          "dynasty_value": 35.35
+          "dynasty_value": 35.38
         },
         {
           "id": "2458",
@@ -608,7 +608,7 @@
           "inj": {
             "low": 0,
             "mode": 14,
-            "high": 166,
+            "high": 165,
             "kind": "no published timetable"
           },
           "dynasty_value": 34.89
@@ -624,17 +624,17 @@
           "age": 25,
           "storage": "active",
           "injury_status": null,
-          "mu": 28.38,
-          "sigma": 11.22,
-          "mu_unc": 2.12,
-          "play_prob": 0.606,
+          "mu": 28.76,
+          "sigma": 11.2,
+          "mu_unc": 2.08,
+          "play_prob": 0.618,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 30.88
+          "dynasty_value": 31.26
         },
         {
           "id": "4754",
@@ -671,17 +671,17 @@
           "age": 26,
           "storage": "active",
           "injury_status": null,
-          "mu": 24.16,
-          "sigma": 11.4,
-          "mu_unc": 1.83,
-          "play_prob": 0.942,
+          "mu": 23.86,
+          "sigma": 11.39,
+          "mu_unc": 1.8,
+          "play_prob": 0.944,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 25.81
+          "dynasty_value": 25.51
         },
         {
           "id": "2146",
@@ -717,17 +717,17 @@
           "age": 24,
           "storage": "active",
           "injury_status": null,
-          "mu": 18.08,
-          "sigma": 10.2,
-          "mu_unc": 1.78,
-          "play_prob": 0.765,
+          "mu": 18.44,
+          "sigma": 10.23,
+          "mu_unc": 1.75,
+          "play_prob": 0.772,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 20.78
+          "dynasty_value": 21.14
         },
         {
           "id": "1997",
@@ -784,17 +784,17 @@
           "age": 24,
           "storage": "active",
           "injury_status": null,
-          "mu": 17.75,
-          "sigma": 10.73,
-          "mu_unc": 1.81,
-          "play_prob": 0.796,
+          "mu": 17.62,
+          "sigma": 10.69,
+          "mu_unc": 1.78,
+          "play_prob": 0.802,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 19.28
+          "dynasty_value": 19.14
         },
         {
           "id": "1637",
@@ -812,9 +812,9 @@
           "mu_unc": 1.86,
           "play_prob": 0.639,
           "inj": {
-            "low": 1,
-            "mode": 2,
-            "high": 6,
+            "low": 0,
+            "mode": 1,
+            "high": 5,
             "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 18.07
@@ -829,7 +829,7 @@
           "nba_team": "BKN",
           "age": 27,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": null,
           "mu": 15.41,
           "sigma": 11.21,
           "mu_unc": 1.92,
@@ -837,32 +837,10 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "high": 0,
+            "kind": "no current Out tag"
           },
           "dynasty_value": 17.01
-        },
-        {
-          "id": "4747",
-          "name": "Joan Beringer",
-          "positions": [
-            "C"
-          ],
-          "nba_team": "MIN",
-          "age": 20,
-          "storage": "active",
-          "injury_status": "GTD",
-          "mu": 11.74,
-          "sigma": 9.67,
-          "mu_unc": 1.61,
-          "play_prob": 0.819,
-          "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
-          },
-          "dynasty_value": 15.31
         },
         {
           "id": "4876",
@@ -875,17 +853,39 @@
           "age": 19,
           "storage": "active",
           "injury_status": null,
-          "mu": 12.23,
-          "sigma": 9.38,
-          "mu_unc": 1.88,
-          "play_prob": 0.814,
+          "mu": 13.24,
+          "sigma": 10.47,
+          "mu_unc": 2.05,
+          "play_prob": 0.82,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 15.18
+          "dynasty_value": 16.46
+        },
+        {
+          "id": "4747",
+          "name": "Joan Beringer",
+          "positions": [
+            "C"
+          ],
+          "nba_team": "MIN",
+          "age": 20,
+          "storage": "active",
+          "injury_status": "Out",
+          "mu": 11.74,
+          "sigma": 9.67,
+          "mu_unc": 1.61,
+          "play_prob": 0.795,
+          "inj": {
+            "low": 0,
+            "mode": 1,
+            "high": 5,
+            "kind": "ESPN estimate / next opportunity"
+          },
+          "dynasty_value": 15.31
         },
         {
           "id": "1321",
@@ -899,17 +899,17 @@
           "age": 37,
           "storage": "active",
           "injury_status": null,
-          "mu": 18.21,
-          "sigma": 12.44,
-          "mu_unc": 2.1,
-          "play_prob": 0.914,
+          "mu": 18.0,
+          "sigma": 12.45,
+          "mu_unc": 2.07,
+          "play_prob": 0.917,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 6.77
+          "dynasty_value": 6.57
         }
       ],
       "picks": [
@@ -989,7 +989,7 @@
       "ties": 0,
       "pf": 2049.05,
       "pa": 1966.0,
-      "top9_mu": 249.91,
+      "top9_mu": 249.43,
       "base_playoff_prob": 0.9573,
       "base_top4_prob": 0.4474,
       "base_title_prob": 0.0519,
@@ -1030,17 +1030,17 @@
           "age": 25,
           "storage": "active",
           "injury_status": null,
-          "mu": 32.01,
-          "sigma": 12.16,
-          "mu_unc": 2.0,
-          "play_prob": 0.89,
+          "mu": 32.45,
+          "sigma": 12.2,
+          "mu_unc": 1.98,
+          "play_prob": 0.893,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 33.85
+          "dynasty_value": 34.3
         },
         {
           "id": "1272",
@@ -1053,40 +1053,17 @@
           "age": 33,
           "storage": "active",
           "injury_status": null,
-          "mu": 37.42,
-          "sigma": 13.81,
-          "mu_unc": 2.3,
-          "play_prob": 0.851,
+          "mu": 37.27,
+          "sigma": 13.74,
+          "mu_unc": 2.26,
+          "play_prob": 0.856,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 33.02
-        },
-        {
-          "id": "2009",
-          "name": "Kevin Porter Jr.",
-          "positions": [
-            "PG",
-            "SG"
-          ],
-          "nba_team": "ORL",
-          "age": 26,
-          "storage": "active",
-          "injury_status": null,
-          "mu": 25.18,
-          "sigma": 13.4,
-          "mu_unc": 3.16,
-          "play_prob": 0.308,
-          "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
-          },
-          "dynasty_value": 27.33
+          "dynasty_value": 32.86
         },
         {
           "id": "4748",
@@ -1099,17 +1076,40 @@
           "age": 23,
           "storage": "active",
           "injury_status": null,
-          "mu": 24.16,
-          "sigma": 9.76,
+          "mu": 24.61,
+          "sigma": 9.89,
           "mu_unc": 1.63,
-          "play_prob": 0.913,
+          "play_prob": 0.916,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 26.6
+          "dynasty_value": 27.08
+        },
+        {
+          "id": "2009",
+          "name": "Kevin Porter Jr.",
+          "positions": [
+            "PG",
+            "SG"
+          ],
+          "nba_team": "ORL",
+          "age": 26,
+          "storage": "active",
+          "injury_status": null,
+          "mu": 24.23,
+          "sigma": 13.45,
+          "mu_unc": 3.08,
+          "play_prob": 0.33,
+          "inj": {
+            "low": 0,
+            "mode": 0,
+            "high": 0,
+            "kind": "no current Out tag"
+          },
+          "dynasty_value": 26.39
         },
         {
           "id": "2007",
@@ -1143,17 +1143,17 @@
           "age": 28,
           "storage": "active",
           "injury_status": null,
-          "mu": 21.48,
-          "sigma": 8.85,
+          "mu": 21.56,
+          "sigma": 8.83,
           "mu_unc": 1.5,
-          "play_prob": 0.962,
+          "play_prob": 0.963,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 22.5
+          "dynasty_value": 22.57
         },
         {
           "id": "2835",
@@ -1189,17 +1189,17 @@
           "age": 24,
           "storage": "active",
           "injury_status": null,
-          "mu": 19.88,
-          "sigma": 10.61,
-          "mu_unc": 1.7,
-          "play_prob": 0.89,
+          "mu": 20.17,
+          "sigma": 10.62,
+          "mu_unc": 1.68,
+          "play_prob": 0.893,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 21.78
+          "dynasty_value": 22.07
         },
         {
           "id": "1830",
@@ -1233,16 +1233,16 @@
           ],
           "nba_team": "DET",
           "age": 27,
-          "storage": "active",
+          "storage": "reserve",
           "injury_status": "Out",
           "mu": 17.52,
           "sigma": 10.48,
           "mu_unc": 1.75,
           "play_prob": 0.884,
           "inj": {
-            "low": 1,
-            "mode": 2,
-            "high": 6,
+            "low": 0,
+            "mode": 1,
+            "high": 5,
             "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 19.84
@@ -1281,17 +1281,17 @@
           "age": 23,
           "storage": "active",
           "injury_status": null,
-          "mu": 14.83,
-          "sigma": 9.15,
-          "mu_unc": 1.95,
-          "play_prob": 0.421,
+          "mu": 14.48,
+          "sigma": 9.13,
+          "mu_unc": 1.9,
+          "play_prob": 0.439,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 17.22
+          "dynasty_value": 16.86
         },
         {
           "id": "1433",
@@ -1317,6 +1317,28 @@
           "dynasty_value": 16.43
         },
         {
+          "id": "1887",
+          "name": "Mitchell Robinson",
+          "positions": [
+            "C"
+          ],
+          "nba_team": "BOS",
+          "age": 28,
+          "storage": "active",
+          "injury_status": null,
+          "mu": 13.6,
+          "sigma": 9.36,
+          "mu_unc": 1.6,
+          "play_prob": 0.759,
+          "inj": {
+            "low": 0,
+            "mode": 0,
+            "high": 0,
+            "kind": "no current Out tag"
+          },
+          "dynasty_value": 15.64
+        },
+        {
           "id": "1362",
           "name": "LeBron James",
           "positions": [
@@ -1328,17 +1350,17 @@
           "age": 41,
           "storage": "active",
           "injury_status": null,
-          "mu": 31.05,
+          "mu": 30.78,
           "sigma": 11.19,
-          "mu_unc": 1.92,
-          "play_prob": 0.759,
+          "mu_unc": 1.89,
+          "play_prob": 0.766,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 13.5
+          "dynasty_value": 13.23
         }
       ],
       "picks": [
@@ -1403,13 +1425,14 @@
           "value": 4.0
         }
       ],
-      "current_locks_sum": 166.75,
+      "current_locks_sum": 207.55,
       "locked_ids": [
         "1272",
         "1433",
         "1830",
         "2007",
-        "2125"
+        "2125",
+        "4748"
       ]
     },
     {
@@ -1421,7 +1444,7 @@
       "ties": 0,
       "pf": 2360.9,
       "pa": 1795.2,
-      "top9_mu": 281.24,
+      "top9_mu": 280.83,
       "base_playoff_prob": 1.0,
       "base_top4_prob": 0.9955,
       "base_title_prob": 0.3815,
@@ -1462,17 +1485,17 @@
           "age": 32,
           "storage": "active",
           "injury_status": null,
-          "mu": 42.57,
-          "sigma": 12.69,
-          "mu_unc": 2.11,
-          "play_prob": 0.879,
+          "mu": 42.42,
+          "sigma": 12.64,
+          "mu_unc": 2.08,
+          "play_prob": 0.882,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 40.94
+          "dynasty_value": 40.78
         },
         {
           "id": "2126",
@@ -1485,10 +1508,10 @@
           "age": 26,
           "storage": "active",
           "injury_status": null,
-          "mu": 34.57,
-          "sigma": 12.03,
-          "mu_unc": 1.93,
-          "play_prob": 0.937,
+          "mu": 34.59,
+          "sigma": 11.98,
+          "mu_unc": 1.9,
+          "play_prob": 0.939,
           "inj": {
             "low": 0,
             "mode": 0,
@@ -1508,17 +1531,17 @@
           "age": 31,
           "storage": "active",
           "injury_status": null,
-          "mu": 35.43,
-          "sigma": 11.85,
-          "mu_unc": 1.95,
-          "play_prob": 0.917,
+          "mu": 35.23,
+          "sigma": 11.81,
+          "mu_unc": 1.92,
+          "play_prob": 0.919,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 34.64
+          "dynasty_value": 34.44
         },
         {
           "id": "2580",
@@ -1531,17 +1554,17 @@
           "age": 23,
           "storage": "active",
           "injury_status": null,
-          "mu": 26.33,
-          "sigma": 12.05,
-          "mu_unc": 1.93,
-          "play_prob": 0.893,
+          "mu": 26.01,
+          "sigma": 12.06,
+          "mu_unc": 1.91,
+          "play_prob": 0.896,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 30.34
+          "dynasty_value": 30.02
         },
         {
           "id": "2157",
@@ -1601,9 +1624,9 @@
           "age": 28,
           "storage": "active",
           "injury_status": null,
-          "mu": 24.86,
-          "sigma": 12.0,
-          "mu_unc": 1.95,
+          "mu": 25.1,
+          "sigma": 11.97,
+          "mu_unc": 1.92,
           "play_prob": 0.97,
           "inj": {
             "low": 0,
@@ -1611,7 +1634,7 @@
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 26.65
+          "dynasty_value": 26.9
         },
         {
           "id": "1535",
@@ -1647,17 +1670,17 @@
           "age": 21,
           "storage": "active",
           "injury_status": null,
-          "mu": 20.12,
-          "sigma": 11.61,
-          "mu_unc": 1.88,
-          "play_prob": 0.874,
+          "mu": 20.23,
+          "sigma": 11.56,
+          "mu_unc": 1.85,
+          "play_prob": 0.877,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 25.42
+          "dynasty_value": 25.52
         },
         {
           "id": "2772",
@@ -1745,12 +1768,12 @@
           "mu_unc": 2.39,
           "play_prob": 0.3,
           "inj": {
-            "low": 21,
-            "mode": 22,
-            "high": 36,
+            "low": 20,
+            "mode": 21,
+            "high": 34,
             "kind": "ESPN estimate / next opportunity"
           },
-          "dynasty_value": 18.77
+          "dynasty_value": 18.8
         },
         {
           "id": "2303",
@@ -1763,17 +1786,17 @@
           "age": 26,
           "storage": "active",
           "injury_status": null,
-          "mu": 14.4,
-          "sigma": 9.89,
-          "mu_unc": 1.56,
-          "play_prob": 0.967,
+          "mu": 14.91,
+          "sigma": 10.06,
+          "mu_unc": 1.57,
+          "play_prob": 0.968,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 15.67
+          "dynasty_value": 16.22
         },
         {
           "id": "2764",
@@ -1851,12 +1874,17 @@
           "value": 4.0
         }
       ],
-      "current_locks_sum": 165.15,
+      "current_locks_sum": 350.95,
       "locked_ids": [
+        "1380",
         "1535",
         "1613",
+        "1913",
+        "2126",
         "2157",
-        "2580"
+        "2303",
+        "2580",
+        "4760"
       ]
     },
     {
@@ -1868,7 +1896,7 @@
       "ties": 0,
       "pf": 1137.9,
       "pa": 2076.5,
-      "top9_mu": 206.31,
+      "top9_mu": 205.75,
       "base_playoff_prob": 0.0,
       "base_top4_prob": 0.0,
       "base_title_prob": 0.0,
@@ -1891,9 +1919,9 @@
           "mu_unc": 2.15,
           "play_prob": 0.697,
           "inj": {
-            "low": 1,
-            "mode": 2,
-            "high": 6,
+            "low": 0,
+            "mode": 1,
+            "high": 5,
             "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 30.82
@@ -1910,17 +1938,17 @@
           "age": 19,
           "storage": "active",
           "injury_status": null,
-          "mu": 25.25,
-          "sigma": 8.9,
-          "mu_unc": 1.75,
-          "play_prob": 0.82,
+          "mu": 24.82,
+          "sigma": 9.02,
+          "mu_unc": 1.74,
+          "play_prob": 0.826,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 30.47
+          "dynasty_value": 30.07
         },
         {
           "id": "1831",
@@ -1932,18 +1960,18 @@
           "nba_team": "NYK",
           "age": 29,
           "storage": "active",
-          "injury_status": "GTD",
-          "mu": 23.91,
-          "sigma": 12.34,
-          "mu_unc": 2.15,
-          "play_prob": 0.77,
+          "injury_status": null,
+          "mu": 24.14,
+          "sigma": 12.3,
+          "mu_unc": 2.11,
+          "play_prob": 0.777,
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "high": 0,
+            "kind": "no current Out tag"
           },
-          "dynasty_value": 24.44
+          "dynasty_value": 24.66
         },
         {
           "id": "1697",
@@ -1978,10 +2006,10 @@
           "age": 25,
           "storage": "active",
           "injury_status": null,
-          "mu": 21.26,
-          "sigma": 10.85,
-          "mu_unc": 1.81,
-          "play_prob": 0.908,
+          "mu": 21.27,
+          "sigma": 10.8,
+          "mu_unc": 1.77,
+          "play_prob": 0.911,
           "inj": {
             "low": 0,
             "mode": 0,
@@ -1989,30 +2017,6 @@
             "kind": "no current Out tag"
           },
           "dynasty_value": 22.77
-        },
-        {
-          "id": "1803",
-          "name": "Josh Hart",
-          "positions": [
-            "PF",
-            "SF",
-            "SG"
-          ],
-          "nba_team": "NYK",
-          "age": 31,
-          "storage": "active",
-          "injury_status": null,
-          "mu": 21.44,
-          "sigma": 10.43,
-          "mu_unc": 1.79,
-          "play_prob": 0.799,
-          "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
-          },
-          "dynasty_value": 19.4
         },
         {
           "id": "2258",
@@ -2036,6 +2040,30 @@
             "kind": "no current Out tag"
           },
           "dynasty_value": 19.28
+        },
+        {
+          "id": "1803",
+          "name": "Josh Hart",
+          "positions": [
+            "PF",
+            "SF",
+            "SG"
+          ],
+          "nba_team": "NYK",
+          "age": 31,
+          "storage": "active",
+          "injury_status": null,
+          "mu": 21.07,
+          "sigma": 10.48,
+          "mu_unc": 1.77,
+          "play_prob": 0.805,
+          "inj": {
+            "low": 0,
+            "mode": 0,
+            "high": 0,
+            "kind": "no current Out tag"
+          },
+          "dynasty_value": 19.03
         },
         {
           "id": "2447",
@@ -2139,17 +2167,17 @@
           "age": 27,
           "storage": "active",
           "injury_status": null,
-          "mu": 14.47,
-          "sigma": 10.59,
-          "mu_unc": 1.67,
-          "play_prob": 0.926,
+          "mu": 14.27,
+          "sigma": 10.61,
+          "mu_unc": 1.66,
+          "play_prob": 0.928,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 15.92
+          "dynasty_value": 15.72
         },
         {
           "id": "1799",
@@ -2167,9 +2195,9 @@
           "mu_unc": 1.62,
           "play_prob": 0.901,
           "inj": {
-            "low": 1,
-            "mode": 2,
-            "high": 6,
+            "low": 0,
+            "mode": 1,
+            "high": 5,
             "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 15.56
@@ -2186,17 +2214,17 @@
           "age": 31,
           "storage": "active",
           "injury_status": null,
-          "mu": 16.86,
-          "sigma": 10.03,
-          "mu_unc": 1.63,
-          "play_prob": 0.957,
+          "mu": 16.69,
+          "sigma": 10.04,
+          "mu_unc": 1.61,
+          "play_prob": 0.958,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 14.72
+          "dynasty_value": 14.55
         },
         {
           "id": "1779",
@@ -2237,9 +2265,9 @@
           "mu_unc": 1.69,
           "play_prob": 0.856,
           "inj": {
-            "low": 2,
-            "mode": 3,
-            "high": 7,
+            "low": 1,
+            "mode": 2,
+            "high": 6,
             "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 11.53
@@ -2254,17 +2282,17 @@
           "age": 36,
           "storage": "active",
           "injury_status": null,
-          "mu": 16.34,
-          "sigma": 13.16,
-          "mu_unc": 2.26,
-          "play_prob": 0.844,
+          "mu": 16.04,
+          "sigma": 13.21,
+          "mu_unc": 2.23,
+          "play_prob": 0.849,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 7.43
+          "dynasty_value": 7.14
         }
       ],
       "picks": [
@@ -2351,7 +2379,7 @@
       "ties": 0,
       "pf": 1988.35,
       "pa": 1856.25,
-      "top9_mu": 256.99,
+      "top9_mu": 256.03,
       "base_playoff_prob": 0.8999,
       "base_top4_prob": 0.2726,
       "base_title_prob": 0.0592,
@@ -2367,17 +2395,17 @@
           "age": 31,
           "storage": "active",
           "injury_status": null,
-          "mu": 45.43,
+          "mu": 45.16,
           "sigma": 14.03,
-          "mu_unc": 2.31,
-          "play_prob": 0.947,
+          "mu_unc": 2.27,
+          "play_prob": 0.948,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 45.19
+          "dynasty_value": 44.92
         },
         {
           "id": "2161",
@@ -2465,9 +2493,9 @@
           "mu_unc": 1.95,
           "play_prob": 0.788,
           "inj": {
-            "low": 1,
-            "mode": 2,
-            "high": 6,
+            "low": 0,
+            "mode": 1,
+            "high": 5,
             "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 27.84
@@ -2482,17 +2510,17 @@
           "age": 28,
           "storage": "active",
           "injury_status": null,
-          "mu": 25.02,
-          "sigma": 11.71,
-          "mu_unc": 1.95,
-          "play_prob": 0.832,
+          "mu": 24.44,
+          "sigma": 11.83,
+          "mu_unc": 1.94,
+          "play_prob": 0.837,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 27.64
+          "dynasty_value": 27.1
         },
         {
           "id": "2143",
@@ -2506,17 +2534,17 @@
           "age": 28,
           "storage": "active",
           "injury_status": null,
-          "mu": 24.03,
-          "sigma": 11.41,
-          "mu_unc": 1.9,
-          "play_prob": 0.953,
+          "mu": 24.09,
+          "sigma": 11.37,
+          "mu_unc": 1.87,
+          "play_prob": 0.955,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 25.68
+          "dynasty_value": 25.74
         },
         {
           "id": "4758",
@@ -2530,9 +2558,9 @@
           "age": 20,
           "storage": "active",
           "injury_status": null,
-          "mu": 19.63,
-          "sigma": 10.01,
-          "mu_unc": 1.65,
+          "mu": 19.21,
+          "sigma": 10.07,
+          "mu_unc": 1.63,
           "play_prob": 0.97,
           "inj": {
             "low": 0,
@@ -2540,7 +2568,7 @@
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 24.39
+          "dynasty_value": 23.97
         },
         {
           "id": "4751",
@@ -2598,16 +2626,16 @@
           "nba_team": "POR",
           "age": 36,
           "storage": "active",
-          "injury_status": "GTD",
+          "injury_status": "Out",
           "mu": 28.93,
           "sigma": 11.34,
           "mu_unc": 2.22,
-          "play_prob": 0.757,
+          "play_prob": 0.735,
           "inj": {
-            "low": 0,
-            "mode": 0,
+            "low": 1,
+            "mode": 2,
             "high": 6,
-            "kind": "day-to-day"
+            "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 18.66
         },
@@ -2623,9 +2651,9 @@
           "age": 30,
           "storage": "active",
           "injury_status": null,
-          "mu": 19.13,
-          "sigma": 9.68,
-          "mu_unc": 1.55,
+          "mu": 19.46,
+          "sigma": 9.69,
+          "mu_unc": 1.53,
           "play_prob": 0.97,
           "inj": {
             "low": 0,
@@ -2633,7 +2661,7 @@
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 17.95
+          "dynasty_value": 18.28
         },
         {
           "id": "4744",
@@ -2673,12 +2701,12 @@
           "mu_unc": 2.92,
           "play_prob": 0.3,
           "inj": {
-            "low": 9,
-            "mode": 16,
-            "high": 30,
+            "low": 8,
+            "mode": 15,
+            "high": 29,
             "kind": "reported re-evaluation, not return"
           },
-          "dynasty_value": 15.03
+          "dynasty_value": 15.07
         },
         {
           "id": "4742",
@@ -2695,12 +2723,12 @@
           "mu_unc": 1.87,
           "play_prob": 0.818,
           "inj": {
-            "low": 37,
-            "mode": 44,
-            "high": 58,
+            "low": 36,
+            "mode": 43,
+            "high": 57,
             "kind": "reported re-evaluation, not return"
           },
-          "dynasty_value": 14.3
+          "dynasty_value": 14.34
         },
         {
           "id": "4922",
@@ -2713,17 +2741,17 @@
           "age": 23,
           "storage": "taxi",
           "injury_status": null,
-          "mu": 10.77,
-          "sigma": 8.41,
-          "mu_unc": 1.59,
-          "play_prob": 0.912,
+          "mu": 11.01,
+          "sigma": 8.36,
+          "mu_unc": 1.55,
+          "play_prob": 0.915,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 12.07
+          "dynasty_value": 12.3
         },
         {
           "id": "4884",
@@ -2736,17 +2764,17 @@
           "age": 20,
           "storage": "taxi",
           "injury_status": null,
-          "mu": 8.97,
-          "sigma": 8.21,
-          "mu_unc": 1.52,
-          "play_prob": 0.859,
+          "mu": 8.82,
+          "sigma": 8.13,
+          "mu_unc": 1.5,
+          "play_prob": 0.864,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 11.28
+          "dynasty_value": 11.1
         },
         {
           "id": "1691",
@@ -2809,12 +2837,12 @@
           "mu_unc": 3.92,
           "play_prob": 0.67,
           "inj": {
-            "low": 18,
-            "mode": 19,
-            "high": 31,
+            "low": 17,
+            "mode": 18,
+            "high": 30,
             "kind": "ESPN estimate / next opportunity"
           },
-          "dynasty_value": 5.1
+          "dynasty_value": 5.13
         }
       ],
       "picks": [
@@ -2879,8 +2907,9 @@
           "value": 4.0
         }
       ],
-      "current_locks_sum": 76.45,
+      "current_locks_sum": 102.9,
       "locked_ids": [
+        "2143",
         "2161",
         "2722"
       ]
@@ -2894,7 +2923,7 @@
       "ties": 0,
       "pf": 2295.65,
       "pa": 1973.45,
-      "top9_mu": 272.99,
+      "top9_mu": 272.59,
       "base_playoff_prob": 0.9995,
       "base_top4_prob": 0.9577,
       "base_title_prob": 0.1812,
@@ -2932,18 +2961,18 @@
           "nba_team": "ORL",
           "age": 25,
           "storage": "active",
-          "injury_status": null,
-          "mu": 32.47,
-          "sigma": 10.66,
-          "mu_unc": 1.75,
-          "play_prob": 0.941,
+          "injury_status": "Out",
+          "mu": 32.28,
+          "sigma": 10.62,
+          "mu_unc": 1.72,
+          "play_prob": 0.943,
           "inj": {
             "low": 0,
-            "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
+            "mode": 1,
+            "high": 5,
+            "kind": "ESPN estimate / next opportunity"
           },
-          "dynasty_value": 33.93
+          "dynasty_value": 33.74
         },
         {
           "id": "1845",
@@ -2956,17 +2985,17 @@
           "age": 30,
           "storage": "active",
           "injury_status": null,
-          "mu": 33.2,
-          "sigma": 11.16,
-          "mu_unc": 1.81,
-          "play_prob": 0.935,
+          "mu": 33.4,
+          "sigma": 11.14,
+          "mu_unc": 1.78,
+          "play_prob": 0.937,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 32.39
+          "dynasty_value": 32.59
         },
         {
           "id": "4862",
@@ -2984,9 +3013,9 @@
           "mu_unc": 3.34,
           "play_prob": 0.524,
           "inj": {
-            "low": 8,
-            "mode": 9,
-            "high": 16,
+            "low": 7,
+            "mode": 8,
+            "high": 15,
             "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 29.73
@@ -3052,12 +3081,12 @@
           "mu_unc": 1.89,
           "play_prob": 0.765,
           "inj": {
-            "low": 19,
-            "mode": 26,
-            "high": 40,
+            "low": 18,
+            "mode": 25,
+            "high": 39,
             "kind": "reported minimum absence"
           },
-          "dynasty_value": 25.86
+          "dynasty_value": 25.89
         },
         {
           "id": "2040",
@@ -3070,17 +3099,17 @@
           "age": 27,
           "storage": "active",
           "injury_status": null,
-          "mu": 24.0,
-          "sigma": 11.55,
-          "mu_unc": 2.36,
-          "play_prob": 0.476,
+          "mu": 23.81,
+          "sigma": 11.51,
+          "mu_unc": 2.3,
+          "play_prob": 0.492,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 25.68
+          "dynasty_value": 25.49
         },
         {
           "id": "2590",
@@ -3094,17 +3123,17 @@
           "age": 22,
           "storage": "active",
           "injury_status": null,
-          "mu": 20.3,
-          "sigma": 11.41,
-          "mu_unc": 1.99,
-          "play_prob": 0.81,
+          "mu": 20.56,
+          "sigma": 11.39,
+          "mu_unc": 1.95,
+          "play_prob": 0.817,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 23.9
+          "dynasty_value": 24.16
         },
         {
           "id": "1713",
@@ -3117,17 +3146,17 @@
           "age": 30,
           "storage": "active",
           "injury_status": null,
-          "mu": 23.51,
-          "sigma": 11.29,
-          "mu_unc": 2.26,
-          "play_prob": 0.524,
+          "mu": 23.08,
+          "sigma": 11.33,
+          "mu_unc": 2.22,
+          "play_prob": 0.539,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 22.73
+          "dynasty_value": 22.31
         },
         {
           "id": "1085",
@@ -3139,17 +3168,17 @@
           "age": 38,
           "storage": "active",
           "injury_status": null,
-          "mu": 34.04,
-          "sigma": 13.89,
-          "mu_unc": 2.67,
-          "play_prob": 0.588,
+          "mu": 33.82,
+          "sigma": 13.83,
+          "mu_unc": 2.61,
+          "play_prob": 0.601,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 21.51
+          "dynasty_value": 21.27
         },
         {
           "id": "2145",
@@ -3208,9 +3237,9 @@
           "age": 27,
           "storage": "active",
           "injury_status": null,
-          "mu": 17.62,
-          "sigma": 10.4,
-          "mu_unc": 1.69,
+          "mu": 17.56,
+          "sigma": 10.37,
+          "mu_unc": 1.66,
           "play_prob": 0.97,
           "inj": {
             "low": 0,
@@ -3218,7 +3247,7 @@
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 19.02
+          "dynasty_value": 18.96
         },
         {
           "id": "2494",
@@ -3255,18 +3284,18 @@
           "nba_team": "CLE",
           "age": 20,
           "storage": "taxi",
-          "injury_status": "GTD",
-          "mu": 16.21,
-          "sigma": 8.0,
-          "mu_unc": 1.6,
-          "play_prob": 0.761,
+          "injury_status": null,
+          "mu": 15.94,
+          "sigma": 7.96,
+          "mu_unc": 1.56,
+          "play_prob": 0.768,
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "high": 0,
+            "kind": "no current Out tag"
           },
-          "dynasty_value": 18.46
+          "dynasty_value": 18.18
         },
         {
           "id": "4880",
@@ -3394,7 +3423,7 @@
       "ties": 0,
       "pf": 1987.15,
       "pa": 1885.3,
-      "top9_mu": 234.94,
+      "top9_mu": 234.35,
       "base_playoff_prob": 0.3308,
       "base_top4_prob": 0.0124,
       "base_title_prob": 0.0062,
@@ -3416,12 +3445,12 @@
           "mu_unc": 2.85,
           "play_prob": 0.78,
           "inj": {
-            "low": 9,
-            "mode": 34,
-            "high": 136,
+            "low": 8,
+            "mode": 33,
+            "high": 135,
             "kind": "attributed scenario override"
           },
-          "dynasty_value": 36.92
+          "dynasty_value": 36.96
         },
         {
           "id": "1967",
@@ -3433,9 +3462,9 @@
           "age": 30,
           "storage": "active",
           "injury_status": null,
-          "mu": 32.77,
-          "sigma": 10.68,
-          "mu_unc": 1.71,
+          "mu": 32.68,
+          "sigma": 10.64,
+          "mu_unc": 1.68,
           "play_prob": 0.97,
           "inj": {
             "low": 0,
@@ -3443,7 +3472,7 @@
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 31.84
+          "dynasty_value": 31.74
         },
         {
           "id": "1988",
@@ -3480,17 +3509,17 @@
           "age": 26,
           "storage": "active",
           "injury_status": null,
-          "mu": 27.66,
-          "sigma": 12.22,
-          "mu_unc": 1.98,
-          "play_prob": 0.886,
+          "mu": 27.33,
+          "sigma": 12.25,
+          "mu_unc": 1.96,
+          "play_prob": 0.889,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 29.52
+          "dynasty_value": 29.19
         },
         {
           "id": "4882",
@@ -3503,17 +3532,17 @@
           "age": 19,
           "storage": "active",
           "injury_status": null,
-          "mu": 22.75,
-          "sigma": 9.64,
+          "mu": 22.32,
+          "sigma": 9.78,
           "mu_unc": 1.73,
-          "play_prob": 0.947,
+          "play_prob": 0.948,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 28.16
+          "dynasty_value": 27.76
         },
         {
           "id": "2566",
@@ -3550,9 +3579,9 @@
           "age": 27,
           "storage": "active",
           "injury_status": null,
-          "mu": 23.11,
-          "sigma": 10.31,
-          "mu_unc": 1.7,
+          "mu": 22.93,
+          "sigma": 10.29,
+          "mu_unc": 1.67,
           "play_prob": 0.97,
           "inj": {
             "low": 0,
@@ -3560,7 +3589,7 @@
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 25.39
+          "dynasty_value": 25.2
         },
         {
           "id": "2456",
@@ -3572,7 +3601,7 @@
           "nba_team": "SAC",
           "age": 26,
           "storage": "active",
-          "injury_status": null,
+          "injury_status": "DTD",
           "mu": 19.09,
           "sigma": 9.92,
           "mu_unc": 1.78,
@@ -3580,8 +3609,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
+            "high": 6,
+            "kind": "day-to-day"
           },
           "dynasty_value": 20.37
         },
@@ -3597,9 +3626,9 @@
           "age": 26,
           "storage": "active",
           "injury_status": null,
-          "mu": 17.98,
+          "mu": 18.29,
           "sigma": 9.54,
-          "mu_unc": 1.53,
+          "mu_unc": 1.51,
           "play_prob": 0.97,
           "inj": {
             "low": 0,
@@ -3607,7 +3636,7 @@
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 19.17
+          "dynasty_value": 19.47
         },
         {
           "id": "2091",
@@ -3621,17 +3650,17 @@
           "age": 30,
           "storage": "active",
           "injury_status": null,
-          "mu": 18.46,
-          "sigma": 8.97,
-          "mu_unc": 1.54,
-          "play_prob": 0.816,
+          "mu": 18.93,
+          "sigma": 9.04,
+          "mu_unc": 1.53,
+          "play_prob": 0.821,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 17.11
+          "dynasty_value": 17.59
         },
         {
           "id": "2053",
@@ -3644,17 +3673,17 @@
           "age": 26,
           "storage": "active",
           "injury_status": null,
-          "mu": 15.23,
-          "sigma": 8.62,
+          "mu": 15.18,
+          "sigma": 8.59,
           "mu_unc": 1.5,
-          "play_prob": 0.833,
+          "play_prob": 0.838,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 17.08
+          "dynasty_value": 17.03
         },
         {
           "id": "1240",
@@ -3666,10 +3695,10 @@
           "age": 37,
           "storage": "active",
           "injury_status": null,
-          "mu": 28.33,
-          "sigma": 12.18,
-          "mu_unc": 2.0,
-          "play_prob": 0.901,
+          "mu": 28.34,
+          "sigma": 12.14,
+          "mu_unc": 1.97,
+          "play_prob": 0.904,
           "inj": {
             "low": 0,
             "mode": 0,
@@ -3689,17 +3718,17 @@
           "age": 22,
           "storage": "active",
           "injury_status": null,
-          "mu": 13.94,
-          "sigma": 10.19,
-          "mu_unc": 1.63,
-          "play_prob": 0.945,
+          "mu": 14.04,
+          "sigma": 10.14,
+          "mu_unc": 1.6,
+          "play_prob": 0.947,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 16.03
+          "dynasty_value": 16.12
         },
         {
           "id": "1595",
@@ -3716,12 +3745,12 @@
           "mu_unc": 1.78,
           "play_prob": 0.864,
           "inj": {
-            "low": 30,
-            "mode": 37,
-            "high": 51,
+            "low": 29,
+            "mode": 36,
+            "high": 50,
             "kind": "reported re-evaluation, not return"
           },
-          "dynasty_value": 14.64
+          "dynasty_value": 14.67
         },
         {
           "id": "2260",
@@ -3759,11 +3788,11 @@
           "mu": 13.32,
           "sigma": 8.9,
           "mu_unc": 1.53,
-          "play_prob": 0.828,
+          "play_prob": 0.802,
           "inj": {
-            "low": 1,
-            "mode": 2,
-            "high": 6,
+            "low": 0,
+            "mode": 1,
+            "high": 5,
             "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 3.35
@@ -3849,7 +3878,7 @@
       "ties": 0,
       "pf": 2029.95,
       "pa": 2053.55,
-      "top9_mu": 238.44,
+      "top9_mu": 237.98,
       "base_playoff_prob": 0.6176,
       "base_top4_prob": 0.0576,
       "base_title_prob": 0.0214,
@@ -3866,9 +3895,9 @@
           "age": 29,
           "storage": "active",
           "injury_status": null,
-          "mu": 33.68,
-          "sigma": 12.43,
-          "mu_unc": 2.02,
+          "mu": 33.47,
+          "sigma": 12.41,
+          "mu_unc": 1.99,
           "play_prob": 0.97,
           "inj": {
             "low": 0,
@@ -3876,7 +3905,7 @@
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 35.14
+          "dynasty_value": 34.92
         },
         {
           "id": "2316",
@@ -3912,17 +3941,17 @@
           "age": 21,
           "storage": "active",
           "injury_status": null,
-          "mu": 25.04,
-          "sigma": 10.71,
-          "mu_unc": 1.78,
-          "play_prob": 0.947,
+          "mu": 25.0,
+          "sigma": 10.66,
+          "mu_unc": 1.75,
+          "play_prob": 0.949,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 29.22
+          "dynasty_value": 29.16
         },
         {
           "id": "2285",
@@ -3934,7 +3963,7 @@
           "nba_team": "BKN",
           "age": 26,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": null,
           "mu": 27.32,
           "sigma": 10.88,
           "mu_unc": 1.95,
@@ -3942,8 +3971,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "high": 0,
+            "kind": "no current Out tag"
           },
           "dynasty_value": 28.83
         },
@@ -3980,17 +4009,17 @@
           "age": 28,
           "storage": "active",
           "injury_status": null,
-          "mu": 26.35,
-          "sigma": 11.56,
-          "mu_unc": 1.85,
-          "play_prob": 0.945,
+          "mu": 26.14,
+          "sigma": 11.55,
+          "mu_unc": 1.83,
+          "play_prob": 0.947,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 28.04
+          "dynasty_value": 27.82
         },
         {
           "id": "2131",
@@ -4074,17 +4103,17 @@
           "age": 25,
           "storage": "active",
           "injury_status": null,
-          "mu": 20.2,
-          "sigma": 10.94,
-          "mu_unc": 1.77,
-          "play_prob": 0.917,
+          "mu": 20.24,
+          "sigma": 10.9,
+          "mu_unc": 1.75,
+          "play_prob": 0.919,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 21.73
+          "dynasty_value": 21.76
         },
         {
           "id": "2020",
@@ -4121,17 +4150,17 @@
           "age": 30,
           "storage": "active",
           "injury_status": null,
-          "mu": 19.09,
-          "sigma": 9.82,
-          "mu_unc": 1.59,
-          "play_prob": 0.924,
+          "mu": 19.26,
+          "sigma": 9.8,
+          "mu_unc": 1.57,
+          "play_prob": 0.926,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 17.94
+          "dynasty_value": 18.11
         },
         {
           "id": "2713",
@@ -4172,12 +4201,12 @@
           "mu_unc": 1.5,
           "play_prob": 0.97,
           "inj": {
-            "low": 19,
-            "mode": 20,
-            "high": 33,
+            "low": 18,
+            "mode": 19,
+            "high": 31,
             "kind": "ESPN estimate / next opportunity"
           },
-          "dynasty_value": 16.63
+          "dynasty_value": 16.67
         },
         {
           "id": "2716",
@@ -4190,16 +4219,16 @@
           "nba_team": "MIN",
           "age": 26,
           "storage": "active",
-          "injury_status": "GTD",
+          "injury_status": "Out",
           "mu": 12.71,
           "sigma": 9.92,
           "mu_unc": 1.63,
-          "play_prob": 0.793,
+          "play_prob": 0.769,
           "inj": {
             "low": 0,
-            "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "mode": 1,
+            "high": 5,
+            "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 13.99
         }
@@ -4283,7 +4312,7 @@
       "ties": 0,
       "pf": 2070.3,
       "pa": 2029.2,
-      "top9_mu": 264.52,
+      "top9_mu": 264.47,
       "base_playoff_prob": 0.9669,
       "base_top4_prob": 0.518,
       "base_title_prob": 0.1618,
@@ -4345,62 +4374,17 @@
           "age": 32,
           "storage": "active",
           "injury_status": null,
-          "mu": 32.91,
-          "sigma": 11.07,
-          "mu_unc": 1.93,
-          "play_prob": 0.735,
+          "mu": 32.71,
+          "sigma": 11.04,
+          "mu_unc": 1.89,
+          "play_prob": 0.742,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 30.88
-        },
-        {
-          "id": "1752",
-          "name": "Lauri Markkanen",
-          "positions": [
-            "PF",
-            "SF"
-          ],
-          "nba_team": "UTA",
-          "age": 29,
-          "storage": "active",
-          "injury_status": null,
-          "mu": 29.95,
-          "sigma": 11.97,
-          "mu_unc": 2.44,
-          "play_prob": 0.462,
-          "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
-          },
-          "dynasty_value": 30.39
-        },
-        {
-          "id": "2728",
-          "name": "Donovan Clingan",
-          "positions": [
-            "C"
-          ],
-          "nba_team": "POR",
-          "age": 22,
-          "storage": "active",
-          "injury_status": null,
-          "mu": 24.84,
-          "sigma": 10.86,
-          "mu_unc": 1.74,
-          "play_prob": 0.97,
-          "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
-          },
-          "dynasty_value": 29.21
+          "dynasty_value": 30.67
         },
         {
           "id": "4864",
@@ -4414,17 +4398,62 @@
           "age": 24,
           "storage": "active",
           "injury_status": null,
-          "mu": 25.53,
-          "sigma": 12.73,
-          "mu_unc": 2.36,
-          "play_prob": 0.943,
+          "mu": 26.22,
+          "sigma": 12.98,
+          "mu_unc": 2.37,
+          "play_prob": 0.945,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 28.86
+          "dynasty_value": 30.11
+        },
+        {
+          "id": "1752",
+          "name": "Lauri Markkanen",
+          "positions": [
+            "PF",
+            "SF"
+          ],
+          "nba_team": "UTA",
+          "age": 29,
+          "storage": "active",
+          "injury_status": null,
+          "mu": 29.14,
+          "sigma": 12.09,
+          "mu_unc": 2.42,
+          "play_prob": 0.478,
+          "inj": {
+            "low": 0,
+            "mode": 0,
+            "high": 0,
+            "kind": "no current Out tag"
+          },
+          "dynasty_value": 29.61
+        },
+        {
+          "id": "2728",
+          "name": "Donovan Clingan",
+          "positions": [
+            "C"
+          ],
+          "nba_team": "POR",
+          "age": 22,
+          "storage": "active",
+          "injury_status": null,
+          "mu": 24.77,
+          "sigma": 10.82,
+          "mu_unc": 1.71,
+          "play_prob": 0.97,
+          "inj": {
+            "low": 0,
+            "mode": 0,
+            "high": 0,
+            "kind": "no current Out tag"
+          },
+          "dynasty_value": 29.13
         },
         {
           "id": "4740",
@@ -4444,7 +4473,7 @@
           "inj": {
             "low": 0,
             "mode": 14,
-            "high": 166,
+            "high": 165,
             "kind": "no published timetable"
           },
           "dynasty_value": 27.1
@@ -4460,9 +4489,9 @@
           "age": 26,
           "storage": "active",
           "injury_status": null,
-          "mu": 24.29,
-          "sigma": 10.56,
-          "mu_unc": 1.71,
+          "mu": 24.43,
+          "sigma": 10.52,
+          "mu_unc": 1.69,
           "play_prob": 0.97,
           "inj": {
             "low": 0,
@@ -4470,7 +4499,7 @@
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 26.63
+          "dynasty_value": 26.76
         },
         {
           "id": "2055",
@@ -4484,9 +4513,9 @@
           "age": 28,
           "storage": "active",
           "injury_status": null,
-          "mu": 24.64,
-          "sigma": 10.1,
-          "mu_unc": 1.64,
+          "mu": 24.84,
+          "sigma": 10.09,
+          "mu_unc": 1.62,
           "play_prob": 0.97,
           "inj": {
             "low": 0,
@@ -4494,7 +4523,7 @@
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 25.97
+          "dynasty_value": 26.16
         },
         {
           "id": "2476",
@@ -4512,12 +4541,12 @@
           "mu_unc": 2.94,
           "play_prob": 0.64,
           "inj": {
-            "low": 70,
-            "mode": 80,
-            "high": 140,
+            "low": 69,
+            "mode": 79,
+            "high": 139,
             "kind": "reported approximate duration"
           },
-          "dynasty_value": 23.79
+          "dynasty_value": 23.83
         },
         {
           "id": "2440",
@@ -4534,12 +4563,12 @@
           "mu_unc": 3.01,
           "play_prob": 0.747,
           "inj": {
-            "low": 8,
-            "mode": 53,
-            "high": 98,
+            "low": 7,
+            "mode": 52,
+            "high": 97,
             "kind": "imprecise extended absence"
           },
-          "dynasty_value": 23.35
+          "dynasty_value": 23.39
         },
         {
           "id": "4888",
@@ -4644,17 +4673,17 @@
           "age": 31,
           "storage": "active",
           "injury_status": null,
-          "mu": 18.88,
-          "sigma": 10.62,
-          "mu_unc": 1.85,
-          "play_prob": 0.774,
+          "mu": 18.78,
+          "sigma": 10.57,
+          "mu_unc": 1.81,
+          "play_prob": 0.781,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 16.88
+          "dynasty_value": 16.78
         },
         {
           "id": "4881",
@@ -4695,9 +4724,9 @@
           "mu_unc": 1.98,
           "play_prob": 0.97,
           "inj": {
-            "low": 3,
-            "mode": 10,
-            "high": 24,
+            "low": 2,
+            "mode": 9,
+            "high": 23,
             "kind": "reported minimum absence"
           },
           "dynasty_value": 13.53
@@ -4781,7 +4810,7 @@
       "ties": 0,
       "pf": 1697.15,
       "pa": 2151.5,
-      "top9_mu": 217.54,
+      "top9_mu": 217.88,
       "base_playoff_prob": 0.013,
       "base_top4_prob": 0.0003,
       "base_title_prob": 0.0001,
@@ -4803,12 +4832,12 @@
           "mu_unc": 2.52,
           "play_prob": 0.756,
           "inj": {
-            "low": 14,
-            "mode": 21,
-            "high": 35,
+            "low": 13,
+            "mode": 20,
+            "high": 34,
             "kind": "reported minimum absence"
           },
-          "dynasty_value": 30.03
+          "dynasty_value": 30.06
         },
         {
           "id": "1648",
@@ -4821,17 +4850,17 @@
           "age": 30,
           "storage": "active",
           "injury_status": null,
-          "mu": 29.51,
-          "sigma": 10.86,
-          "mu_unc": 1.76,
-          "play_prob": 0.948,
+          "mu": 29.12,
+          "sigma": 10.91,
+          "mu_unc": 1.75,
+          "play_prob": 0.95,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 28.63
+          "dynasty_value": 28.24
         },
         {
           "id": "1739",
@@ -4868,17 +4897,17 @@
           "age": 24,
           "storage": "active",
           "injury_status": null,
-          "mu": 22.68,
-          "sigma": 11.29,
-          "mu_unc": 1.91,
-          "play_prob": 0.88,
+          "mu": 23.14,
+          "sigma": 11.32,
+          "mu_unc": 1.89,
+          "play_prob": 0.884,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 24.75
+          "dynasty_value": 25.22
         },
         {
           "id": "1872",
@@ -4895,9 +4924,9 @@
           "mu_unc": 1.72,
           "play_prob": 0.887,
           "inj": {
-            "low": 2,
-            "mode": 3,
-            "high": 7,
+            "low": 1,
+            "mode": 2,
+            "high": 6,
             "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 24.62
@@ -4913,17 +4942,17 @@
           "age": 26,
           "storage": "active",
           "injury_status": null,
-          "mu": 20.45,
-          "sigma": 11.93,
-          "mu_unc": 2.18,
-          "play_prob": 0.671,
+          "mu": 20.64,
+          "sigma": 11.88,
+          "mu_unc": 2.13,
+          "play_prob": 0.681,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 22.23
+          "dynasty_value": 22.41
         },
         {
           "id": "2461",
@@ -4983,9 +5012,9 @@
           "age": 26,
           "storage": "active",
           "injury_status": null,
-          "mu": 19.36,
-          "sigma": 10.28,
-          "mu_unc": 1.62,
+          "mu": 19.88,
+          "sigma": 10.45,
+          "mu_unc": 1.63,
           "play_prob": 0.97,
           "inj": {
             "low": 0,
@@ -4993,7 +5022,7 @@
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 20.72
+          "dynasty_value": 21.29
         },
         {
           "id": "1526",
@@ -5005,16 +5034,16 @@
           "nba_team": "SAC",
           "age": 31,
           "storage": "reserve",
-          "injury_status": "Out",
+          "injury_status": null,
           "mu": 22.35,
           "sigma": 11.56,
           "mu_unc": 2.08,
-          "play_prob": 0.767,
+          "play_prob": 0.717,
           "inj": {
-            "low": 4,
-            "mode": 11,
-            "high": 25,
-            "kind": "reported minimum absence"
+            "low": 0,
+            "mode": 0,
+            "high": 0,
+            "kind": "no current Out tag"
           },
           "dynasty_value": 20.59
         },
@@ -5098,17 +5127,17 @@
           "age": 34,
           "storage": "active",
           "injury_status": null,
-          "mu": 22.5,
-          "sigma": 11.21,
-          "mu_unc": 1.82,
-          "play_prob": 0.919,
+          "mu": 22.77,
+          "sigma": 11.19,
+          "mu_unc": 1.79,
+          "play_prob": 0.922,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 16.01
+          "dynasty_value": 16.26
         },
         {
           "id": "1487",
@@ -5142,17 +5171,17 @@
           "age": 20,
           "storage": "active",
           "injury_status": null,
-          "mu": 10.37,
-          "sigma": 8.35,
+          "mu": 10.21,
+          "sigma": 8.31,
           "mu_unc": 1.5,
-          "play_prob": 0.897,
+          "play_prob": 0.9,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 13.61
+          "dynasty_value": 13.44
         },
         {
           "id": "2622",
@@ -5166,8 +5195,8 @@
           "age": 22,
           "storage": "active",
           "injury_status": null,
-          "mu": 10.02,
-          "sigma": 7.86,
+          "mu": 10.1,
+          "sigma": 7.85,
           "mu_unc": 1.5,
           "play_prob": 0.97,
           "inj": {
@@ -5176,7 +5205,7 @@
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 12.44
+          "dynasty_value": 12.51
         },
         {
           "id": "1081",
@@ -5190,17 +5219,17 @@
           "age": 36,
           "storage": "active",
           "injury_status": null,
-          "mu": 16.82,
-          "sigma": 9.19,
-          "mu_unc": 1.51,
-          "play_prob": 0.927,
+          "mu": 16.79,
+          "sigma": 9.15,
+          "mu_unc": 1.5,
+          "play_prob": 0.929,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 6.01
+          "dynasty_value": 5.97
         }
       ],
       "picks": [
@@ -5285,11 +5314,12 @@
           "value": 4.0
         }
       ],
-      "current_locks_sum": 114.2,
+      "current_locks_sum": 153.5,
       "locked_ids": [
         "1350",
         "1809",
         "1998",
+        "2568",
         "2752"
       ]
     },
@@ -5302,7 +5332,7 @@
       "ties": 0,
       "pf": 2091.75,
       "pa": 2036.8,
-      "top9_mu": 276.68,
+      "top9_mu": 276.98,
       "base_playoff_prob": 0.9071,
       "base_top4_prob": 0.2966,
       "base_title_prob": 0.0807,
@@ -5371,9 +5401,9 @@
           "mu_unc": 2.93,
           "play_prob": 0.3,
           "inj": {
-            "low": 9,
-            "mode": 10,
-            "high": 18,
+            "low": 8,
+            "mode": 9,
+            "high": 16,
             "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 28.12
@@ -5395,12 +5425,12 @@
           "mu_unc": 2.19,
           "play_prob": 0.355,
           "inj": {
-            "low": 79,
-            "mode": 80,
-            "high": 108,
+            "low": 78,
+            "mode": 79,
+            "high": 107,
             "kind": "ESPN estimate / next opportunity"
           },
-          "dynasty_value": 24.86
+          "dynasty_value": 24.9
         },
         {
           "id": "2726",
@@ -5413,9 +5443,9 @@
           "age": 22,
           "storage": "active",
           "injury_status": null,
-          "mu": 19.92,
-          "sigma": 11.56,
-          "mu_unc": 1.83,
+          "mu": 20.02,
+          "sigma": 11.52,
+          "mu_unc": 1.8,
           "play_prob": 0.97,
           "inj": {
             "low": 0,
@@ -5423,7 +5453,30 @@
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 24.46
+          "dynasty_value": 24.55
+        },
+        {
+          "id": "2255",
+          "name": "Ayo Dosunmu",
+          "positions": [
+            "PG",
+            "SG"
+          ],
+          "nba_team": "MIN",
+          "age": 26,
+          "storage": "active",
+          "injury_status": null,
+          "mu": 22.79,
+          "sigma": 10.96,
+          "mu_unc": 1.71,
+          "play_prob": 0.963,
+          "inj": {
+            "low": 0,
+            "mode": 0,
+            "high": 0,
+            "kind": "no current Out tag"
+          },
+          "dynasty_value": 24.33
         },
         {
           "id": "1934",
@@ -5449,29 +5502,6 @@
           "dynasty_value": 24.16
         },
         {
-          "id": "2255",
-          "name": "Ayo Dosunmu",
-          "positions": [
-            "PG",
-            "SG"
-          ],
-          "nba_team": "MIN",
-          "age": 26,
-          "storage": "active",
-          "injury_status": null,
-          "mu": 22.56,
-          "sigma": 10.96,
-          "mu_unc": 1.73,
-          "play_prob": 0.962,
-          "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
-          },
-          "dynasty_value": 24.1
-        },
-        {
           "id": "2474",
           "name": "Moussa Diabaté",
           "positions": [
@@ -5482,17 +5512,17 @@
           "age": 24,
           "storage": "active",
           "injury_status": null,
-          "mu": 20.4,
-          "sigma": 9.88,
-          "mu_unc": 1.69,
-          "play_prob": 0.869,
+          "mu": 20.62,
+          "sigma": 9.87,
+          "mu_unc": 1.67,
+          "play_prob": 0.874,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 23.02
+          "dynasty_value": 23.24
         },
         {
           "id": "1054",
@@ -5528,8 +5558,8 @@
           "age": 27,
           "storage": "active",
           "injury_status": null,
-          "mu": 20.82,
-          "sigma": 8.39,
+          "mu": 20.69,
+          "sigma": 8.37,
           "mu_unc": 1.5,
           "play_prob": 0.97,
           "inj": {
@@ -5538,7 +5568,7 @@
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 22.62
+          "dynasty_value": 22.48
         },
         {
           "id": "4883",
@@ -5551,17 +5581,17 @@
           "age": 21,
           "storage": "taxi",
           "injury_status": null,
-          "mu": 17.75,
-          "sigma": 9.96,
-          "mu_unc": 1.79,
-          "play_prob": 0.92,
+          "mu": 18.06,
+          "sigma": 9.86,
+          "mu_unc": 1.74,
+          "play_prob": 0.948,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 20.14
+          "dynasty_value": 22.02
         },
         {
           "id": "1583",
@@ -5572,18 +5602,18 @@
           "nba_team": "UTA",
           "age": 32,
           "storage": "active",
-          "injury_status": "GTD",
-          "mu": 21.18,
-          "sigma": 10.56,
-          "mu_unc": 2.31,
-          "play_prob": 0.371,
+          "injury_status": null,
+          "mu": 21.48,
+          "sigma": 10.53,
+          "mu_unc": 2.25,
+          "play_prob": 0.389,
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "high": 0,
+            "kind": "no current Out tag"
           },
-          "dynasty_value": 19.02
+          "dynasty_value": 19.31
         },
         {
           "id": "2299",
@@ -5597,17 +5627,17 @@
           "age": 27,
           "storage": "active",
           "injury_status": null,
-          "mu": 17.29,
-          "sigma": 11.08,
-          "mu_unc": 1.8,
-          "play_prob": 0.948,
+          "mu": 17.38,
+          "sigma": 11.04,
+          "mu_unc": 1.77,
+          "play_prob": 0.95,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 18.86
+          "dynasty_value": 18.94
         },
         {
           "id": "1585",
@@ -5620,17 +5650,17 @@
           "age": 31,
           "storage": "active",
           "injury_status": null,
-          "mu": 19.79,
-          "sigma": 10.65,
-          "mu_unc": 1.77,
-          "play_prob": 0.908,
+          "mu": 19.68,
+          "sigma": 10.62,
+          "mu_unc": 1.75,
+          "play_prob": 0.911,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 18.7
+          "dynasty_value": 18.58
         },
         {
           "id": "1000",
@@ -5649,12 +5679,12 @@
           "mu_unc": 2.52,
           "play_prob": 0.3,
           "inj": {
-            "low": 33,
-            "mode": 34,
-            "high": 54,
+            "low": 32,
+            "mode": 33,
+            "high": 52,
             "kind": "ESPN estimate / next opportunity"
           },
-          "dynasty_value": 18.44
+          "dynasty_value": 18.48
         },
         {
           "id": "1972",
@@ -5666,18 +5696,18 @@
           "nba_team": "GSW",
           "age": 28,
           "storage": "active",
-          "injury_status": "GTD",
-          "mu": 16.42,
-          "sigma": 10.22,
-          "mu_unc": 1.75,
-          "play_prob": 0.872,
+          "injury_status": null,
+          "mu": 16.36,
+          "sigma": 10.17,
+          "mu_unc": 1.72,
+          "play_prob": 0.876,
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "high": 0,
+            "kind": "no current Out tag"
           },
-          "dynasty_value": 17.78
+          "dynasty_value": 17.7
         },
         {
           "id": "2753",
@@ -5690,17 +5720,17 @@
           "age": 23,
           "storage": "active",
           "injury_status": null,
-          "mu": 15.37,
-          "sigma": 8.35,
+          "mu": 15.29,
+          "sigma": 8.32,
           "mu_unc": 1.5,
-          "play_prob": 0.962,
+          "play_prob": 0.963,
           "inj": {
             "low": 0,
             "mode": 0,
             "high": 0,
             "kind": "no current Out tag"
           },
-          "dynasty_value": 16.66
+          "dynasty_value": 16.57
         },
         {
           "id": "1074",
@@ -5740,7 +5770,7 @@
           "mu": 7.86,
           "sigma": 9.22,
           "mu_unc": 2.46,
-          "play_prob": 0.405,
+          "play_prob": 0.392,
           "inj": {
             "low": 0,
             "mode": 0,
@@ -5823,7 +5853,6 @@
   ],
   "nba_week_counts": {
     "ATL": {
-      "8": 1,
       "9": 4,
       "10": 3,
       "11": 3,
@@ -5877,7 +5906,6 @@
       "23": 3
     },
     "CHA": {
-      "8": 1,
       "9": 4,
       "10": 4,
       "11": 4,
@@ -5913,7 +5941,6 @@
       "23": 4
     },
     "CLE": {
-      "8": 1,
       "9": 4,
       "10": 3,
       "11": 4,
@@ -5948,7 +5975,6 @@
       "23": 4
     },
     "DEN": {
-      "8": 1,
       "9": 3,
       "10": 4,
       "11": 4,
@@ -5984,7 +6010,6 @@
       "23": 4
     },
     "GSW": {
-      "8": 1,
       "9": 4,
       "10": 4,
       "11": 3,
@@ -6090,7 +6115,6 @@
       "23": 4
     },
     "MIA": {
-      "8": 1,
       "9": 4,
       "10": 4,
       "11": 3,
@@ -6125,7 +6149,6 @@
       "23": 4
     },
     "MIN": {
-      "8": 1,
       "9": 3,
       "10": 4,
       "11": 4,
@@ -6161,7 +6184,6 @@
       "23": 3
     },
     "NYK": {
-      "8": 1,
       "9": 3,
       "10": 4,
       "11": 3,
@@ -6197,7 +6219,6 @@
       "23": 4
     },
     "ORL": {
-      "8": 1,
       "9": 4,
       "10": 4,
       "11": 4,
@@ -6215,7 +6236,6 @@
       "23": 4
     },
     "PHI": {
-      "8": 1,
       "9": 2,
       "10": 4,
       "11": 3,
@@ -6233,7 +6253,6 @@
       "23": 4
     },
     "PHX": {
-      "8": 1,
       "9": 4,
       "10": 3,
       "11": 4,
@@ -6251,7 +6270,6 @@
       "23": 4
     },
     "POR": {
-      "8": 1,
       "9": 3,
       "10": 4,
       "11": 2,
@@ -6323,7 +6341,6 @@
       "23": 4
     },
     "UTA": {
-      "8": 1,
       "9": 4,
       "10": 3,
       "11": 3,
@@ -6341,7 +6358,6 @@
       "23": 4
     },
     "WAS": {
-      "8": 1,
       "9": 4,
       "10": 4,
       "11": 3,
