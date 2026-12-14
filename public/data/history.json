@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-13T18:33:03-05:00",
+  "asof_et": "2026-12-14T05:05:17-05:00",
   "scoring_era_note": "2026 league scoring records only; the 2025 league season used a different scoring system and is excluded.",
   "current_season": {
     "season": "2026",
@@ -535,9 +535,178 @@
           "team_name": "braxtond12",
           "points": 115.15
         }
+      },
+      {
+        "week": 8,
+        "source": "graphql",
+        "matchups": [
+          {
+            "matchup_id": 1,
+            "r1": 3,
+            "team1": "The Slim Reapers",
+            "p1": 312.15,
+            "r2": 7,
+            "team2": "Oui Oui Buckets",
+            "p2": 328.45,
+            "winner": 7
+          },
+          {
+            "matchup_id": 2,
+            "r1": 5,
+            "team1": "braxtond12",
+            "p1": 106.5,
+            "r2": 10,
+            "team2": "mclamikey",
+            "p2": 284.05,
+            "winner": 10
+          },
+          {
+            "matchup_id": 3,
+            "r1": 2,
+            "team1": "Ants in your pants",
+            "p1": 237.3,
+            "r2": 8,
+            "team2": "ANTman",
+            "p2": 241.05,
+            "winner": 8
+          },
+          {
+            "matchup_id": 4,
+            "r1": 4,
+            "team1": "WolfmanSupreme",
+            "p1": 352.0,
+            "r2": 11,
+            "team2": "CD3shootershoot",
+            "p2": 227.5,
+            "winner": 4
+          },
+          {
+            "matchup_id": 5,
+            "r1": 6,
+            "team1": "Guru’s Guys",
+            "p1": 217.95,
+            "r2": 9,
+            "team2": "Young and Rested",
+            "p2": 296.5,
+            "winner": 9
+          },
+          {
+            "matchup_id": 6,
+            "r1": 1,
+            "team1": "WWJJJD?",
+            "p1": 249.65,
+            "r2": 12,
+            "team2": "Luka's Stepback Society",
+            "p2": 261.5,
+            "winner": 12
+          }
+        ],
+        "high_scorer": {
+          "roster_id": 4,
+          "team_name": "WolfmanSupreme",
+          "points": 352.0
+        },
+        "low_scorer": {
+          "roster_id": 5,
+          "team_name": "braxtond12",
+          "points": 106.5
+        }
       }
     ],
     "weekly_reports": [
+      {
+        "week": 8,
+        "title": "Week 8 League Report",
+        "date_range": "2026-12-07 to 2026-12-13",
+        "totw_score": 495.75,
+        "totw_mvp": {
+          "player_id": "2577",
+          "player": "Victor Wembanyama",
+          "team": "SAS",
+          "pos": "C",
+          "score": 78.5,
+          "fp": 78.5,
+          "total_fp": 171.75,
+          "games": 3,
+          "date": "2026-12-13",
+          "opp": "LAC",
+          "owner": "Dawniscoming",
+          "team_name": "Oui Oui Buckets",
+          "owner_rid": 7,
+          "slot": "C"
+        },
+        "high_team": {
+          "team_name": "WolfmanSupreme",
+          "points": 352.0
+        },
+        "low_team": {
+          "team_name": "braxtond12",
+          "points": 106.5
+        },
+        "league_avg_score": 259.55,
+        "matchups": [
+          {
+            "matchup_id": 1,
+            "r1": 3,
+            "team1": "The Slim Reapers",
+            "p1": 312.15,
+            "r2": 7,
+            "team2": "Oui Oui Buckets",
+            "p2": 328.45,
+            "winner": 7
+          },
+          {
+            "matchup_id": 2,
+            "r1": 5,
+            "team1": "braxtond12",
+            "p1": 106.5,
+            "r2": 10,
+            "team2": "mclamikey",
+            "p2": 284.05,
+            "winner": 10
+          },
+          {
+            "matchup_id": 3,
+            "r1": 2,
+            "team1": "Ants in your pants",
+            "p1": 237.3,
+            "r2": 8,
+            "team2": "ANTman",
+            "p2": 241.05,
+            "winner": 8
+          },
+          {
+            "matchup_id": 4,
+            "r1": 4,
+            "team1": "WolfmanSupreme",
+            "p1": 352.0,
+            "r2": 11,
+            "team2": "CD3shootershoot",
+            "p2": 227.5,
+            "winner": 4
+          },
+          {
+            "matchup_id": 5,
+            "r1": 6,
+            "team1": "Guru’s Guys",
+            "p1": 217.95,
+            "r2": 9,
+            "team2": "Young and Rested",
+            "p2": 296.5,
+            "winner": 9
+          },
+          {
+            "matchup_id": 6,
+            "r1": 1,
+            "team1": "WWJJJD?",
+            "p1": 249.65,
+            "r2": 12,
+            "team2": "Luka's Stepback Society",
+            "p2": 261.5,
+            "winner": 12
+          }
+        ]
+      },
       {
         "week": 7,
         "title": "Week 7 League Report",
@@ -1236,6 +1405,13 @@
     },
     {
       "season": "2026",
+      "week": 8,
+      "team": "WolfmanSupreme",
+      "points": 352.0,
+      "opp": "CD3shootershoot"
+    },
+    {
+      "season": "2026",
       "week": 4,
       "team": "WolfmanSupreme",
       "points": 350.5,
@@ -1285,6 +1461,13 @@
     },
     {
       "season": "2026",
+      "week": 8,
+      "team": "Oui Oui Buckets",
+      "points": 328.45,
+      "opp": "The Slim Reapers"
+    },
+    {
+      "season": "2026",
       "week": 7,
       "team": "mclamikey",
       "points": 327.85,
@@ -1327,6 +1510,13 @@
     },
     {
       "season": "2026",
+      "week": 8,
+      "team": "The Slim Reapers",
+      "points": 312.15,
+      "opp": "Oui Oui Buckets"
+    },
+    {
+      "season": "2026",
       "week": 1,
       "team": "CD3shootershoot",
       "points": 311.65,
@@ -1345,27 +1535,6 @@
       "team": "Luka's Stepback Society",
       "points": 309.25,
       "opp": "ANTman"
-    },
-    {
-      "season": "2026",
-      "week": 7,
-      "team": "WolfmanSupreme",
-      "points": 308.4,
-      "opp": "mclamikey"
-    },
-    {
-      "season": "2026",
-      "week": 3,
-      "team": "WolfmanSupreme",
-      "points": 307.9,
-      "opp": "Guru’s Guys"
-    },
-    {
-      "season": "2026",
-      "week": 5,
-      "team": "Guru’s Guys",
-      "points": 307.6,
-      "opp": "mclamikey"
     }
   ]
 }
