@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-16T13:42:01-05:00",
+  "asof_et": "2026-12-16T17:51:34-05:00",
   "asof_date": "2026-12-16",
   "season_monday": "2026-10-19",
   "current_week": 9,
@@ -1782,7 +1782,7 @@
           "nba_team": "MIN",
           "age": 26,
           "storage": "active",
-          "injury_status": null,
+          "injury_status": "GTD",
           "mu": 15.43,
           "sigma": 10.25,
           "mu_unc": 1.58,
@@ -1790,8 +1790,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
+            "high": 6,
+            "kind": "day-to-day"
           },
           "dynasty_value": 16.79
         },
@@ -2930,7 +2930,7 @@
           "nba_team": "SAS",
           "age": 22,
           "storage": "active",
-          "injury_status": null,
+          "injury_status": "GTD",
           "mu": 48.48,
           "sigma": 14.32,
           "mu_unc": 2.24,
@@ -2938,8 +2938,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
+            "high": 6,
+            "kind": "day-to-day"
           },
           "dynasty_value": 55.21
         },
@@ -2991,29 +2991,6 @@
           "dynasty_value": 32.66
         },
         {
-          "id": "4862",
-          "name": "Caleb Wilson",
-          "positions": [
-            "PF",
-            "SF"
-          ],
-          "nba_team": "CHI",
-          "age": 20,
-          "storage": "reserve",
-          "injury_status": "Out",
-          "mu": 24.14,
-          "sigma": 13.37,
-          "mu_unc": 3.34,
-          "play_prob": 0.524,
-          "inj": {
-            "low": 4,
-            "mode": 5,
-            "high": 10,
-            "kind": "ESPN estimate / next opportunity"
-          },
-          "dynasty_value": 29.73
-        },
-        {
           "id": "2441",
           "name": "Walker Kessler",
           "positions": [
@@ -3034,6 +3011,29 @@
             "kind": "no current Out tag"
           },
           "dynasty_value": 29.66
+        },
+        {
+          "id": "4862",
+          "name": "Caleb Wilson",
+          "positions": [
+            "PF",
+            "SF"
+          ],
+          "nba_team": "CHI",
+          "age": 20,
+          "storage": "reserve",
+          "injury_status": "Out",
+          "mu": 24.14,
+          "sigma": 13.37,
+          "mu_unc": 3.34,
+          "play_prob": 0.492,
+          "inj": {
+            "low": 14,
+            "mode": 21,
+            "high": 35,
+            "kind": "reported re-evaluation, not return"
+          },
+          "dynasty_value": 28.98
         },
         {
           "id": "2445",
@@ -3137,16 +3137,16 @@
           "nba_team": "GSW",
           "age": 38,
           "storage": "active",
-          "injury_status": "GTD",
+          "injury_status": "Out",
           "mu": 34.38,
           "sigma": 13.86,
           "mu_unc": 2.57,
           "play_prob": 0.613,
           "inj": {
-            "low": 0,
-            "mode": 0,
+            "low": 1,
+            "mode": 2,
             "high": 6,
-            "kind": "day-to-day"
+            "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 21.85
         },
@@ -3618,7 +3618,7 @@
           "nba_team": "SAC",
           "age": 26,
           "storage": "active",
-          "injury_status": "GTD",
+          "injury_status": null,
           "mu": 19.09,
           "sigma": 9.92,
           "mu_unc": 1.78,
@@ -3626,8 +3626,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "high": 0,
+            "kind": "no current Out tag"
           },
           "dynasty_value": 20.37
         },
@@ -4278,16 +4278,16 @@
           "nba_team": "MIN",
           "age": 26,
           "storage": "active",
-          "injury_status": "GTD",
+          "injury_status": "Out",
           "mu": 12.71,
           "sigma": 9.92,
           "mu_unc": 1.63,
           "play_prob": 0.747,
           "inj": {
-            "low": 0,
-            "mode": 0,
+            "low": 1,
+            "mode": 2,
             "high": 6,
-            "kind": "day-to-day"
+            "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 13.99
         }
@@ -5226,16 +5226,16 @@
           "nba_team": "SAS",
           "age": 34,
           "storage": "active",
-          "injury_status": null,
+          "injury_status": "Out",
           "mu": 21.26,
           "sigma": 9.48,
           "mu_unc": 2.3,
           "play_prob": 0.3,
           "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
+            "low": 1,
+            "mode": 2,
+            "high": 6,
+            "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 13.43
         },
