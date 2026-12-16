@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-16T02:36:34-05:00",
+  "asof_et": "2026-12-16T13:42:01-05:00",
   "asof_date": "2026-12-16",
   "season_monday": "2026-10-19",
   "current_week": 9,
@@ -30,7 +30,7 @@
           "nba_team": "HOU",
           "age": 24,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "mu": 34.98,
           "sigma": 12.39,
           "mu_unc": 2.01,
@@ -75,7 +75,7 @@
           "nba_team": "DET",
           "age": 23,
           "storage": "reserve",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "mu": 29.01,
           "sigma": 11.91,
           "mu_unc": 2.89,
@@ -283,7 +283,7 @@
           "nba_team": "BKN",
           "age": 25,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": null,
           "mu": 18.81,
           "sigma": 10.4,
           "mu_unc": 1.64,
@@ -291,8 +291,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "high": 0,
+            "kind": "no current Out tag"
           },
           "dynasty_value": 21.11
         },
@@ -645,7 +645,7 @@
           "nba_team": "SAS",
           "age": 20,
           "storage": "active",
-          "injury_status": "Out",
+          "injury_status": "GTD",
           "mu": 23.97,
           "sigma": 9.58,
           "mu_unc": 1.67,
@@ -653,8 +653,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 4,
-            "kind": "ESPN estimate / next opportunity"
+            "high": 6,
+            "kind": "day-to-day"
           },
           "dynasty_value": 28.62
         },
@@ -872,16 +872,16 @@
           "nba_team": "MIN",
           "age": 20,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "Out",
           "mu": 11.44,
           "sigma": 9.66,
           "mu_unc": 1.59,
           "play_prob": 0.801,
           "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "low": 7,
+            "mode": 14,
+            "high": 28,
+            "kind": "reported re-evaluation, not return"
           },
           "dynasty_value": 15.01
         },
@@ -1210,16 +1210,16 @@
           "nba_team": "BOS",
           "age": 32,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "Out",
           "mu": 24.38,
           "sigma": 9.15,
           "mu_unc": 1.5,
           "play_prob": 0.955,
           "inj": {
-            "low": 0,
-            "mode": 0,
+            "low": 1,
+            "mode": 2,
             "high": 6,
-            "kind": "day-to-day"
+            "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 20.97
         },
@@ -1256,7 +1256,7 @@
           "nba_team": "DET",
           "age": 27,
           "storage": "active",
-          "injury_status": null,
+          "injury_status": "GTD",
           "mu": 18.09,
           "sigma": 10.64,
           "mu_unc": 1.94,
@@ -1264,8 +1264,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
+            "high": 6,
+            "kind": "day-to-day"
           },
           "dynasty_value": 19.55
         },
@@ -1349,7 +1349,7 @@
           "nba_team": "TOR",
           "age": 25,
           "storage": "active",
-          "injury_status": null,
+          "injury_status": "GTD",
           "mu": 9.97,
           "sigma": 7.88,
           "mu_unc": 1.5,
@@ -1357,8 +1357,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
+            "high": 6,
+            "kind": "day-to-day"
           },
           "dynasty_value": 11.64
         }
@@ -1643,7 +1643,7 @@
           "nba_team": "WAS",
           "age": 21,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": null,
           "mu": 20.35,
           "sigma": 11.51,
           "mu_unc": 1.82,
@@ -1651,8 +1651,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "high": 0,
+            "kind": "no current Out tag"
           },
           "dynasty_value": 25.62
         },
@@ -2155,7 +2155,7 @@
           "nba_team": "MIL",
           "age": 31,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "mu": 17.72,
           "sigma": 9.96,
           "mu_unc": 1.62,
@@ -2248,16 +2248,16 @@
           "nba_team": "POR",
           "age": 36,
           "storage": "active",
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "mu": 22.06,
           "sigma": 10.26,
           "mu_unc": 1.69,
-          "play_prob": 0.83,
+          "play_prob": 0.805,
           "inj": {
             "low": 0,
-            "mode": 1,
-            "high": 5,
-            "kind": "ESPN estimate / next opportunity"
+            "mode": 0,
+            "high": 6,
+            "kind": "day-to-day"
           },
           "dynasty_value": 11.53
         },
@@ -2406,7 +2406,7 @@
           "nba_team": "IND",
           "age": 26,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "mu": 33.63,
           "sigma": 11.12,
           "mu_unc": 2.87,
@@ -2593,7 +2593,7 @@
           "nba_team": "TOR",
           "age": 21,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "mu": 15.63,
           "sigma": 9.9,
           "mu_unc": 1.75,
@@ -2753,16 +2753,16 @@
           "nba_team": "MIL",
           "age": 20,
           "storage": "taxi",
-          "injury_status": "DTD",
+          "injury_status": "Out",
           "mu": 9.24,
           "sigma": 8.28,
           "mu_unc": 1.5,
           "play_prob": 0.867,
           "inj": {
-            "low": 0,
-            "mode": 0,
+            "low": 1,
+            "mode": 2,
             "high": 6,
-            "kind": "day-to-day"
+            "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 11.56
         },
@@ -3137,7 +3137,7 @@
           "nba_team": "GSW",
           "age": 38,
           "storage": "active",
-          "injury_status": null,
+          "injury_status": "GTD",
           "mu": 34.38,
           "sigma": 13.86,
           "mu_unc": 2.57,
@@ -3145,8 +3145,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
+            "high": 6,
+            "kind": "day-to-day"
           },
           "dynasty_value": 21.85
         },
@@ -3618,7 +3618,7 @@
           "nba_team": "SAC",
           "age": 26,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "mu": 19.09,
           "sigma": 9.92,
           "mu_unc": 1.78,
@@ -3846,7 +3846,7 @@
           "nba_team": "GSW",
           "age": 36,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "mu": 13.26,
           "sigma": 8.87,
           "mu_unc": 1.5,
@@ -4114,16 +4114,16 @@
           "nba_team": "DAL",
           "age": 28,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "Out",
           "mu": 21.12,
           "sigma": 10.05,
           "mu_unc": 1.65,
           "play_prob": 0.864,
           "inj": {
             "low": 0,
-            "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "mode": 1,
+            "high": 5,
+            "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 23.33
         },
@@ -4137,7 +4137,7 @@
           "nba_team": "BOS",
           "age": 28,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": null,
           "mu": 21.38,
           "sigma": 11.26,
           "mu_unc": 1.78,
@@ -4145,8 +4145,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "high": 0,
+            "kind": "no current Out tag"
           },
           "dynasty_value": 23.0
         },
@@ -4278,7 +4278,7 @@
           "nba_team": "MIN",
           "age": 26,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "mu": 12.71,
           "sigma": 9.92,
           "mu_unc": 1.63,
@@ -4850,8 +4850,10 @@
           "value": 4.0
         }
       ],
-      "current_locks_sum": 38.05,
+      "current_locks_sum": 98.7,
       "locked_ids": [
+        "1511",
+        "2136",
         "4871"
       ]
     },
@@ -5374,7 +5376,7 @@
           "nba_team": "LAL",
           "age": 27,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "mu": 45.61,
           "sigma": 14.95,
           "mu_unc": 2.49,
@@ -5515,7 +5517,7 @@
           "nba_team": "OKC",
           "age": 28,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "mu": 22.09,
           "sigma": 9.48,
           "mu_unc": 1.52,
@@ -5561,7 +5563,7 @@
           "nba_team": "DAL",
           "age": 34,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": null,
           "mu": 30.24,
           "sigma": 10.51,
           "mu_unc": 2.02,
@@ -5569,8 +5571,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "high": 0,
+            "kind": "no current Out tag"
           },
           "dynasty_value": 22.67
         },
