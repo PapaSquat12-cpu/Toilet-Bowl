@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-17T04:17:38-05:00",
+  "asof_et": "2026-12-17T09:55:31-05:00",
   "asof_date": "2026-12-17",
   "season_monday": "2026-10-19",
   "current_week": 9,
@@ -501,9 +501,11 @@
           "value": 4.0
         }
       ],
-      "current_locks_sum": 46.25,
+      "current_locks_sum": 111.5,
       "locked_ids": [
-        "2305"
+        "2275",
+        "2305",
+        "2564"
       ]
     },
     {
@@ -1293,6 +1295,29 @@
           "dynasty_value": 16.72
         },
         {
+          "id": "1736",
+          "name": "Derrick Jones Jr.",
+          "positions": [
+            "PF",
+            "SF"
+          ],
+          "nba_team": "DEN",
+          "age": 29,
+          "storage": "active",
+          "injury_status": null,
+          "mu": 16.22,
+          "sigma": 7.82,
+          "mu_unc": 1.5,
+          "play_prob": 0.91,
+          "inj": {
+            "low": 0,
+            "mode": 0,
+            "high": 0,
+            "kind": "no current Out tag"
+          },
+          "dynasty_value": 15.63
+        },
+        {
           "id": "2265",
           "name": "Charles Bassey",
           "positions": [
@@ -1337,6 +1362,29 @@
             "kind": "no current Out tag"
           },
           "dynasty_value": 12.93
+        },
+        {
+          "id": "1640",
+          "name": "Trey Lyles",
+          "positions": [
+            "C",
+            "PF"
+          ],
+          "nba_team": "MIN",
+          "age": 31,
+          "storage": "active",
+          "injury_status": null,
+          "mu": 13.45,
+          "sigma": 8.96,
+          "mu_unc": 1.5,
+          "play_prob": 0.927,
+          "inj": {
+            "low": 0,
+            "mode": 0,
+            "high": 0,
+            "kind": "no current Out tag"
+          },
+          "dynasty_value": 11.93
         },
         {
           "id": "2831",
@@ -1425,10 +1473,12 @@
           "value": 4.0
         }
       ],
-      "current_locks_sum": 136.75,
+      "current_locks_sum": 219.5,
       "locked_ids": [
+        "1272",
         "1433",
         "1830",
+        "2301",
         "4748"
       ]
     },
@@ -4355,8 +4405,9 @@
           "value": 4.0
         }
       ],
-      "current_locks_sum": 37.15,
+      "current_locks_sum": 68.4,
       "locked_ids": [
+        "1792",
         "2316"
       ]
     },
@@ -5613,7 +5664,7 @@
           "nba_team": "DAL",
           "age": 34,
           "storage": "active",
-          "injury_status": null,
+          "injury_status": "GTD",
           "mu": 29.44,
           "sigma": 10.84,
           "mu_unc": 2.05,
@@ -5621,8 +5672,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
+            "high": 6,
+            "kind": "day-to-day"
           },
           "dynasty_value": 21.95
         },
@@ -5875,8 +5926,9 @@
           "value": 4.0
         }
       ],
-      "current_locks_sum": 28.65,
+      "current_locks_sum": 70.45,
       "locked_ids": [
+        "2255",
         "2474"
       ]
     }
