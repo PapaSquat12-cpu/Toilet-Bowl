@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-17T09:55:31-05:00",
+  "asof_et": "2026-12-17T15:13:18-05:00",
   "current_week": 9,
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
@@ -4045,7 +4045,7 @@
           "nba_team": "BOS",
           "age": 32,
           "storage": "active",
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "current_slot": "PG",
           "locked": {
             "pid": "1830",
@@ -4077,7 +4077,7 @@
               "opp": "UTA",
               "home": true,
               "b2b": false,
-              "play_prob": 0.19
+              "play_prob": 0.67
             },
             {
               "date_et": "2026-12-20",
@@ -4086,13 +4086,13 @@
               "opp": "DET",
               "home": true,
               "b2b": false,
-              "play_prob": 0.74
+              "play_prob": 0.67
             }
           ],
-          "dp_ev_remaining": 19.26,
-          "lock_threshold_next": 17.66,
+          "dp_ev_remaining": 22.6,
+          "lock_threshold_next": 15.88,
           "dp_thresholds": [
-            17.66,
+            15.88,
             0.0
           ]
         },
@@ -4284,7 +4284,7 @@
           "nba_team": "TOR",
           "age": 25,
           "storage": "reserve",
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "current_slot": "IR",
           "locked": null,
           "mu": 9.97,
@@ -4310,7 +4310,7 @@
               "opp": "GSW",
               "home": true,
               "b2b": false,
-              "play_prob": 0.18
+              "play_prob": 0.66
             },
             {
               "date_et": "2026-12-20",
@@ -4319,13 +4319,13 @@
               "opp": "HOU",
               "home": true,
               "b2b": false,
-              "play_prob": 0.73
+              "play_prob": 0.66
             }
           ],
-          "dp_ev_remaining": 7.9,
-          "lock_threshold_next": 7.0,
+          "dp_ev_remaining": 9.83,
+          "lock_threshold_next": 6.3,
           "dp_thresholds": [
-            7.0,
+            6.3,
             0.0
           ]
         },
@@ -4515,7 +4515,7 @@
           "nba_team": "DET",
           "age": 27,
           "storage": "reserve",
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "current_slot": "IR",
           "locked": null,
           "mu": 18.09,
@@ -4541,7 +4541,7 @@
               "opp": "CLE",
               "home": true,
               "b2b": false,
-              "play_prob": 0.13
+              "play_prob": 0.46
             },
             {
               "date_et": "2026-12-20",
@@ -4550,13 +4550,13 @@
               "opp": "BOS",
               "home": false,
               "b2b": false,
-              "play_prob": 0.52
+              "play_prob": 0.46
             }
           ],
-          "dp_ev_remaining": 10.33,
-          "lock_threshold_next": 9.02,
+          "dp_ev_remaining": 13.18,
+          "lock_threshold_next": 8.11,
           "dp_thresholds": [
-            9.02,
+            8.11,
             0.0
           ]
         },
@@ -4657,61 +4657,6 @@
           "dp_ev_remaining": 23.91,
           "lock_threshold_next": 23.91,
           "dp_thresholds": [
-            0.0
-          ]
-        },
-        {
-          "id": "1736",
-          "name": "Derrick Jones Jr.",
-          "positions": [
-            "PF",
-            "SF"
-          ],
-          "nba_team": "DEN",
-          "age": 29,
-          "storage": "active",
-          "injury_status": null,
-          "current_slot": "BN",
-          "locked": null,
-          "mu": 16.22,
-          "sigma": 7.96,
-          "play_prob": 0.91,
-          "season_n": 24,
-          "season_avg": 16.62,
-          "season_best": 36.9,
-          "played_games": [
-            {
-              "date": "2026-12-16",
-              "fp": 11.25,
-              "opp": "CHA"
-            }
-          ],
-          "latest_final_fp": 11.25,
-          "live_fp": null,
-          "remaining_games": [
-            {
-              "date_et": "2026-12-17",
-              "day_label": "Thu Dec 17",
-              "time_et": "9:00 PM ET",
-              "opp": "ATL",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.91
-            },
-            {
-              "date_et": "2026-12-19",
-              "day_label": "Sat Dec 19",
-              "time_et": "9:00 PM ET",
-              "opp": "LAL",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.91
-            }
-          ],
-          "dp_ev_remaining": 18.23,
-          "lock_threshold_next": 14.59,
-          "dp_thresholds": [
-            14.59,
             0.0
           ]
         },
@@ -4826,6 +4771,55 @@
           ]
         },
         {
+          "id": "2128",
+          "name": "Paul Reed",
+          "positions": [
+            "C",
+            "PF"
+          ],
+          "nba_team": "DET",
+          "age": 27,
+          "storage": "reserve",
+          "injury_status": "DTD",
+          "current_slot": "IR",
+          "locked": null,
+          "mu": 17.52,
+          "sigma": 10.63,
+          "play_prob": 0.81,
+          "season_n": 21,
+          "season_avg": 20.69,
+          "season_best": 34.8,
+          "played_games": [],
+          "latest_final_fp": null,
+          "live_fp": null,
+          "remaining_games": [
+            {
+              "date_et": "2026-12-18",
+              "day_label": "Fri Dec 18",
+              "time_et": "7:30 PM ET",
+              "opp": "CLE",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.58
+            },
+            {
+              "date_et": "2026-12-20",
+              "day_label": "Sun Dec 20",
+              "time_et": "8:00 PM ET",
+              "opp": "BOS",
+              "home": false,
+              "b2b": false,
+              "play_prob": 0.58
+            }
+          ],
+          "dp_ev_remaining": 15.06,
+          "lock_threshold_next": 9.8,
+          "dp_thresholds": [
+            9.8,
+            0.0
+          ]
+        },
+        {
           "id": "2265",
           "name": "Charles Bassey",
           "positions": [
@@ -4885,51 +4879,57 @@
           ]
         },
         {
-          "id": "2128",
-          "name": "Paul Reed",
+          "id": "1736",
+          "name": "Derrick Jones Jr.",
           "positions": [
-            "C",
-            "PF"
+            "PF",
+            "SF"
           ],
-          "nba_team": "DET",
-          "age": 27,
-          "storage": "reserve",
+          "nba_team": "DEN",
+          "age": 29,
+          "storage": "active",
           "injury_status": "Out",
-          "current_slot": "IR",
+          "current_slot": "BN",
           "locked": null,
-          "mu": 17.52,
-          "sigma": 10.63,
-          "play_prob": 0.83,
-          "season_n": 21,
-          "season_avg": 20.69,
-          "season_best": 34.8,
-          "played_games": [],
-          "latest_final_fp": null,
+          "mu": 16.22,
+          "sigma": 7.96,
+          "play_prob": 0.91,
+          "season_n": 24,
+          "season_avg": 16.62,
+          "season_best": 36.9,
+          "played_games": [
+            {
+              "date": "2026-12-16",
+              "fp": 11.25,
+              "opp": "CHA"
+            }
+          ],
+          "latest_final_fp": 11.25,
           "live_fp": null,
           "remaining_games": [
             {
-              "date_et": "2026-12-18",
-              "day_label": "Fri Dec 18",
-              "time_et": "7:30 PM ET",
-              "opp": "CLE",
+              "date_et": "2026-12-17",
+              "day_label": "Thu Dec 17",
+              "time_et": "9:00 PM ET",
+              "opp": "ATL",
               "home": true,
               "b2b": false,
-              "play_prob": 0.17
+              "play_prob": 0.0
             },
             {
-              "date_et": "2026-12-20",
-              "day_label": "Sun Dec 20",
-              "time_et": "8:00 PM ET",
-              "opp": "BOS",
-              "home": false,
+              "date_et": "2026-12-19",
+              "day_label": "Sat Dec 19",
+              "time_et": "9:00 PM ET",
+              "opp": "LAL",
+              "home": true,
               "b2b": false,
-              "play_prob": 0.66
+              "play_prob": 0.18
             }
           ],
-          "dp_ev_remaining": 12.55,
-          "lock_threshold_next": 11.22,
+          "dp_ev_remaining": 2.92,
+          "lock_threshold_next": 2.92,
           "dp_thresholds": [
-            11.22,
+            2.92,
             0.0
           ]
         }
@@ -5208,7 +5208,7 @@
           "nba_team": "MIN",
           "age": 26,
           "storage": "active",
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "current_slot": "UTIL",
           "locked": null,
           "mu": 15.43,
@@ -5234,11 +5234,11 @@
               "opp": "LAL",
               "home": true,
               "b2b": false,
-              "play_prob": 0.19
+              "play_prob": 0.68
             }
           ],
-          "dp_ev_remaining": 2.86,
-          "lock_threshold_next": 2.86,
+          "dp_ev_remaining": 10.33,
+          "lock_threshold_next": 10.33,
           "dp_thresholds": [
             0.0
           ]
@@ -6839,6 +6839,55 @@
           ]
         },
         {
+          "id": "1799",
+          "name": "Kyle Kuzma",
+          "positions": [
+            "PF",
+            "SF"
+          ],
+          "nba_team": "MIL",
+          "age": 31,
+          "storage": "active",
+          "injury_status": "DTD",
+          "current_slot": "BN",
+          "locked": null,
+          "mu": 17.72,
+          "sigma": 10.09,
+          "play_prob": 0.83,
+          "season_n": 23,
+          "season_avg": 17.7,
+          "season_best": 36.75,
+          "played_games": [],
+          "latest_final_fp": null,
+          "live_fp": null,
+          "remaining_games": [
+            {
+              "date_et": "2026-12-18",
+              "day_label": "Fri Dec 18",
+              "time_et": "8:00 PM ET",
+              "opp": "PHX",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.59
+            },
+            {
+              "date_et": "2026-12-20",
+              "day_label": "Sun Dec 20",
+              "time_et": "8:00 PM ET",
+              "opp": "GSW",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.59
+            }
+          ],
+          "dp_ev_remaining": 15.46,
+          "lock_threshold_next": 10.55,
+          "dp_thresholds": [
+            10.55,
+            0.0
+          ]
+        },
+        {
           "id": "1779",
           "name": "Malik Monk",
           "positions": [
@@ -6975,55 +7024,6 @@
           "dp_ev_remaining": 13.54,
           "lock_threshold_next": 13.54,
           "dp_thresholds": [
-            0.0
-          ]
-        },
-        {
-          "id": "1799",
-          "name": "Kyle Kuzma",
-          "positions": [
-            "PF",
-            "SF"
-          ],
-          "nba_team": "MIL",
-          "age": 31,
-          "storage": "active",
-          "injury_status": "Out",
-          "current_slot": "BN",
-          "locked": null,
-          "mu": 17.72,
-          "sigma": 10.09,
-          "play_prob": 0.83,
-          "season_n": 23,
-          "season_avg": 17.7,
-          "season_best": 36.75,
-          "played_games": [],
-          "latest_final_fp": null,
-          "live_fp": null,
-          "remaining_games": [
-            {
-              "date_et": "2026-12-18",
-              "day_label": "Fri Dec 18",
-              "time_et": "8:00 PM ET",
-              "opp": "PHX",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.17
-            },
-            {
-              "date_et": "2026-12-20",
-              "day_label": "Sun Dec 20",
-              "time_et": "8:00 PM ET",
-              "opp": "GSW",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.66
-            }
-          ],
-          "dp_ev_remaining": 12.94,
-          "lock_threshold_next": 11.72,
-          "dp_thresholds": [
-            11.72,
             0.0
           ]
         }
@@ -7844,7 +7844,7 @@
           "nba_team": "MIL",
           "age": 20,
           "storage": "taxi",
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "current_slot": "TAXI",
           "locked": null,
           "mu": 9.24,
@@ -7870,7 +7870,7 @@
               "opp": "PHX",
               "home": true,
               "b2b": false,
-              "play_prob": 0.17
+              "play_prob": 0.61
             },
             {
               "date_et": "2026-12-20",
@@ -7879,13 +7879,13 @@
               "opp": "GSW",
               "home": true,
               "b2b": false,
-              "play_prob": 0.67
+              "play_prob": 0.61
             }
           ],
-          "dp_ev_remaining": 7.05,
-          "lock_threshold_next": 6.24,
+          "dp_ev_remaining": 8.76,
+          "lock_threshold_next": 5.61,
           "dp_thresholds": [
-            6.24,
+            5.61,
             0.0
           ]
         },
@@ -7899,7 +7899,7 @@
           "nba_team": "IND",
           "age": 26,
           "storage": "active",
-          "injury_status": "GTD",
+          "injury_status": "Out",
           "current_slot": "UTIL",
           "locked": null,
           "mu": 32.66,
@@ -7925,7 +7925,7 @@
               "opp": "POR",
               "home": true,
               "b2b": true,
-              "play_prob": 0.28
+              "play_prob": 0.0
             },
             {
               "date_et": "2026-12-20",
@@ -7934,68 +7934,13 @@
               "opp": "LAC",
               "home": false,
               "b2b": false,
-              "play_prob": 0.3
+              "play_prob": 0.08
             }
           ],
-          "dp_ev_remaining": 16.18,
-          "lock_threshold_next": 9.78,
+          "dp_ev_remaining": 2.72,
+          "lock_threshold_next": 2.72,
           "dp_thresholds": [
-            9.78,
-            0.0
-          ]
-        },
-        {
-          "id": "1691",
-          "name": "Kris Dunn",
-          "positions": [
-            "PG",
-            "SG"
-          ],
-          "nba_team": "DEN",
-          "age": 32,
-          "storage": "active",
-          "injury_status": null,
-          "current_slot": "BN",
-          "locked": null,
-          "mu": 13.92,
-          "sigma": 8.46,
-          "play_prob": 0.97,
-          "season_n": 25,
-          "season_avg": 13.73,
-          "season_best": 33.25,
-          "played_games": [
-            {
-              "date": "2026-12-16",
-              "fp": 3.7,
-              "opp": "CHA"
-            }
-          ],
-          "latest_final_fp": 3.7,
-          "live_fp": null,
-          "remaining_games": [
-            {
-              "date_et": "2026-12-17",
-              "day_label": "Thu Dec 17",
-              "time_et": "9:00 PM ET",
-              "opp": "ATL",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.97
-            },
-            {
-              "date_et": "2026-12-19",
-              "day_label": "Sat Dec 19",
-              "time_et": "9:00 PM ET",
-              "opp": "LAL",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.97
-            }
-          ],
-          "dp_ev_remaining": 16.84,
-          "lock_threshold_next": 13.31,
-          "dp_thresholds": [
-            13.31,
+            2.72,
             0.0
           ]
         },
@@ -8064,7 +8009,7 @@
           "nba_team": "TOR",
           "age": 21,
           "storage": "active",
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "current_slot": "BN",
           "locked": null,
           "mu": 15.63,
@@ -8084,7 +8029,7 @@
               "opp": "GSW",
               "home": true,
               "b2b": false,
-              "play_prob": 0.15
+              "play_prob": 0.54
             },
             {
               "date_et": "2026-12-20",
@@ -8093,13 +8038,68 @@
               "opp": "HOU",
               "home": true,
               "b2b": false,
-              "play_prob": 0.61
+              "play_prob": 0.54
             }
           ],
-          "dp_ev_remaining": 10.42,
-          "lock_threshold_next": 9.21,
+          "dp_ev_remaining": 13.04,
+          "lock_threshold_next": 8.3,
           "dp_thresholds": [
-            9.21,
+            8.3,
+            0.0
+          ]
+        },
+        {
+          "id": "1691",
+          "name": "Kris Dunn",
+          "positions": [
+            "PG",
+            "SG"
+          ],
+          "nba_team": "DEN",
+          "age": 32,
+          "storage": "active",
+          "injury_status": "Out",
+          "current_slot": "BN",
+          "locked": null,
+          "mu": 13.92,
+          "sigma": 8.46,
+          "play_prob": 0.97,
+          "season_n": 25,
+          "season_avg": 13.73,
+          "season_best": 33.25,
+          "played_games": [
+            {
+              "date": "2026-12-16",
+              "fp": 3.7,
+              "opp": "CHA"
+            }
+          ],
+          "latest_final_fp": 3.7,
+          "live_fp": null,
+          "remaining_games": [
+            {
+              "date_et": "2026-12-17",
+              "day_label": "Thu Dec 17",
+              "time_et": "9:00 PM ET",
+              "opp": "ATL",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.0
+            },
+            {
+              "date_et": "2026-12-19",
+              "day_label": "Sat Dec 19",
+              "time_et": "9:00 PM ET",
+              "opp": "LAL",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.19
+            }
+          ],
+          "dp_ev_remaining": 2.66,
+          "lock_threshold_next": 2.66,
+          "dp_thresholds": [
+            2.66,
             0.0
           ]
         },
@@ -8500,7 +8500,7 @@
           "nba_team": "GSW",
           "age": 38,
           "storage": "active",
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "current_slot": "PG",
           "locked": {
             "pid": "1085",
@@ -8532,7 +8532,7 @@
               "opp": "TOR",
               "home": false,
               "b2b": false,
-              "play_prob": 0.12
+              "play_prob": 0.43
             },
             {
               "date_et": "2026-12-20",
@@ -8541,13 +8541,13 @@
               "opp": "MIL",
               "home": false,
               "b2b": false,
-              "play_prob": 0.48
+              "play_prob": 0.43
             }
           ],
-          "dp_ev_remaining": 18.75,
-          "lock_threshold_next": 16.59,
+          "dp_ev_remaining": 23.38,
+          "lock_threshold_next": 14.95,
           "dp_thresholds": [
-            16.59,
+            14.95,
             0.0
           ]
         },
@@ -8620,7 +8620,7 @@
           "nba_team": "PHX",
           "age": 27,
           "storage": "active",
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "current_slot": "UTIL",
           "locked": {
             "pid": "2422",
@@ -8631,7 +8631,7 @@
           },
           "mu": 18.12,
           "sigma": 10.61,
-          "play_prob": 0.97,
+          "play_prob": 0.96,
           "season_n": 25,
           "season_avg": 17.33,
           "season_best": 39.9,
@@ -8652,7 +8652,7 @@
               "opp": "MIL",
               "home": false,
               "b2b": false,
-              "play_prob": 0.19
+              "play_prob": 0.69
             },
             {
               "date_et": "2026-12-20",
@@ -8661,13 +8661,13 @@
               "opp": "MEM",
               "home": false,
               "b2b": false,
-              "play_prob": 0.78
+              "play_prob": 0.69
             }
           ],
-          "dp_ev_remaining": 15.72,
-          "lock_threshold_next": 14.43,
+          "dp_ev_remaining": 18.15,
+          "lock_threshold_next": 12.83,
           "dp_thresholds": [
-            14.43,
+            12.83,
             0.0
           ]
         },
@@ -8750,7 +8750,7 @@
           "age": 30,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "G",
+          "current_slot": "SF",
           "locked": null,
           "mu": 33.38,
           "sigma": 11.2,
@@ -8935,7 +8935,7 @@
           "age": 27,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "BN",
+          "current_slot": "G",
           "locked": null,
           "mu": 23.93,
           "sigma": 11.65,
@@ -9173,7 +9173,7 @@
           "age": 20,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "SF",
+          "current_slot": "BN",
           "locked": null,
           "mu": 15.34,
           "sigma": 8.22,
@@ -11365,57 +11365,51 @@
           ]
         },
         {
-          "id": "2020",
-          "name": "Rui Hachimura",
+          "id": "2142",
+          "name": "Payton Pritchard",
           "positions": [
-            "PF",
-            "SF"
+            "PG",
+            "SG"
           ],
-          "nba_team": "DEN",
+          "nba_team": "BOS",
           "age": 28,
           "storage": "active",
-          "injury_status": null,
+          "injury_status": "DTD",
           "current_slot": "BN",
           "locked": null,
-          "mu": 19.02,
-          "sigma": 9.06,
-          "play_prob": 0.9,
-          "season_n": 22,
-          "season_avg": 20.78,
-          "season_best": 37.3,
-          "played_games": [
-            {
-              "date": "2026-12-16",
-              "fp": 8.4,
-              "opp": "CHA"
-            }
-          ],
-          "latest_final_fp": 8.4,
+          "mu": 21.38,
+          "sigma": 11.4,
+          "play_prob": 0.91,
+          "season_n": 25,
+          "season_avg": 19.04,
+          "season_best": 38.8,
+          "played_games": [],
+          "latest_final_fp": null,
           "live_fp": null,
           "remaining_games": [
             {
-              "date_et": "2026-12-17",
-              "day_label": "Thu Dec 17",
-              "time_et": "9:00 PM ET",
-              "opp": "ATL",
+              "date_et": "2026-12-18",
+              "day_label": "Fri Dec 18",
+              "time_et": "7:30 PM ET",
+              "opp": "UTA",
               "home": true,
               "b2b": false,
-              "play_prob": 0.9
+              "play_prob": 0.65
             },
             {
-              "date_et": "2026-12-19",
-              "day_label": "Sat Dec 19",
-              "time_et": "9:00 PM ET",
-              "opp": "LAL",
+              "date_et": "2026-12-20",
+              "day_label": "Sun Dec 20",
+              "time_et": "8:00 PM ET",
+              "opp": "DET",
               "home": true,
               "b2b": false,
-              "play_prob": 0.9
+              "play_prob": 0.65
             }
           ],
-          "dp_ev_remaining": 21.1,
-          "lock_threshold_next": 16.86,
+          "dp_ev_remaining": 20.13,
+          "lock_threshold_next": 13.54,
           "dp_thresholds": [
-            16.86,
+            13.54,
             0.0
           ]
         },
@@ -11535,55 +11529,6 @@
           ]
         },
         {
-          "id": "2142",
-          "name": "Payton Pritchard",
-          "positions": [
-            "PG",
-            "SG"
-          ],
-          "nba_team": "BOS",
-          "age": 28,
-          "storage": "active",
-          "injury_status": "Out",
-          "current_slot": "BN",
-          "locked": null,
-          "mu": 21.38,
-          "sigma": 11.4,
-          "play_prob": 0.91,
-          "season_n": 25,
-          "season_avg": 19.04,
-          "season_best": 38.8,
-          "played_games": [],
-          "latest_final_fp": null,
-          "live_fp": null,
-          "remaining_games": [
-            {
-              "date_et": "2026-12-18",
-              "day_label": "Fri Dec 18",
-              "time_et": "7:30 PM ET",
-              "opp": "UTA",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.18
-            },
-            {
-              "date_et": "2026-12-20",
-              "day_label": "Sun Dec 20",
-              "time_et": "8:00 PM ET",
-              "opp": "DET",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.72
-            }
-          ],
-          "dp_ev_remaining": 16.66,
-          "lock_threshold_next": 15.04,
-          "dp_thresholds": [
-            15.04,
-            0.0
-          ]
-        },
-        {
           "id": "2583",
           "name": "Jaime Jaquez Jr.",
           "positions": [
@@ -11594,12 +11539,12 @@
           "nba_team": "MIL",
           "age": 25,
           "storage": "active",
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "current_slot": "BN",
           "locked": null,
           "mu": 20.24,
           "sigma": 11.04,
-          "play_prob": 0.89,
+          "play_prob": 0.87,
           "season_n": 24,
           "season_avg": 19.66,
           "season_best": 35.0,
@@ -11614,7 +11559,7 @@
               "opp": "PHX",
               "home": true,
               "b2b": false,
-              "play_prob": 0.18
+              "play_prob": 0.63
             },
             {
               "date_et": "2026-12-20",
@@ -11623,13 +11568,68 @@
               "opp": "GSW",
               "home": true,
               "b2b": false,
-              "play_prob": 0.71
+              "play_prob": 0.63
             }
           ],
-          "dp_ev_remaining": 15.81,
-          "lock_threshold_next": 14.45,
+          "dp_ev_remaining": 18.19,
+          "lock_threshold_next": 12.65,
           "dp_thresholds": [
-            14.45,
+            12.65,
+            0.0
+          ]
+        },
+        {
+          "id": "2020",
+          "name": "Rui Hachimura",
+          "positions": [
+            "PF",
+            "SF"
+          ],
+          "nba_team": "DEN",
+          "age": 28,
+          "storage": "active",
+          "injury_status": "Out",
+          "current_slot": "BN",
+          "locked": null,
+          "mu": 19.02,
+          "sigma": 9.06,
+          "play_prob": 0.9,
+          "season_n": 22,
+          "season_avg": 20.78,
+          "season_best": 37.3,
+          "played_games": [
+            {
+              "date": "2026-12-16",
+              "fp": 8.4,
+              "opp": "CHA"
+            }
+          ],
+          "latest_final_fp": 8.4,
+          "live_fp": null,
+          "remaining_games": [
+            {
+              "date_et": "2026-12-17",
+              "day_label": "Thu Dec 17",
+              "time_et": "9:00 PM ET",
+              "opp": "ATL",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.0
+            },
+            {
+              "date_et": "2026-12-19",
+              "day_label": "Sat Dec 19",
+              "time_et": "9:00 PM ET",
+              "opp": "LAL",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.18
+            }
+          ],
+          "dp_ev_remaining": 3.37,
+          "lock_threshold_next": 3.37,
+          "dp_thresholds": [
+            3.37,
             0.0
           ]
         },
@@ -11644,7 +11644,7 @@
           "nba_team": "MIN",
           "age": 26,
           "storage": "active",
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "current_slot": "BN",
           "locked": null,
           "mu": 12.71,
@@ -11664,11 +11664,11 @@
               "opp": "LAL",
               "home": true,
               "b2b": false,
-              "play_prob": 0.15
+              "play_prob": 0.52
             }
           ],
-          "dp_ev_remaining": 1.82,
-          "lock_threshold_next": 1.82,
+          "dp_ev_remaining": 6.55,
+          "lock_threshold_next": 6.55,
           "dp_thresholds": [
             0.0
           ]
@@ -13534,7 +13534,7 @@
           "nba_team": "SAS",
           "age": 34,
           "storage": "active",
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "current_slot": "BN",
           "locked": null,
           "mu": 21.26,
@@ -13560,7 +13560,7 @@
               "opp": "CHI",
               "home": true,
               "b2b": false,
-              "play_prob": 0.06
+              "play_prob": 0.22
             },
             {
               "date_et": "2026-12-20",
@@ -13569,13 +13569,13 @@
               "opp": "NOP",
               "home": false,
               "b2b": false,
-              "play_prob": 0.24
+              "play_prob": 0.22
             }
           ],
-          "dp_ev_remaining": 6.21,
-          "lock_threshold_next": 5.2,
+          "dp_ev_remaining": 8.43,
+          "lock_threshold_next": 4.68,
           "dp_thresholds": [
-            5.2,
+            4.68,
             0.0
           ]
         },
@@ -13974,8 +13974,8 @@
       "roster_id": 12,
       "team_name": "Luka's Stepback Society",
       "owner": "DTC16",
-      "optimal_proj_total": 271.72,
-      "weakest_starter_val": 23.1,
+      "optimal_proj_total": 264.09,
+      "weakest_starter_val": 22.7,
       "optimal_lineup": [
         {
           "slot": "PG",
@@ -13992,20 +13992,6 @@
         },
         {
           "slot": "SG",
-          "id": "1054",
-          "name": "Kyrie Irving",
-          "positions": [
-            "PG",
-            "SG"
-          ],
-          "value": 24.03,
-          "age": null,
-          "confidence": "unknown",
-          "injury_status": null,
-          "storage": "active"
-        },
-        {
-          "slot": "G",
           "id": "1972",
           "name": "De'Anthony Melton",
           "positions": [
@@ -14013,6 +13999,20 @@
             "SG"
           ],
           "value": 25.8,
+          "age": null,
+          "confidence": "unknown",
+          "injury_status": null,
+          "storage": "active"
+        },
+        {
+          "slot": "G",
+          "id": "2255",
+          "name": "Ayo Dosunmu",
+          "positions": [
+            "PG",
+            "SG"
+          ],
+          "value": 41.8,
           "age": null,
           "confidence": "unknown",
           "injury_status": null,
@@ -14027,7 +14027,7 @@
             "SF",
             "SG"
           ],
-          "value": 36.03,
+          "value": 29.73,
           "age": null,
           "confidence": "unknown",
           "injury_status": null,
@@ -14035,6 +14035,20 @@
         },
         {
           "slot": "PF",
+          "id": "1585",
+          "name": "Aaron Gordon",
+          "positions": [
+            "C",
+            "PF"
+          ],
+          "value": 23.1,
+          "age": null,
+          "confidence": "unknown",
+          "injury_status": null,
+          "storage": "active"
+        },
+        {
+          "slot": "F",
           "id": "2299",
           "name": "Aaron Wiggins",
           "positions": [
@@ -14049,7 +14063,21 @@
           "storage": "active"
         },
         {
-          "slot": "F",
+          "slot": "C",
+          "id": "1883",
+          "name": "Wendell Carter Jr.",
+          "positions": [
+            "C",
+            "PF"
+          ],
+          "value": 22.7,
+          "age": null,
+          "confidence": "unknown",
+          "injury_status": null,
+          "storage": "active"
+        },
+        {
+          "slot": "C",
           "id": "2474",
           "name": "Moussa Diabaté",
           "positions": [
@@ -14063,21 +14091,7 @@
           "storage": "active"
         },
         {
-          "slot": "C",
-          "id": "1585",
-          "name": "Aaron Gordon",
-          "positions": [
-            "C",
-            "PF"
-          ],
-          "value": 23.1,
-          "age": null,
-          "confidence": "unknown",
-          "injury_status": null,
-          "storage": "active"
-        },
-        {
-          "slot": "C",
+          "slot": "UTIL",
           "id": "2726",
           "name": "Kel'el Ware",
           "positions": [
@@ -14085,20 +14099,6 @@
             "PF"
           ],
           "value": 23.86,
-          "age": null,
-          "confidence": "unknown",
-          "injury_status": null,
-          "storage": "active"
-        },
-        {
-          "slot": "UTIL",
-          "id": "2255",
-          "name": "Ayo Dosunmu",
-          "positions": [
-            "PG",
-            "SG"
-          ],
-          "value": 41.8,
           "age": null,
           "confidence": "unknown",
           "injury_status": null,
@@ -14217,67 +14217,6 @@
           ]
         },
         {
-          "id": "2289",
-          "name": "Scottie Barnes",
-          "positions": [
-            "PF",
-            "SF",
-            "SG"
-          ],
-          "nba_team": "TOR",
-          "age": 25,
-          "storage": "active",
-          "injury_status": null,
-          "current_slot": "SF",
-          "locked": null,
-          "mu": 35.62,
-          "sigma": 12.16,
-          "play_prob": 0.81,
-          "season_n": 20,
-          "season_avg": 39.16,
-          "season_best": 67.55,
-          "played_games": [
-            {
-              "date": "2026-12-14",
-              "fp": 42.5,
-              "opp": "CHA"
-            },
-            {
-              "date": "2026-12-16",
-              "fp": 18.1,
-              "opp": "SAS"
-            }
-          ],
-          "latest_final_fp": 18.1,
-          "live_fp": null,
-          "remaining_games": [
-            {
-              "date_et": "2026-12-18",
-              "day_label": "Fri Dec 18",
-              "time_et": "7:00 PM ET",
-              "opp": "GSW",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.81
-            },
-            {
-              "date_et": "2026-12-20",
-              "day_label": "Sun Dec 20",
-              "time_et": "3:30 PM ET",
-              "opp": "HOU",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.81
-            }
-          ],
-          "dp_ev_remaining": 36.03,
-          "lock_threshold_next": 28.6,
-          "dp_thresholds": [
-            28.6,
-            0.0
-          ]
-        },
-        {
           "id": "4883",
           "name": "Brayden Burries",
           "positions": [
@@ -14334,6 +14273,67 @@
           "lock_threshold_next": 17.98,
           "dp_thresholds": [
             17.98,
+            0.0
+          ]
+        },
+        {
+          "id": "2289",
+          "name": "Scottie Barnes",
+          "positions": [
+            "PF",
+            "SF",
+            "SG"
+          ],
+          "nba_team": "TOR",
+          "age": 25,
+          "storage": "active",
+          "injury_status": "DTD",
+          "current_slot": "SF",
+          "locked": null,
+          "mu": 35.62,
+          "sigma": 12.16,
+          "play_prob": 0.81,
+          "season_n": 20,
+          "season_avg": 39.16,
+          "season_best": 67.55,
+          "played_games": [
+            {
+              "date": "2026-12-14",
+              "fp": 42.5,
+              "opp": "CHA"
+            },
+            {
+              "date": "2026-12-16",
+              "fp": 18.1,
+              "opp": "SAS"
+            }
+          ],
+          "latest_final_fp": 18.1,
+          "live_fp": null,
+          "remaining_games": [
+            {
+              "date_et": "2026-12-18",
+              "day_label": "Fri Dec 18",
+              "time_et": "7:00 PM ET",
+              "opp": "GSW",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.58
+            },
+            {
+              "date_et": "2026-12-20",
+              "day_label": "Sun Dec 20",
+              "time_et": "3:30 PM ET",
+              "opp": "HOU",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.58
+            }
+          ],
+          "dp_ev_remaining": 29.73,
+          "lock_threshold_next": 20.57,
+          "dp_thresholds": [
+            20.57,
             0.0
           ]
         },
@@ -14413,7 +14413,7 @@
           "nba_team": "GSW",
           "age": 28,
           "storage": "active",
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "current_slot": "BN",
           "locked": null,
           "mu": 16.59,
@@ -14439,7 +14439,7 @@
               "opp": "TOR",
               "home": false,
               "b2b": false,
-              "play_prob": 0.17
+              "play_prob": 0.61
             },
             {
               "date_et": "2026-12-20",
@@ -14448,68 +14448,13 @@
               "opp": "MIL",
               "home": false,
               "b2b": false,
-              "play_prob": 0.68
+              "play_prob": 0.61
             }
           ],
-          "dp_ev_remaining": 12.81,
-          "lock_threshold_next": 11.65,
+          "dp_ev_remaining": 15.17,
+          "lock_threshold_next": 10.49,
           "dp_thresholds": [
-            11.65,
-            0.0
-          ]
-        },
-        {
-          "id": "1054",
-          "name": "Kyrie Irving",
-          "positions": [
-            "PG",
-            "SG"
-          ],
-          "nba_team": "DAL",
-          "age": 34,
-          "storage": "active",
-          "injury_status": "GTD",
-          "current_slot": "SG",
-          "locked": null,
-          "mu": 29.44,
-          "sigma": 11.03,
-          "play_prob": 0.8,
-          "season_n": 20,
-          "season_avg": 28.1,
-          "season_best": 50.45,
-          "played_games": [
-            {
-              "date": "2026-12-16",
-              "fp": 7.7,
-              "opp": "BKN"
-            }
-          ],
-          "latest_final_fp": 7.7,
-          "live_fp": null,
-          "remaining_games": [
-            {
-              "date_et": "2026-12-17",
-              "day_label": "Thu Dec 17",
-              "time_et": "7:00 PM ET",
-              "opp": "PHI",
-              "home": false,
-              "b2b": true,
-              "play_prob": 0.53
-            },
-            {
-              "date_et": "2026-12-19",
-              "day_label": "Sat Dec 19",
-              "time_et": "8:00 PM ET",
-              "opp": "CHI",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.57
-            }
-          ],
-          "dp_ev_remaining": 24.03,
-          "lock_threshold_next": 17.25,
-          "dp_thresholds": [
-            17.25,
+            10.49,
             0.0
           ]
         },
@@ -14649,7 +14594,7 @@
           "nba_team": "LAC",
           "age": 31,
           "storage": "active",
-          "injury_status": null,
+          "injury_status": "DTD",
           "current_slot": "BN",
           "locked": null,
           "mu": 19.77,
@@ -14675,7 +14620,7 @@
               "opp": "MIA",
               "home": false,
               "b2b": false,
-              "play_prob": 0.89
+              "play_prob": 0.64
             },
             {
               "date_et": "2026-12-20",
@@ -14684,13 +14629,13 @@
               "opp": "IND",
               "home": true,
               "b2b": false,
-              "play_prob": 0.89
+              "play_prob": 0.64
             }
           ],
-          "dp_ev_remaining": 22.61,
-          "lock_threshold_next": 17.95,
+          "dp_ev_remaining": 18.39,
+          "lock_threshold_next": 12.93,
           "dp_thresholds": [
-            17.95,
+            12.93,
             0.0
           ]
         },
@@ -14755,6 +14700,62 @@
           ]
         },
         {
+          "id": "1074",
+          "name": "Paul George",
+          "positions": [
+            "PF",
+            "SF",
+            "SG"
+          ],
+          "nba_team": "BOS",
+          "age": 36,
+          "storage": "active",
+          "injury_status": "DTD",
+          "current_slot": "UTIL",
+          "locked": null,
+          "mu": 26.34,
+          "sigma": 10.95,
+          "play_prob": 0.78,
+          "season_n": 22,
+          "season_avg": 26.43,
+          "season_best": 50.15,
+          "played_games": [
+            {
+              "date": "2026-12-14",
+              "fp": 11.45,
+              "opp": "WAS"
+            }
+          ],
+          "latest_final_fp": 11.45,
+          "live_fp": null,
+          "remaining_games": [
+            {
+              "date_et": "2026-12-18",
+              "day_label": "Fri Dec 18",
+              "time_et": "7:30 PM ET",
+              "opp": "UTA",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.56
+            },
+            {
+              "date_et": "2026-12-20",
+              "day_label": "Sun Dec 20",
+              "time_et": "8:00 PM ET",
+              "opp": "DET",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.56
+            }
+          ],
+          "dp_ev_remaining": 22.04,
+          "lock_threshold_next": 14.54,
+          "dp_thresholds": [
+            14.54,
+            0.0
+          ]
+        },
+        {
           "id": "2753",
           "name": "Jaylen Wells",
           "positions": [
@@ -14815,62 +14816,6 @@
           ]
         },
         {
-          "id": "1074",
-          "name": "Paul George",
-          "positions": [
-            "PF",
-            "SF",
-            "SG"
-          ],
-          "nba_team": "BOS",
-          "age": 36,
-          "storage": "active",
-          "injury_status": "Out",
-          "current_slot": "UTIL",
-          "locked": null,
-          "mu": 26.34,
-          "sigma": 10.95,
-          "play_prob": 0.78,
-          "season_n": 22,
-          "season_avg": 26.43,
-          "season_best": 50.15,
-          "played_games": [
-            {
-              "date": "2026-12-14",
-              "fp": 11.45,
-              "opp": "WAS"
-            }
-          ],
-          "latest_final_fp": 11.45,
-          "live_fp": null,
-          "remaining_games": [
-            {
-              "date_et": "2026-12-18",
-              "day_label": "Fri Dec 18",
-              "time_et": "7:30 PM ET",
-              "opp": "UTA",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.16
-            },
-            {
-              "date_et": "2026-12-20",
-              "day_label": "Sun Dec 20",
-              "time_et": "8:00 PM ET",
-              "opp": "DET",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.63
-            }
-          ],
-          "dp_ev_remaining": 18.03,
-          "lock_threshold_next": 16.16,
-          "dp_thresholds": [
-            16.16,
-            0.0
-          ]
-        },
-        {
           "id": "1934",
           "name": "Isaiah Hartenstein",
           "positions": [
@@ -14880,7 +14825,7 @@
           "nba_team": "OKC",
           "age": 28,
           "storage": "active",
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "current_slot": "BN",
           "locked": null,
           "mu": 22.09,
@@ -14900,7 +14845,7 @@
               "opp": "CHA",
               "home": false,
               "b2b": false,
-              "play_prob": 0.17
+              "play_prob": 0.61
             },
             {
               "date_et": "2026-12-20",
@@ -14909,13 +14854,13 @@
               "opp": "ATL",
               "home": false,
               "b2b": false,
-              "play_prob": 0.68
+              "play_prob": 0.61
             }
           ],
-          "dp_ev_remaining": 16.31,
-          "lock_threshold_next": 14.93,
+          "dp_ev_remaining": 19.14,
+          "lock_threshold_next": 13.43,
           "dp_thresholds": [
-            14.93,
+            13.43,
             0.0
           ]
         },
@@ -14975,6 +14920,61 @@
           "lock_threshold_next": 8.64,
           "dp_thresholds": [
             8.64,
+            0.0
+          ]
+        },
+        {
+          "id": "1054",
+          "name": "Kyrie Irving",
+          "positions": [
+            "PG",
+            "SG"
+          ],
+          "nba_team": "DAL",
+          "age": 34,
+          "storage": "active",
+          "injury_status": "Out",
+          "current_slot": "SG",
+          "locked": null,
+          "mu": 29.44,
+          "sigma": 11.03,
+          "play_prob": 0.8,
+          "season_n": 20,
+          "season_avg": 28.1,
+          "season_best": 50.45,
+          "played_games": [
+            {
+              "date": "2026-12-16",
+              "fp": 7.7,
+              "opp": "BKN"
+            }
+          ],
+          "latest_final_fp": 7.7,
+          "live_fp": null,
+          "remaining_games": [
+            {
+              "date_et": "2026-12-17",
+              "day_label": "Thu Dec 17",
+              "time_et": "7:00 PM ET",
+              "opp": "PHI",
+              "home": false,
+              "b2b": true,
+              "play_prob": 0.0
+            },
+            {
+              "date_et": "2026-12-19",
+              "day_label": "Sat Dec 19",
+              "time_et": "8:00 PM ET",
+              "opp": "CHI",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.16
+            }
+          ],
+          "dp_ev_remaining": 4.79,
+          "lock_threshold_next": 4.79,
+          "dp_thresholds": [
+            4.79,
             0.0
           ]
         },
