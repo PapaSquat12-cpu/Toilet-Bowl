@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-18T05:14:50-05:00",
+  "asof_et": "2026-12-18T09:46:02-05:00",
   "current_week": 9,
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
@@ -1600,8 +1600,14 @@
           "age": 23,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "F",
-          "locked": null,
+          "current_slot": "SF",
+          "locked": {
+            "pid": "2449",
+            "gid": "1393724000852508672",
+            "slot": 3,
+            "score": 45.05,
+            "date": "2026-12-17"
+          },
           "mu": 27.53,
           "sigma": 9.92,
           "play_prob": 0.97,
@@ -1906,7 +1912,7 @@
           "age": 24,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "UTIL",
+          "current_slot": "BN",
           "locked": null,
           "mu": 24.85,
           "sigma": 13.94,
@@ -2087,7 +2093,7 @@
           "age": 23,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "SF",
+          "current_slot": "UTIL",
           "locked": null,
           "mu": 20.95,
           "sigma": 11.04,
@@ -2148,7 +2154,7 @@
           "age": 26,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "BN",
+          "current_slot": "F",
           "locked": null,
           "mu": 26.14,
           "sigma": 8.79,
@@ -2249,66 +2255,6 @@
           "lock_threshold_next": 17.08,
           "dp_thresholds": [
             17.08,
-            0.0
-          ]
-        },
-        {
-          "id": "2711",
-          "name": "Tristan da Silva",
-          "positions": [
-            "PF",
-            "SF"
-          ],
-          "nba_team": "ORL",
-          "age": 25,
-          "storage": "active",
-          "injury_status": null,
-          "current_slot": "BN",
-          "locked": null,
-          "mu": 16.27,
-          "sigma": 9.56,
-          "play_prob": 0.92,
-          "season_n": 23,
-          "season_avg": 17.37,
-          "season_best": 38.4,
-          "played_games": [
-            {
-              "date": "2026-12-14",
-              "fp": 17.4,
-              "opp": "PHI"
-            },
-            {
-              "date": "2026-12-16",
-              "fp": -0.15,
-              "opp": "CLE"
-            }
-          ],
-          "latest_final_fp": -0.15,
-          "live_fp": null,
-          "remaining_games": [
-            {
-              "date_et": "2026-12-18",
-              "day_label": "Fri Dec 18",
-              "time_et": "7:30 PM ET",
-              "opp": "BKN",
-              "home": false,
-              "b2b": false,
-              "play_prob": 0.92
-            },
-            {
-              "date_et": "2026-12-19",
-              "day_label": "Sat Dec 19",
-              "time_et": "7:00 PM ET",
-              "opp": "ATL",
-              "home": false,
-              "b2b": true,
-              "play_prob": 0.85
-            }
-          ],
-          "dp_ev_remaining": 18.7,
-          "lock_threshold_next": 13.71,
-          "dp_thresholds": [
-            13.71,
             0.0
           ]
         },
@@ -2798,7 +2744,13 @@
           "storage": "active",
           "injury_status": null,
           "current_slot": "PG",
-          "locked": null,
+          "locked": {
+            "pid": "1747",
+            "gid": "1393724000852508672",
+            "slot": 0,
+            "score": 47.5,
+            "date": "2026-12-17"
+          },
           "mu": 35.33,
           "sigma": 11.97,
           "play_prob": 0.95,
@@ -2848,7 +2800,13 @@
           "storage": "active",
           "injury_status": null,
           "current_slot": "C",
-          "locked": null,
+          "locked": {
+            "pid": "2259",
+            "gid": "1393723990966534144",
+            "slot": 7,
+            "score": 43.3,
+            "date": "2026-12-16"
+          },
           "mu": 28.94,
           "sigma": 11.39,
           "play_prob": 0.64,
@@ -4682,7 +4640,13 @@
           "storage": "active",
           "injury_status": null,
           "current_slot": "C",
-          "locked": null,
+          "locked": {
+            "pid": "2265",
+            "gid": "1393723991046225920",
+            "slot": 7,
+            "score": 11.8,
+            "date": "2026-12-16"
+          },
           "mu": 13.21,
           "sigma": 9.6,
           "play_prob": 0.8,
@@ -4727,51 +4691,6 @@
           "lock_threshold_next": 10.87,
           "dp_thresholds": [
             10.87,
-            0.0
-          ]
-        },
-        {
-          "id": "1736",
-          "name": "Derrick Jones Jr.",
-          "positions": [
-            "PF",
-            "SF"
-          ],
-          "nba_team": "DEN",
-          "age": 29,
-          "storage": "reserve",
-          "injury_status": "DTD",
-          "current_slot": "IR",
-          "locked": null,
-          "mu": 16.22,
-          "sigma": 7.96,
-          "play_prob": 0.88,
-          "season_n": 24,
-          "season_avg": 16.62,
-          "season_best": 36.9,
-          "played_games": [
-            {
-              "date": "2026-12-16",
-              "fp": 11.25,
-              "opp": "CHA"
-            }
-          ],
-          "latest_final_fp": 11.25,
-          "live_fp": null,
-          "remaining_games": [
-            {
-              "date_et": "2026-12-19",
-              "day_label": "Sat Dec 19",
-              "time_et": "9:00 PM ET",
-              "opp": "LAL",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.64
-            }
-          ],
-          "dp_ev_remaining": 10.18,
-          "lock_threshold_next": 10.18,
-          "dp_thresholds": [
             0.0
           ]
         }
@@ -12569,7 +12488,7 @@
           "age": null,
           "confidence": "unknown",
           "injury_status": null,
-          "storage": "active"
+          "storage": "reserve"
         },
         {
           "slot": "SG",
@@ -13121,9 +13040,9 @@
           ],
           "nba_team": "CHA",
           "age": 26,
-          "storage": "active",
+          "storage": "reserve",
           "injury_status": "Out",
-          "current_slot": "SG",
+          "current_slot": "IR",
           "locked": null,
           "mu": 20.56,
           "sigma": 11.97,
@@ -13462,7 +13381,7 @@
           "age": 36,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "BN",
+          "current_slot": "SG",
           "locked": null,
           "mu": 16.87,
           "sigma": 9.22,

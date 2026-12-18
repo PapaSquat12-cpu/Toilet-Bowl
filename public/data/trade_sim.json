@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-18T05:14:50-05:00",
+  "asof_et": "2026-12-18T09:46:02-05:00",
   "asof_date": "2026-12-18",
   "season_monday": "2026-10-19",
   "current_week": 9,
@@ -367,29 +367,6 @@
           "dynasty_value": 17.57
         },
         {
-          "id": "2711",
-          "name": "Tristan da Silva",
-          "positions": [
-            "PF",
-            "SF"
-          ],
-          "nba_team": "ORL",
-          "age": 25,
-          "storage": "active",
-          "injury_status": null,
-          "mu": 16.27,
-          "sigma": 9.44,
-          "mu_unc": 1.53,
-          "play_prob": 0.922,
-          "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
-          },
-          "dynasty_value": 17.43
-        },
-        {
           "id": "2723",
           "name": "Ja'Kobe Walter",
           "positions": [
@@ -501,10 +478,11 @@
           "value": 4.0
         }
       ],
-      "current_locks_sum": 111.5,
+      "current_locks_sum": 156.55,
       "locked_ids": [
         "2275",
         "2305",
+        "2449",
         "2564"
       ]
     },
@@ -974,10 +952,12 @@
           "value": 4.0
         }
       ],
-      "current_locks_sum": 71.5,
+      "current_locks_sum": 162.3,
       "locked_ids": [
+        "1747",
         "1997",
-        "2135"
+        "2135",
+        "2259"
       ]
     },
     {
@@ -1295,29 +1275,6 @@
           "dynasty_value": 16.72
         },
         {
-          "id": "1736",
-          "name": "Derrick Jones Jr.",
-          "positions": [
-            "PF",
-            "SF"
-          ],
-          "nba_team": "DEN",
-          "age": 29,
-          "storage": "reserve",
-          "injury_status": "DTD",
-          "mu": 16.22,
-          "sigma": 7.82,
-          "mu_unc": 1.5,
-          "play_prob": 0.882,
-          "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
-          },
-          "dynasty_value": 15.63
-        },
-        {
           "id": "2265",
           "name": "Charles Bassey",
           "positions": [
@@ -1426,13 +1383,14 @@
           "value": 4.0
         }
       ],
-      "current_locks_sum": 289.55,
+      "current_locks_sum": 301.35,
       "locked_ids": [
         "1272",
         "1362",
         "1433",
         "1830",
         "2181",
+        "2265",
         "2301",
         "4748"
       ]
@@ -5028,7 +4986,7 @@
           ],
           "nba_team": "CHA",
           "age": 26,
-          "storage": "active",
+          "storage": "reserve",
           "injury_status": "Out",
           "mu": 20.56,
           "sigma": 11.79,
