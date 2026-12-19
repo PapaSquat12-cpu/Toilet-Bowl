@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-19T13:09:23-05:00",
+  "asof_et": "2026-12-19T14:28:12-05:00",
   "asof_date": "2026-12-19",
   "season_monday": "2026-10-19",
   "current_week": 9,
@@ -1672,30 +1672,6 @@
           "dynasty_value": 25.5
         },
         {
-          "id": "2772",
-          "name": "Ajay Mitchell",
-          "positions": [
-            "PG",
-            "SF",
-            "SG"
-          ],
-          "nba_team": "OKC",
-          "age": 24,
-          "storage": "active",
-          "injury_status": "DTD",
-          "mu": 21.68,
-          "sigma": 9.85,
-          "mu_unc": 1.56,
-          "play_prob": 0.878,
-          "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
-          },
-          "dynasty_value": 23.39
-        },
-        {
           "id": "2156",
           "name": "Jalen Smith",
           "positions": [
@@ -1763,6 +1739,30 @@
             "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 19.02
+        },
+        {
+          "id": "2772",
+          "name": "Ajay Mitchell",
+          "positions": [
+            "PG",
+            "SF",
+            "SG"
+          ],
+          "nba_team": "OKC",
+          "age": 24,
+          "storage": "active",
+          "injury_status": "Out",
+          "mu": 21.68,
+          "sigma": 9.85,
+          "mu_unc": 1.56,
+          "play_prob": 0.878,
+          "inj": {
+            "low": 285,
+            "mode": 286,
+            "high": 314,
+            "kind": "ESPN estimate / next opportunity"
+          },
+          "dynasty_value": 18.89
         },
         {
           "id": "2303",
@@ -2770,7 +2770,7 @@
           "nba_team": "DEN",
           "age": 32,
           "storage": "active",
-          "injury_status": "GTD",
+          "injury_status": null,
           "mu": 13.92,
           "sigma": 8.33,
           "mu_unc": 1.5,
@@ -2778,8 +2778,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "high": 0,
+            "kind": "no current Out tag"
           },
           "dynasty_value": 10.3
         },
