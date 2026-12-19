@@ -1,11 +1,11 @@
 {
-  "asof_et": "2026-12-18T18:48:11-05:00",
+  "asof_et": "2026-12-18T22:28:56-05:00",
   "season": "2026",
   "current_week": 9,
   "last_completed_week": 8,
-  "last_final_date": "2026-12-17",
+  "last_final_date": "2026-12-18",
   "simulations": 25000,
-  "live_games_excluded": 0,
+  "live_games_excluded": 88,
   "policy": {
     "two_way_source_updated": "2026-12-11",
     "two_way_source_url": "https://www.hoopsrumors.com/2026/07/2026-27-nba-two-way-contract-tracker.html",
@@ -79,9 +79,9 @@
         "gp": 27,
         "ppg": 52.83,
         "total": 1426.35,
-        "chance": 0.8434,
+        "chance": 0.8372,
         "rank_delta": 0,
-        "chance_delta": 0.1758
+        "chance_delta": 0.1696
       },
       {
         "rank": 2,
@@ -98,9 +98,9 @@
         "gp": 24,
         "ppg": 43.24,
         "total": 1037.8,
-        "chance": 0.0134,
+        "chance": 0.0132,
         "rank_delta": 2,
-        "chance_delta": -0.0042
+        "chance_delta": -0.0044
       },
       {
         "rank": 3,
@@ -116,30 +116,12 @@
         "gp": 25,
         "ppg": 40.96,
         "total": 1023.95,
-        "chance": 0.1275,
+        "chance": 0.1244,
         "rank_delta": 0,
-        "chance_delta": -0.1285
+        "chance_delta": -0.1316
       },
       {
         "rank": 4,
-        "id": "1970",
-        "name": "Luka Dončić",
-        "nba_team": "LAL",
-        "positions": [
-          "PG"
-        ],
-        "fantasy_team": "Luka's Stepback Society",
-        "injury_status": "GTD",
-        "is_two_way": false,
-        "gp": 22,
-        "ppg": 45.4,
-        "total": 998.75,
-        "chance": 0.0112,
-        "rank_delta": -2,
-        "chance_delta": -0.0397
-      },
-      {
-        "rank": 6,
         "id": "1957",
         "name": "Shai Gilgeous-Alexander",
         "nba_team": "OKC",
@@ -150,12 +132,30 @@
         "fantasy_team": "mclamikey",
         "injury_status": null,
         "is_two_way": false,
-        "gp": 25,
-        "ppg": 39.38,
-        "total": 984.55,
-        "chance": 0.004,
-        "rank_delta": -1,
-        "chance_delta": -0.0035
+        "gp": 26,
+        "ppg": 38.92,
+        "total": 1011.85,
+        "chance": 0.0028,
+        "rank_delta": 1,
+        "chance_delta": -0.0047
+      },
+      {
+        "rank": 6,
+        "id": "1970",
+        "name": "Luka Dončić",
+        "nba_team": "LAL",
+        "positions": [
+          "PG"
+        ],
+        "fantasy_team": "Luka's Stepback Society",
+        "injury_status": null,
+        "is_two_way": false,
+        "gp": 22,
+        "ppg": 45.4,
+        "total": 998.75,
+        "chance": 0.0214,
+        "rank_delta": -4,
+        "chance_delta": -0.0295
       }
     ],
     "leaderboard": [
@@ -173,9 +173,9 @@
         "gp": 27,
         "ppg": 52.83,
         "total": 1426.35,
-        "chance": 0.8434,
+        "chance": 0.8372,
         "rank_delta": 0,
-        "chance_delta": 0.1758
+        "chance_delta": 0.1696
       },
       {
         "rank": 2,
@@ -192,9 +192,9 @@
         "gp": 24,
         "ppg": 43.24,
         "total": 1037.8,
-        "chance": 0.0134,
+        "chance": 0.0132,
         "rank_delta": 2,
-        "chance_delta": -0.0042
+        "chance_delta": -0.0044
       },
       {
         "rank": 3,
@@ -210,12 +210,50 @@
         "gp": 25,
         "ppg": 40.96,
         "total": 1023.95,
-        "chance": 0.1275,
+        "chance": 0.1244,
         "rank_delta": 0,
-        "chance_delta": -0.1285
+        "chance_delta": -0.1316
       },
       {
         "rank": 4,
+        "id": "1957",
+        "name": "Shai Gilgeous-Alexander",
+        "nba_team": "OKC",
+        "positions": [
+          "PG",
+          "SG"
+        ],
+        "fantasy_team": "mclamikey",
+        "injury_status": null,
+        "is_two_way": false,
+        "gp": 26,
+        "ppg": 38.92,
+        "total": 1011.85,
+        "chance": 0.0028,
+        "rank_delta": 1,
+        "chance_delta": -0.0047
+      },
+      {
+        "rank": 5,
+        "id": "1822",
+        "name": "Jayson Tatum",
+        "nba_team": "BOS",
+        "positions": [
+          "PF",
+          "SF"
+        ],
+        "fantasy_team": "mclamikey",
+        "injury_status": null,
+        "is_two_way": false,
+        "gp": 26,
+        "ppg": 38.84,
+        "total": 1009.75,
+        "chance": 0.0001,
+        "rank_delta": 1,
+        "chance_delta": 0.0001
+      },
+      {
+        "rank": 6,
         "id": "1970",
         "name": "Luka Dončić",
         "nba_team": "LAL",
@@ -223,17 +261,17 @@
           "PG"
         ],
         "fantasy_team": "Luka's Stepback Society",
-        "injury_status": "GTD",
+        "injury_status": null,
         "is_two_way": false,
         "gp": 22,
         "ppg": 45.4,
         "total": 998.75,
-        "chance": 0.0112,
-        "rank_delta": -2,
-        "chance_delta": -0.0397
+        "chance": 0.0214,
+        "rank_delta": -4,
+        "chance_delta": -0.0295
       },
       {
-        "rank": 5,
+        "rank": 7,
         "id": "4760",
         "name": "Cooper Flagg",
         "nba_team": "DAL",
@@ -248,47 +286,9 @@
         "gp": 25,
         "ppg": 39.72,
         "total": 993.0,
-        "chance": 0.0005,
-        "rank_delta": 2,
-        "chance_delta": 0.0003
-      },
-      {
-        "rank": 6,
-        "id": "1957",
-        "name": "Shai Gilgeous-Alexander",
-        "nba_team": "OKC",
-        "positions": [
-          "PG",
-          "SG"
-        ],
-        "fantasy_team": "mclamikey",
-        "injury_status": null,
-        "is_two_way": false,
-        "gp": 25,
-        "ppg": 39.38,
-        "total": 984.55,
-        "chance": 0.004,
-        "rank_delta": -1,
-        "chance_delta": -0.0035
-      },
-      {
-        "rank": 7,
-        "id": "1822",
-        "name": "Jayson Tatum",
-        "nba_team": "BOS",
-        "positions": [
-          "PF",
-          "SF"
-        ],
-        "fantasy_team": "mclamikey",
-        "injury_status": null,
-        "is_two_way": false,
-        "gp": 25,
-        "ppg": 38.09,
-        "total": 952.35,
-        "chance": 0.0,
-        "rank_delta": -1,
-        "chance_delta": 0.0
+        "chance": 0.0008,
+        "rank_delta": 0,
+        "chance_delta": 0.0006
       },
       {
         "rank": 8,
@@ -321,9 +321,9 @@
         "fantasy_team": "WolfmanSupreme",
         "injury_status": null,
         "is_two_way": false,
-        "gp": 25,
-        "ppg": 35.82,
-        "total": 895.5,
+        "gp": 26,
+        "ppg": 35.86,
+        "total": 932.35,
         "chance": 0.0,
         "rank_delta": 0,
         "chance_delta": 0.0
@@ -340,15 +340,33 @@
         "fantasy_team": "WWJJJD?",
         "injury_status": null,
         "is_two_way": false,
-        "gp": 24,
-        "ppg": 36.45,
-        "total": 874.9,
+        "gp": 25,
+        "ppg": 36.59,
+        "total": 914.7,
         "chance": 0.0,
         "rank_delta": 0,
         "chance_delta": 0.0
       },
       {
         "rank": 11,
+        "id": "1967",
+        "name": "Jalen Brunson",
+        "nba_team": "NYK",
+        "positions": [
+          "PG"
+        ],
+        "fantasy_team": "ANTman",
+        "injury_status": null,
+        "is_two_way": false,
+        "gp": 28,
+        "ppg": 31.61,
+        "total": 885.15,
+        "chance": 0.0,
+        "rank_delta": 1,
+        "chance_delta": 0.0
+      },
+      {
+        "rank": 12,
         "id": "1846",
         "name": "Bam Adebayo",
         "nba_team": "MIA",
@@ -363,11 +381,31 @@
         "ppg": 33.55,
         "total": 872.25,
         "chance": 0.0,
-        "rank_delta": 2,
+        "rank_delta": 1,
         "chance_delta": 0.0
       },
       {
-        "rank": 12,
+        "rank": 13,
+        "id": "1845",
+        "name": "Donovan Mitchell",
+        "nba_team": "CLE",
+        "positions": [
+          "PG",
+          "SF",
+          "SG"
+        ],
+        "fantasy_team": "Oui Oui Buckets",
+        "injury_status": null,
+        "is_two_way": false,
+        "gp": 27,
+        "ppg": 32.26,
+        "total": 871.0,
+        "chance": 0.0,
+        "rank_delta": 3,
+        "chance_delta": 0.0
+      },
+      {
+        "rank": 14,
         "id": "2126",
         "name": "Tyrese Maxey",
         "nba_team": "PHI",
@@ -382,29 +420,11 @@
         "ppg": 32.13,
         "total": 867.5,
         "chance": 0.0,
-        "rank_delta": -1,
+        "rank_delta": -3,
         "chance_delta": 0.0
       },
       {
-        "rank": 13,
-        "id": "1967",
-        "name": "Jalen Brunson",
-        "nba_team": "NYK",
-        "positions": [
-          "PG"
-        ],
-        "fantasy_team": "ANTman",
-        "injury_status": null,
-        "is_two_way": false,
-        "gp": 27,
-        "ppg": 31.84,
-        "total": 859.6,
-        "chance": 0.0,
-        "rank_delta": -1,
-        "chance_delta": 0.0
-      },
-      {
-        "rank": 14,
+        "rank": 15,
         "id": "1747",
         "name": "Jamal Murray",
         "nba_team": "DEN",
@@ -419,27 +439,7 @@
         "ppg": 35.57,
         "total": 853.6,
         "chance": 0.0,
-        "rank_delta": 1,
-        "chance_delta": 0.0
-      },
-      {
-        "rank": 15,
-        "id": "1845",
-        "name": "Donovan Mitchell",
-        "nba_team": "CLE",
-        "positions": [
-          "PG",
-          "SF",
-          "SG"
-        ],
-        "fantasy_team": "Oui Oui Buckets",
-        "injury_status": null,
-        "is_two_way": false,
-        "gp": 26,
-        "ppg": 32.37,
-        "total": 841.6,
-        "chance": 0.0,
-        "rank_delta": 1,
+        "rank_delta": 0,
         "chance_delta": 0.0
       },
       {
@@ -464,6 +464,44 @@
       },
       {
         "rank": 17,
+        "id": "1648",
+        "name": "Devin Booker",
+        "nba_team": "PHX",
+        "positions": [
+          "PG",
+          "SG"
+        ],
+        "fantasy_team": "CD3shootershoot",
+        "injury_status": null,
+        "is_two_way": false,
+        "gp": 27,
+        "ppg": 29.38,
+        "total": 793.2,
+        "chance": 0.0,
+        "rank_delta": 5,
+        "chance_delta": 0.0
+      },
+      {
+        "rank": 18,
+        "id": "1433",
+        "name": "Kevin Durant",
+        "nba_team": "HOU",
+        "positions": [
+          "PF",
+          "SF"
+        ],
+        "fantasy_team": "The Slim Reapers",
+        "injury_status": null,
+        "is_two_way": false,
+        "gp": 28,
+        "ppg": 28.32,
+        "total": 792.9,
+        "chance": 0.0,
+        "rank_delta": 5,
+        "chance_delta": 0.0
+      },
+      {
+        "rank": 19,
         "id": "2304",
         "name": "Franz Wagner",
         "nba_team": "ORL",
@@ -478,11 +516,11 @@
         "ppg": 34.47,
         "total": 792.7,
         "chance": 0.0,
-        "rank_delta": -3,
+        "rank_delta": -5,
         "chance_delta": 0.0
       },
       {
-        "rank": 18,
+        "rank": 20,
         "id": "2722",
         "name": "Stephon Castle",
         "nba_team": "SAS",
@@ -498,11 +536,11 @@
         "ppg": 28.21,
         "total": 789.95,
         "chance": 0.0,
-        "rank_delta": 1,
+        "rank_delta": -1,
         "chance_delta": 0.0
       },
       {
-        "rank": 19,
+        "rank": 21,
         "id": "2289",
         "name": "Scottie Barnes",
         "nba_team": "TOR",
@@ -518,45 +556,7 @@
         "ppg": 39.16,
         "total": 783.2,
         "chance": 0.0,
-        "rank_delta": -1,
-        "chance_delta": 0.0
-      },
-      {
-        "rank": 20,
-        "id": "1433",
-        "name": "Kevin Durant",
-        "nba_team": "HOU",
-        "positions": [
-          "PF",
-          "SF"
-        ],
-        "fantasy_team": "The Slim Reapers",
-        "injury_status": null,
-        "is_two_way": false,
-        "gp": 27,
-        "ppg": 28.58,
-        "total": 771.7,
-        "chance": 0.0,
-        "rank_delta": 3,
-        "chance_delta": 0.0
-      },
-      {
-        "rank": 21,
-        "id": "2054",
-        "name": "Zion Williamson",
-        "nba_team": "NOP",
-        "positions": [
-          "PF",
-          "SF"
-        ],
-        "fantasy_team": "WWJJJD?",
-        "injury_status": null,
-        "is_two_way": false,
-        "gp": 25,
-        "ppg": 30.65,
-        "total": 766.35,
-        "chance": 0.0,
-        "rank_delta": 0,
+        "rank_delta": -3,
         "chance_delta": 0.0
       },
       {
@@ -571,15 +571,34 @@
         "fantasy_team": "The Slim Reapers",
         "injury_status": null,
         "is_two_way": false,
-        "gp": 27,
-        "ppg": 28.37,
-        "total": 766.0,
+        "gp": 28,
+        "ppg": 27.53,
+        "total": 770.85,
         "chance": 0.0,
         "rank_delta": 3,
         "chance_delta": 0.0
       },
       {
         "rank": 23,
+        "id": "2054",
+        "name": "Zion Williamson",
+        "nba_team": "NOP",
+        "positions": [
+          "PF",
+          "SF"
+        ],
+        "fantasy_team": "WWJJJD?",
+        "injury_status": null,
+        "is_two_way": false,
+        "gp": 25,
+        "ppg": 30.65,
+        "total": 766.35,
+        "chance": 0.0,
+        "rank_delta": -2,
+        "chance_delta": 0.0
+      },
+      {
+        "rank": 24,
         "id": "1716",
         "name": "Pascal Siakam",
         "nba_team": "IND",
@@ -595,30 +614,30 @@
         "ppg": 29.33,
         "total": 762.5,
         "chance": 0.0,
-        "rank_delta": -3,
-        "chance_delta": 0.0
-      },
-      {
-        "rank": 24,
-        "id": "1648",
-        "name": "Devin Booker",
-        "nba_team": "PHX",
-        "positions": [
-          "PG",
-          "SG"
-        ],
-        "fantasy_team": "CD3shootershoot",
-        "injury_status": null,
-        "is_two_way": false,
-        "gp": 26,
-        "ppg": 29.02,
-        "total": 754.45,
-        "chance": 0.0,
-        "rank_delta": -2,
+        "rank_delta": -4,
         "chance_delta": 0.0
       },
       {
         "rank": 25,
+        "id": "1535",
+        "name": "Julius Randle",
+        "nba_team": "BKN",
+        "positions": [
+          "C",
+          "PF"
+        ],
+        "fantasy_team": "WolfmanSupreme",
+        "injury_status": null,
+        "is_two_way": false,
+        "gp": 27,
+        "ppg": 27.21,
+        "total": 734.65,
+        "chance": 0.0,
+        "rank_delta": 4,
+        "chance_delta": 0.0
+      },
+      {
+        "rank": 26,
         "id": "2449",
         "name": "Dyson Daniels",
         "nba_team": "ATL",
@@ -634,11 +653,31 @@
         "ppg": 28.07,
         "total": 729.85,
         "chance": 0.0,
-        "rank_delta": 2,
+        "rank_delta": 1,
         "chance_delta": 0.0
       },
       {
-        "rank": 26,
+        "rank": 27,
+        "id": "2574",
+        "name": "Amen Thompson",
+        "nba_team": "HOU",
+        "positions": [
+          "PG",
+          "SF",
+          "SG"
+        ],
+        "fantasy_team": "Guru’s Guys",
+        "injury_status": null,
+        "is_two_way": false,
+        "gp": 27,
+        "ppg": 27.01,
+        "total": 729.2,
+        "chance": 0.0,
+        "rank_delta": 12,
+        "chance_delta": 0.0
+      },
+      {
+        "rank": 28,
         "id": "4891",
         "name": "Darius Acuff Jr.",
         "nba_team": "SAC",
@@ -653,11 +692,29 @@
         "ppg": 29.14,
         "total": 728.4,
         "chance": 0.0,
-        "rank_delta": -2,
+        "rank_delta": -4,
         "chance_delta": 0.0
       },
       {
-        "rank": 27,
+        "rank": 29,
+        "id": "1945",
+        "name": "Trae Young",
+        "nba_team": "WAS",
+        "positions": [
+          "PG"
+        ],
+        "fantasy_team": "Young and Rested",
+        "injury_status": null,
+        "is_two_way": false,
+        "gp": 28,
+        "ppg": 25.92,
+        "total": 725.65,
+        "chance": 0.0,
+        "rank_delta": -3,
+        "chance_delta": 0.0
+      },
+      {
+        "rank": 30,
         "id": "2135",
         "name": "Jaden McDaniels",
         "nba_team": "MIN",
@@ -672,64 +729,7 @@
         "ppg": 26.23,
         "total": 708.3,
         "chance": 0.0,
-        "rank_delta": 1,
-        "chance_delta": 0.0
-      },
-      {
-        "rank": 28,
-        "id": "1535",
-        "name": "Julius Randle",
-        "nba_team": "BKN",
-        "positions": [
-          "C",
-          "PF"
-        ],
-        "fantasy_team": "WolfmanSupreme",
-        "injury_status": null,
-        "is_two_way": false,
-        "gp": 26,
-        "ppg": 27.17,
-        "total": 706.3,
-        "chance": 0.0,
-        "rank_delta": 1,
-        "chance_delta": 0.0
-      },
-      {
-        "rank": 29,
-        "id": "2574",
-        "name": "Amen Thompson",
-        "nba_team": "HOU",
-        "positions": [
-          "PG",
-          "SF",
-          "SG"
-        ],
-        "fantasy_team": "Guru’s Guys",
-        "injury_status": null,
-        "is_two_way": false,
-        "gp": 26,
-        "ppg": 27.15,
-        "total": 705.95,
-        "chance": 0.0,
-        "rank_delta": 10,
-        "chance_delta": 0.0
-      },
-      {
-        "rank": 30,
-        "id": "1945",
-        "name": "Trae Young",
-        "nba_team": "WAS",
-        "positions": [
-          "PG"
-        ],
-        "fantasy_team": "Young and Rested",
-        "injury_status": null,
-        "is_two_way": false,
-        "gp": 27,
-        "ppg": 26.01,
-        "total": 702.4,
-        "chance": 0.0,
-        "rank_delta": -4,
+        "rank_delta": -2,
         "chance_delta": 0.0
       },
       {
@@ -771,40 +771,39 @@
       },
       {
         "rank": 33,
-        "id": "2728",
-        "name": "Donovan Clingan",
-        "nba_team": "POR",
+        "id": "1240",
+        "name": "James Harden",
+        "nba_team": "CLE",
         "positions": [
-          "C"
+          "PG"
         ],
-        "fantasy_team": "mclamikey",
+        "fantasy_team": "ANTman",
         "injury_status": null,
         "is_two_way": false,
-        "gp": 27,
-        "ppg": 24.9,
-        "total": 672.25,
+        "gp": 26,
+        "ppg": 26.35,
+        "total": 685.05,
         "chance": 0.0,
-        "rank_delta": 3,
+        "rank_delta": 11,
         "chance_delta": 0.0
       },
       {
         "rank": 34,
-        "id": "4864",
-        "name": "Yaxel Lendeborg",
-        "nba_team": "GSW",
+        "id": "2445",
+        "name": "Jabari Smith Jr.",
+        "nba_team": "HOU",
         "positions": [
           "C",
-          "PF",
-          "SF"
+          "PF"
         ],
-        "fantasy_team": "mclamikey",
+        "fantasy_team": "Oui Oui Buckets",
         "injury_status": null,
         "is_two_way": false,
-        "gp": 26,
-        "ppg": 25.8,
-        "total": 670.85,
+        "gp": 28,
+        "ppg": 24.16,
+        "total": 676.5,
         "chance": 0.0,
-        "rank_delta": -3,
+        "rank_delta": 12,
         "chance_delta": 0.0
       },
       {
@@ -819,9 +818,9 @@
         "fantasy_team": "WolfmanSupreme",
         "injury_status": null,
         "is_two_way": false,
-        "gp": 27,
-        "ppg": 24.82,
-        "total": 670.05,
+        "gp": 28,
+        "ppg": 24.06,
+        "total": 673.55,
         "chance": 0.0,
         "rank_delta": -2,
         "chance_delta": 0.0
@@ -845,9 +844,9 @@
         "gp": 25,
         "ppg": 29.14,
         "total": 728.4,
-        "chance": 0.8544,
+        "chance": 0.9067,
         "rank_delta": 0,
-        "chance_delta": 0.071
+        "chance_delta": 0.1233
       },
       {
         "rank": 2,
@@ -861,15 +860,15 @@
         ],
         "fantasy_team": "mclamikey",
         "injury_status": null,
-        "gp": 26,
-        "ppg": 25.8,
-        "total": 670.85,
-        "chance": 0.1439,
+        "gp": 27,
+        "ppg": 24.87,
+        "total": 671.5,
+        "chance": 0.0915,
         "rank_delta": 0,
-        "chance_delta": -0.0683
+        "chance_delta": -0.1207
       },
       {
-        "rank": 4,
+        "rank": 3,
         "id": "4866",
         "name": "AJ Dybantsa",
         "nba_team": "WAS",
@@ -880,12 +879,12 @@
         ],
         "fantasy_team": "braxtond12",
         "injury_status": null,
-        "gp": 23,
-        "ppg": 24.11,
-        "total": 554.6,
-        "chance": 0.0016,
-        "rank_delta": 0,
-        "chance_delta": -0.0002
+        "gp": 24,
+        "ppg": 23.96,
+        "total": 575.1,
+        "chance": 0.0015,
+        "rank_delta": 1,
+        "chance_delta": -0.0003
       }
     ],
     "leaderboard": [
@@ -903,9 +902,9 @@
         "gp": 25,
         "ppg": 29.14,
         "total": 728.4,
-        "chance": 0.8544,
+        "chance": 0.9067,
         "rank_delta": 0,
-        "chance_delta": 0.071
+        "chance_delta": 0.1233
       },
       {
         "rank": 2,
@@ -919,15 +918,34 @@
         ],
         "fantasy_team": "mclamikey",
         "injury_status": null,
-        "gp": 26,
-        "ppg": 25.8,
-        "total": 670.85,
-        "chance": 0.1439,
+        "gp": 27,
+        "ppg": 24.87,
+        "total": 671.5,
+        "chance": 0.0915,
         "rank_delta": 0,
-        "chance_delta": -0.0683
+        "chance_delta": -0.1207
       },
       {
         "rank": 3,
+        "id": "4866",
+        "name": "AJ Dybantsa",
+        "nba_team": "WAS",
+        "positions": [
+          "PF",
+          "SF",
+          "SG"
+        ],
+        "fantasy_team": "braxtond12",
+        "injury_status": null,
+        "gp": 24,
+        "ppg": 23.96,
+        "total": 575.1,
+        "chance": 0.0015,
+        "rank_delta": 1,
+        "chance_delta": -0.0003
+      },
+      {
+        "rank": 4,
         "id": "4882",
         "name": "Darryn Peterson",
         "nba_team": "UTA",
@@ -940,28 +958,9 @@
         "gp": 27,
         "ppg": 21.25,
         "total": 573.65,
-        "chance": 0.0001,
-        "rank_delta": 0,
-        "chance_delta": -0.0024
-      },
-      {
-        "rank": 4,
-        "id": "4866",
-        "name": "AJ Dybantsa",
-        "nba_team": "WAS",
-        "positions": [
-          "PF",
-          "SF",
-          "SG"
-        ],
-        "fantasy_team": "braxtond12",
-        "injury_status": null,
-        "gp": 23,
-        "ppg": 24.11,
-        "total": 554.6,
-        "chance": 0.0016,
-        "rank_delta": 0,
-        "chance_delta": -0.0002
+        "chance": 0.0002,
+        "rank_delta": -1,
+        "chance_delta": -0.0023
       },
       {
         "rank": 5,
@@ -974,12 +973,12 @@
         ],
         "fantasy_team": "Luka's Stepback Society",
         "injury_status": null,
-        "gp": 28,
-        "ppg": 18.98,
-        "total": 531.45,
-        "chance": 0.0,
+        "gp": 29,
+        "ppg": 19.39,
+        "total": 562.45,
+        "chance": 0.0001,
         "rank_delta": 0,
-        "chance_delta": 0.0
+        "chance_delta": 0.0001
       },
       {
         "rank": 6,
@@ -1010,9 +1009,9 @@
         ],
         "fantasy_team": "mclamikey",
         "injury_status": null,
-        "gp": 21,
-        "ppg": 20.15,
-        "total": 423.1,
+        "gp": 22,
+        "ppg": 19.6,
+        "total": 431.25,
         "chance": 0.0,
         "rank_delta": 0,
         "chance_delta": 0.0
@@ -1028,15 +1027,52 @@
         ],
         "fantasy_team": "mclamikey",
         "injury_status": null,
-        "gp": 22,
-        "ppg": 16.94,
-        "total": 372.6,
+        "gp": 23,
+        "ppg": 17.13,
+        "total": 393.9,
         "chance": 0.0,
         "rank_delta": 2,
         "chance_delta": 0.0
       },
       {
         "rank": 9,
+        "id": "4889",
+        "name": "Bennett Stirtz",
+        "nba_team": "OKC",
+        "positions": [
+          "PG",
+          "SG"
+        ],
+        "fantasy_team": "Free Agent",
+        "injury_status": null,
+        "gp": 27,
+        "ppg": 13.05,
+        "total": 352.35,
+        "chance": 0.0,
+        "rank_delta": -1,
+        "chance_delta": 0.0
+      },
+      {
+        "rank": 10,
+        "id": "4895",
+        "name": "Meleek Thomas",
+        "nba_team": "CLE",
+        "positions": [
+          "PG",
+          "SF",
+          "SG"
+        ],
+        "fantasy_team": "Oui Oui Buckets",
+        "injury_status": null,
+        "gp": 23,
+        "ppg": 15.11,
+        "total": 347.5,
+        "chance": 0.0,
+        "rank_delta": -1,
+        "chance_delta": 0.0
+      },
+      {
+        "rank": 11,
         "id": "4881",
         "name": "Keaton Wagler",
         "nba_team": "LAC",
@@ -1050,44 +1086,7 @@
         "ppg": 13.8,
         "total": 345.0,
         "chance": 0.0,
-        "rank_delta": 2,
-        "chance_delta": 0.0
-      },
-      {
-        "rank": 10,
-        "id": "4889",
-        "name": "Bennett Stirtz",
-        "nba_team": "OKC",
-        "positions": [
-          "PG",
-          "SG"
-        ],
-        "fantasy_team": "Free Agent",
-        "injury_status": null,
-        "gp": 26,
-        "ppg": 13.1,
-        "total": 340.7,
-        "chance": 0.0,
-        "rank_delta": -2,
-        "chance_delta": 0.0
-      },
-      {
-        "rank": 11,
-        "id": "4895",
-        "name": "Meleek Thomas",
-        "nba_team": "CLE",
-        "positions": [
-          "PG",
-          "SF",
-          "SG"
-        ],
-        "fantasy_team": "Oui Oui Buckets",
-        "injury_status": null,
-        "gp": 22,
-        "ppg": 15.09,
-        "total": 331.95,
-        "chance": 0.0,
-        "rank_delta": -2,
+        "rank_delta": 0,
         "chance_delta": 0.0
       },
       {
@@ -1102,9 +1101,9 @@
         ],
         "fantasy_team": "Oui Oui Buckets",
         "injury_status": null,
-        "gp": 26,
-        "ppg": 11.31,
-        "total": 294.05,
+        "gp": 27,
+        "ppg": 11.83,
+        "total": 319.4,
         "chance": 0.0,
         "rank_delta": 0,
         "chance_delta": 0.0
@@ -1119,7 +1118,7 @@
           "SF"
         ],
         "fantasy_team": "Guru’s Guys",
-        "injury_status": null,
+        "injury_status": "Out",
         "gp": 25,
         "ppg": 10.82,
         "total": 270.5,
@@ -1210,9 +1209,9 @@
         ],
         "fantasy_team": "Free Agent",
         "injury_status": null,
-        "gp": 24,
-        "ppg": 9.26,
-        "total": 222.35,
+        "gp": 25,
+        "ppg": 9.68,
+        "total": 241.9,
         "chance": 0.0,
         "rank_delta": 0,
         "chance_delta": 0.0
@@ -1309,6 +1308,24 @@
       },
       {
         "rank": 24,
+        "id": "4867",
+        "name": "Ebuka Okorie",
+        "nba_team": "DET",
+        "positions": [
+          "PG",
+          "SG"
+        ],
+        "fantasy_team": "Free Agent",
+        "injury_status": null,
+        "gp": 10,
+        "ppg": 6.35,
+        "total": 63.55,
+        "chance": 0.0,
+        "rank_delta": 9,
+        "chance_delta": 0.0
+      },
+      {
+        "rank": 25,
         "id": "4869",
         "name": "Hannes Steinbach",
         "nba_team": "CHA",
@@ -1322,11 +1339,11 @@
         "ppg": 7.9,
         "total": 63.2,
         "chance": 0.0,
-        "rank_delta": 0,
+        "rank_delta": -1,
         "chance_delta": 0.0
       },
       {
-        "rank": 25,
+        "rank": 26,
         "id": "4878",
         "name": "Tarris Reed Jr.",
         "nba_team": "SAS",
@@ -1339,25 +1356,7 @@
         "ppg": 3.19,
         "total": 57.5,
         "chance": 0.0,
-        "rank_delta": 1,
-        "chance_delta": 0.0
-      },
-      {
-        "rank": 26,
-        "id": "4867",
-        "name": "Ebuka Okorie",
-        "nba_team": "DET",
-        "positions": [
-          "PG",
-          "SG"
-        ],
-        "fantasy_team": "Free Agent",
-        "injury_status": null,
-        "gp": 9,
-        "ppg": 5.54,
-        "total": 49.85,
-        "chance": 0.0,
-        "rank_delta": 7,
+        "rank_delta": 0,
         "chance_delta": 0.0
       },
       {
@@ -1436,7 +1435,7 @@
   },
   "mip": {
     "total_pool": 220,
-    "total_on_pace": 35,
+    "total_on_pace": 34,
     "no_winner_chance": 0.0,
     "contenders": [
       {
@@ -1461,10 +1460,10 @@
         "current_ppg": 52.83,
         "gain_pg": 11.17,
         "combined_score": 9.72,
-        "chance": 0.4064,
+        "chance": 0.4156,
         "on_pace": true,
         "rank_delta": 0,
-        "chance_delta": 0.1184
+        "chance_delta": 0.1276
       },
       {
         "rank": 2,
@@ -1490,10 +1489,10 @@
         "current_ppg": 39.72,
         "gain_pg": 9.03,
         "combined_score": 8.39,
-        "chance": 0.2082,
+        "chance": 0.2206,
         "on_pace": true,
         "rank_delta": 1,
-        "chance_delta": 0.039
+        "chance_delta": 0.0514
       },
       {
         "rank": 3,
@@ -1509,7 +1508,7 @@
         "injury_status": "Out",
         "gp": 20,
         "minutes": 698.6,
-        "team_elapsed_gp": 26,
+        "team_elapsed_gp": 27,
         "prior_gp": 80,
         "prior_min": 2680.8,
         "prior_per36": 33.36,
@@ -1519,10 +1518,10 @@
         "current_ppg": 39.16,
         "gain_pg": 8.11,
         "combined_score": 7.53,
-        "chance": 0.0848,
+        "chance": 0.0815,
         "on_pace": true,
         "rank_delta": -1,
-        "chance_delta": -0.0673
+        "chance_delta": -0.0706
       },
       {
         "rank": 4,
@@ -1547,38 +1546,10 @@
         "current_ppg": 17.8,
         "gain_pg": 5.71,
         "combined_score": 7.42,
-        "chance": 0.0769,
+        "chance": 0.0767,
         "on_pace": true,
         "rank_delta": 0,
-        "chance_delta": 0.0157
-      },
-      {
-        "rank": 5,
-        "id": "4748",
-        "name": "Cedric Coward",
-        "nba_team": "MEM",
-        "positions": [
-          "SF",
-          "SG"
-        ],
-        "fantasy_team": "The Slim Reapers",
-        "injury_status": null,
-        "gp": 27,
-        "minutes": 798.4,
-        "team_elapsed_gp": 28,
-        "prior_gp": 62,
-        "prior_min": 1597.9,
-        "prior_per36": 28.38,
-        "current_per36": 34.54,
-        "gain_36": 6.16,
-        "prior_ppg": 20.32,
-        "current_ppg": 28.37,
-        "gain_pg": 8.05,
-        "combined_score": 7.04,
-        "chance": 0.0738,
-        "on_pace": true,
-        "rank_delta": 3,
-        "chance_delta": 0.0481
+        "chance_delta": 0.0155
       }
     ],
     "leaderboard": [
@@ -1604,10 +1575,10 @@
         "current_ppg": 52.83,
         "gain_pg": 11.17,
         "combined_score": 9.72,
-        "chance": 0.4064,
+        "chance": 0.4156,
         "on_pace": true,
         "rank_delta": 0,
-        "chance_delta": 0.1184
+        "chance_delta": 0.1276
       },
       {
         "rank": 2,
@@ -1633,10 +1604,10 @@
         "current_ppg": 39.72,
         "gain_pg": 9.03,
         "combined_score": 8.39,
-        "chance": 0.2082,
+        "chance": 0.2206,
         "on_pace": true,
         "rank_delta": 1,
-        "chance_delta": 0.039
+        "chance_delta": 0.0514
       },
       {
         "rank": 3,
@@ -1652,7 +1623,7 @@
         "injury_status": "Out",
         "gp": 20,
         "minutes": 698.6,
-        "team_elapsed_gp": 26,
+        "team_elapsed_gp": 27,
         "prior_gp": 80,
         "prior_min": 2680.8,
         "prior_per36": 33.36,
@@ -1662,10 +1633,10 @@
         "current_ppg": 39.16,
         "gain_pg": 8.11,
         "combined_score": 7.53,
-        "chance": 0.0848,
+        "chance": 0.0815,
         "on_pace": true,
         "rank_delta": -1,
-        "chance_delta": -0.0673
+        "chance_delta": -0.0706
       },
       {
         "rank": 4,
@@ -1690,10 +1661,10 @@
         "current_ppg": 17.8,
         "gain_pg": 5.71,
         "combined_score": 7.42,
-        "chance": 0.0769,
+        "chance": 0.0767,
         "on_pace": true,
         "rank_delta": 0,
-        "chance_delta": 0.0157
+        "chance_delta": 0.0155
       },
       {
         "rank": 5,
@@ -1706,22 +1677,22 @@
         ],
         "fantasy_team": "The Slim Reapers",
         "injury_status": null,
-        "gp": 27,
-        "minutes": 798.4,
-        "team_elapsed_gp": 28,
+        "gp": 28,
+        "minutes": 822.3,
+        "team_elapsed_gp": 29,
         "prior_gp": 62,
         "prior_min": 1597.9,
         "prior_per36": 28.38,
-        "current_per36": 34.54,
-        "gain_36": 6.16,
+        "current_per36": 33.75,
+        "gain_36": 5.37,
         "prior_ppg": 20.32,
-        "current_ppg": 28.37,
-        "gain_pg": 8.05,
-        "combined_score": 7.04,
-        "chance": 0.0738,
+        "current_ppg": 27.53,
+        "gain_pg": 7.21,
+        "combined_score": 6.22,
+        "chance": 0.0441,
         "on_pace": true,
         "rank_delta": 3,
-        "chance_delta": 0.0481
+        "chance_delta": 0.0184
       },
       {
         "rank": 6,
@@ -1747,10 +1718,10 @@
         "current_ppg": 27.16,
         "gain_pg": 9.07,
         "combined_score": 5.59,
-        "chance": 0.0196,
+        "chance": 0.021,
         "on_pace": true,
         "rank_delta": 0,
-        "chance_delta": -0.0165
+        "chance_delta": -0.0151
       },
       {
         "rank": 7,
@@ -1775,10 +1746,10 @@
         "current_ppg": 26.23,
         "gain_pg": 6.03,
         "combined_score": 5.37,
-        "chance": 0.0157,
+        "chance": 0.0184,
         "on_pace": true,
         "rank_delta": 2,
-        "chance_delta": -0.0107
+        "chance_delta": -0.008
       },
       {
         "rank": 8,
@@ -1803,10 +1774,10 @@
         "current_ppg": 20.78,
         "gain_pg": 5.22,
         "combined_score": 5.31,
-        "chance": 0.0074,
+        "chance": 0.0082,
         "on_pace": true,
         "rank_delta": -1,
-        "chance_delta": -0.0097
+        "chance_delta": -0.0089
       },
       {
         "rank": 9,
@@ -1822,7 +1793,7 @@
         "injury_status": "Out",
         "gp": 25,
         "minutes": 506.3,
-        "team_elapsed_gp": 26,
+        "team_elapsed_gp": 27,
         "prior_gp": 61,
         "prior_min": 516.8,
         "prior_per36": 19.22,
@@ -1832,10 +1803,10 @@
         "current_ppg": 12.64,
         "gain_pg": 8.12,
         "combined_score": 5.14,
-        "chance": 0.0248,
+        "chance": 0.026,
         "on_pace": true,
         "rank_delta": 4,
-        "chance_delta": 0.0008
+        "chance_delta": 0.002
       },
       {
         "rank": 10,
@@ -1860,10 +1831,10 @@
         "current_ppg": 24.81,
         "gain_pg": 7.5,
         "combined_score": 5.04,
-        "chance": 0.0071,
+        "chance": 0.0084,
         "on_pace": true,
         "rank_delta": 0,
-        "chance_delta": -0.0033
+        "chance_delta": -0.002
       },
       {
         "rank": 11,
@@ -1887,10 +1858,10 @@
         "current_ppg": 18.24,
         "gain_pg": 4.81,
         "combined_score": 4.86,
-        "chance": 0.0147,
+        "chance": 0.0149,
         "on_pace": true,
         "rank_delta": -6,
-        "chance_delta": -0.0397
+        "chance_delta": -0.0395
       },
       {
         "rank": 12,
@@ -1916,7 +1887,7 @@
         "current_ppg": 13.4,
         "gain_pg": 6.22,
         "combined_score": 4.78,
-        "chance": 0.0081,
+        "chance": 0.0076,
         "on_pace": true,
         "rank_delta": null,
         "chance_delta": null
@@ -1945,10 +1916,10 @@
         "current_ppg": 12.46,
         "gain_pg": 5.34,
         "combined_score": 4.64,
-        "chance": 0.0037,
+        "chance": 0.0052,
         "on_pace": true,
         "rank_delta": -1,
-        "chance_delta": -0.0039
+        "chance_delta": -0.0024
       },
       {
         "rank": 14,
@@ -1961,22 +1932,22 @@
         ],
         "fantasy_team": "WWJJJD?",
         "injury_status": null,
-        "gp": 24,
-        "minutes": 792.1,
-        "team_elapsed_gp": 27,
+        "gp": 25,
+        "minutes": 825.9,
+        "team_elapsed_gp": 28,
         "prior_gp": 72,
         "prior_min": 2397.7,
         "prior_per36": 35.08,
-        "current_per36": 39.76,
-        "gain_36": 4.68,
+        "current_per36": 39.87,
+        "gain_36": 4.79,
         "prior_ppg": 32.45,
-        "current_ppg": 36.45,
-        "gain_pg": 4.0,
-        "combined_score": 4.33,
-        "chance": 0.0117,
+        "current_ppg": 36.59,
+        "gain_pg": 4.14,
+        "combined_score": 4.45,
+        "chance": 0.0122,
         "on_pace": true,
         "rank_delta": -3,
-        "chance_delta": -0.0159
+        "chance_delta": -0.0154
       },
       {
         "rank": 15,
@@ -1990,22 +1961,22 @@
         ],
         "fantasy_team": "CD3shootershoot",
         "injury_status": null,
-        "gp": 28,
-        "minutes": 708.6,
-        "team_elapsed_gp": 28,
+        "gp": 29,
+        "minutes": 735.6,
+        "team_elapsed_gp": 29,
         "prior_gp": 72,
         "prior_min": 1714.5,
         "prior_per36": 27.91,
-        "current_per36": 31.9,
-        "gain_36": 3.99,
+        "current_per36": 32.0,
+        "gain_36": 4.09,
         "prior_ppg": 18.46,
-        "current_ppg": 22.43,
-        "gain_pg": 3.97,
-        "combined_score": 3.98,
-        "chance": 0.0053,
+        "current_ppg": 22.55,
+        "gain_pg": 4.09,
+        "combined_score": 4.09,
+        "chance": 0.0067,
         "on_pace": true,
         "rank_delta": 1,
-        "chance_delta": -0.0037
+        "chance_delta": -0.0023
       },
       {
         "rank": 16,
@@ -2030,10 +2001,10 @@
         "current_ppg": 10.42,
         "gain_pg": 3.2,
         "combined_score": 3.6,
-        "chance": 0.0074,
+        "chance": 0.0069,
         "on_pace": true,
         "rank_delta": -1,
-        "chance_delta": -0.0058
+        "chance_delta": -0.0063
       },
       {
         "rank": 17,
@@ -2059,10 +2030,10 @@
         "current_ppg": 17.94,
         "gain_pg": 3.74,
         "combined_score": 3.22,
-        "chance": 0.0019,
+        "chance": 0.0016,
         "on_pace": true,
         "rank_delta": 1,
-        "chance_delta": -0.0011
+        "chance_delta": -0.0014
       },
       {
         "rank": 18,
@@ -2087,10 +2058,10 @@
         "current_ppg": 12.94,
         "gain_pg": 1.17,
         "combined_score": 3.0,
-        "chance": 0.0017,
+        "chance": 0.0018,
         "on_pace": true,
         "rank_delta": 2,
-        "chance_delta": -0.0013
+        "chance_delta": -0.0012
       },
       {
         "rank": 19,
@@ -2116,10 +2087,10 @@
         "current_ppg": 17.97,
         "gain_pg": 4.03,
         "combined_score": 2.93,
-        "chance": 0.0029,
+        "chance": 0.0035,
         "on_pace": true,
         "rank_delta": -5,
-        "chance_delta": -0.011
+        "chance_delta": -0.0104
       },
       {
         "rank": 20,
@@ -2135,7 +2106,7 @@
         "injury_status": "Out",
         "gp": 28,
         "minutes": 559.9,
-        "team_elapsed_gp": 28,
+        "team_elapsed_gp": 29,
         "prior_gp": 77,
         "prior_min": 1429.3,
         "prior_per36": 20.51,
@@ -2145,41 +2116,13 @@
         "current_ppg": 13.16,
         "gain_pg": 2.58,
         "combined_score": 2.86,
-        "chance": 0.0015,
+        "chance": 0.002,
         "on_pace": true,
         "rank_delta": 10,
-        "chance_delta": 0.0008
+        "chance_delta": 0.0013
       },
       {
         "rank": 21,
-        "id": "1613",
-        "name": "Karl-Anthony Towns",
-        "nba_team": "NYK",
-        "positions": [
-          "C",
-          "PF"
-        ],
-        "fantasy_team": "WolfmanSupreme",
-        "injury_status": null,
-        "gp": 25,
-        "minutes": 817.7,
-        "team_elapsed_gp": 27,
-        "prior_gp": 75,
-        "prior_min": 2321.8,
-        "prior_per36": 37.41,
-        "current_per36": 39.43,
-        "gain_36": 2.02,
-        "prior_ppg": 32.17,
-        "current_ppg": 35.82,
-        "gain_pg": 3.65,
-        "combined_score": 2.72,
-        "chance": 0.0023,
-        "on_pace": true,
-        "rank_delta": -4,
-        "chance_delta": -0.0067
-      },
-      {
-        "rank": 22,
         "id": "2566",
         "name": "Ausar Thompson",
         "nba_team": "DET",
@@ -2190,22 +2133,50 @@
         ],
         "fantasy_team": "ANTman",
         "injury_status": null,
-        "gp": 25,
-        "minutes": 748.3,
-        "team_elapsed_gp": 26,
+        "gp": 26,
+        "minutes": 778.9,
+        "team_elapsed_gp": 27,
         "prior_gp": 73,
         "prior_min": 1895.6,
         "prior_per36": 28.65,
-        "current_per36": 30.11,
-        "gain_36": 1.46,
+        "current_per36": 30.34,
+        "gain_36": 1.69,
         "prior_ppg": 20.66,
-        "current_ppg": 25.04,
-        "gain_pg": 4.38,
-        "combined_score": 2.53,
-        "chance": 0.0006,
+        "current_ppg": 25.25,
+        "gain_pg": 4.59,
+        "combined_score": 2.79,
+        "chance": 0.0012,
         "on_pace": true,
-        "rank_delta": -3,
-        "chance_delta": -0.0037
+        "rank_delta": -2,
+        "chance_delta": -0.0031
+      },
+      {
+        "rank": 22,
+        "id": "1613",
+        "name": "Karl-Anthony Towns",
+        "nba_team": "NYK",
+        "positions": [
+          "C",
+          "PF"
+        ],
+        "fantasy_team": "WolfmanSupreme",
+        "injury_status": null,
+        "gp": 26,
+        "minutes": 850.8,
+        "team_elapsed_gp": 28,
+        "prior_gp": 75,
+        "prior_min": 2321.8,
+        "prior_per36": 37.41,
+        "current_per36": 39.45,
+        "gain_36": 2.04,
+        "prior_ppg": 32.17,
+        "current_ppg": 35.86,
+        "gain_pg": 3.69,
+        "combined_score": 2.74,
+        "chance": 0.003,
+        "on_pace": true,
+        "rank_delta": -5,
+        "chance_delta": -0.006
       },
       {
         "rank": 23,
@@ -2231,10 +2202,10 @@
         "current_ppg": 28.21,
         "gain_pg": 2.91,
         "combined_score": 2.31,
-        "chance": 0.0007,
+        "chance": 0.0004,
         "on_pace": true,
         "rank_delta": -2,
-        "chance_delta": -0.0008
+        "chance_delta": -0.0011
       },
       {
         "rank": 24,
@@ -2260,41 +2231,13 @@
         "current_ppg": 28.07,
         "gain_pg": 1.68,
         "combined_score": 2.06,
-        "chance": 0.0003,
+        "chance": 0.0001,
         "on_pace": true,
         "rank_delta": 3,
-        "chance_delta": 0.0003
+        "chance_delta": 0.0001
       },
       {
         "rank": 25,
-        "id": "1961",
-        "name": "Duncan Robinson",
-        "nba_team": "DET",
-        "positions": [
-          "SF",
-          "SG"
-        ],
-        "fantasy_team": "Young and Rested",
-        "injury_status": null,
-        "gp": 19,
-        "minutes": 568.0,
-        "team_elapsed_gp": 26,
-        "prior_gp": 77,
-        "prior_min": 2113.2,
-        "prior_per36": 22.17,
-        "current_per36": 23.51,
-        "gain_36": 1.34,
-        "prior_ppg": 16.9,
-        "current_ppg": 19.52,
-        "gain_pg": 2.62,
-        "combined_score": 1.87,
-        "chance": 0.0002,
-        "on_pace": true,
-        "rank_delta": null,
-        "chance_delta": null
-      },
-      {
-        "rank": 26,
         "id": "2742",
         "name": "Tyler Kolek",
         "nba_team": "NYK",
@@ -2304,25 +2247,25 @@
         ],
         "fantasy_team": "Free Agent",
         "injury_status": null,
-        "gp": 22,
-        "minutes": 271.4,
-        "team_elapsed_gp": 27,
+        "gp": 23,
+        "minutes": 288.9,
+        "team_elapsed_gp": 28,
         "prior_gp": 62,
         "prior_min": 727.2,
         "prior_per36": 23.62,
-        "current_per36": 26.01,
-        "gain_36": 2.39,
+        "current_per36": 25.98,
+        "gain_36": 2.36,
         "prior_ppg": 7.7,
-        "current_ppg": 8.91,
-        "gain_pg": 1.21,
-        "combined_score": 1.7,
-        "chance": 0.003,
+        "current_ppg": 9.06,
+        "gain_pg": 1.36,
+        "combined_score": 1.79,
+        "chance": 0.0027,
         "on_pace": true,
-        "rank_delta": -3,
-        "chance_delta": -0.0006
+        "rank_delta": -2,
+        "chance_delta": -0.0009
       },
       {
-        "rank": 27,
+        "rank": 26,
         "id": "4758",
         "name": "Ace Bailey",
         "nba_team": "UTA",
@@ -2333,22 +2276,50 @@
         ],
         "fantasy_team": "Guru’s Guys",
         "injury_status": null,
-        "gp": 28,
-        "minutes": 856.0,
-        "team_elapsed_gp": 28,
+        "gp": 29,
+        "minutes": 885.6,
+        "team_elapsed_gp": 29,
         "prior_gp": 72,
         "prior_min": 1987.7,
         "prior_per36": 22.59,
-        "current_per36": 23.42,
-        "gain_36": 0.83,
+        "current_per36": 23.66,
+        "gain_36": 1.07,
         "prior_ppg": 17.33,
-        "current_ppg": 19.89,
-        "gain_pg": 2.56,
-        "combined_score": 1.46,
+        "current_ppg": 20.07,
+        "gain_pg": 2.74,
+        "combined_score": 1.71,
         "chance": 0.0002,
         "on_pace": true,
-        "rank_delta": -3,
+        "rank_delta": -2,
         "chance_delta": -0.0004
+      },
+      {
+        "rank": 27,
+        "id": "1961",
+        "name": "Duncan Robinson",
+        "nba_team": "DET",
+        "positions": [
+          "SF",
+          "SG"
+        ],
+        "fantasy_team": "Young and Rested",
+        "injury_status": null,
+        "gp": 20,
+        "minutes": 597.5,
+        "team_elapsed_gp": 27,
+        "prior_gp": 77,
+        "prior_min": 2113.2,
+        "prior_per36": 22.17,
+        "current_per36": 23.2,
+        "gain_36": 1.03,
+        "prior_ppg": 16.9,
+        "current_ppg": 19.25,
+        "gain_pg": 2.35,
+        "combined_score": 1.56,
+        "chance": 0.0002,
+        "on_pace": true,
+        "rank_delta": null,
+        "chance_delta": null
       },
       {
         "rank": 28,
@@ -2374,41 +2345,13 @@
         "current_ppg": 33.27,
         "gain_pg": 1.13,
         "combined_score": 1.38,
-        "chance": 0.0006,
+        "chance": 0.0007,
         "on_pace": true,
         "rank_delta": -6,
-        "chance_delta": -0.0008
+        "chance_delta": -0.0007
       },
       {
         "rank": 29,
-        "id": "2445",
-        "name": "Jabari Smith Jr.",
-        "nba_team": "HOU",
-        "positions": [
-          "C",
-          "PF"
-        ],
-        "fantasy_team": "Oui Oui Buckets",
-        "injury_status": null,
-        "gp": 27,
-        "minutes": 874.7,
-        "team_elapsed_gp": 27,
-        "prior_gp": 77,
-        "prior_min": 2705.4,
-        "prior_per36": 24.43,
-        "current_per36": 27.12,
-        "gain_36": 2.69,
-        "prior_ppg": 23.84,
-        "current_ppg": 24.4,
-        "gain_pg": 0.56,
-        "combined_score": 1.23,
-        "chance": 0.0,
-        "on_pace": true,
-        "rank_delta": -1,
-        "chance_delta": -0.0001
-      },
-      {
-        "rank": 30,
         "id": "2578",
         "name": "Gradey Dick",
         "nba_team": "LAC",
@@ -2432,8 +2375,36 @@
         "combined_score": 1.08,
         "chance": 0.0008,
         "on_pace": true,
-        "rank_delta": 4,
+        "rank_delta": 5,
         "chance_delta": -0.0003
+      },
+      {
+        "rank": 30,
+        "id": "2582",
+        "name": "Taylor Hendricks",
+        "nba_team": "MEM",
+        "positions": [
+          "C",
+          "PF"
+        ],
+        "fantasy_team": "Free Agent",
+        "injury_status": null,
+        "gp": 24,
+        "minutes": 431.5,
+        "team_elapsed_gp": 29,
+        "prior_gp": 59,
+        "prior_min": 1118.5,
+        "prior_per36": 22.24,
+        "current_per36": 24.47,
+        "gain_36": 2.23,
+        "prior_ppg": 11.71,
+        "current_ppg": 12.22,
+        "gain_pg": 0.51,
+        "combined_score": 1.07,
+        "chance": 0.0006,
+        "on_pace": true,
+        "rank_delta": -5,
+        "chance_delta": -0.0013
       }
     ]
   }
