@@ -1,11 +1,11 @@
 {
-  "asof_et": "2026-12-20T14:44:24-05:00",
+  "asof_et": "2026-12-20T17:59:55-05:00",
   "season": "2026",
   "current_week": 9,
   "last_completed_week": 8,
-  "last_final_date": "2026-12-19",
+  "last_final_date": "2026-12-20",
   "simulations": 25000,
-  "live_games_excluded": 0,
+  "live_games_excluded": 42,
   "policy": {
     "two_way_source_updated": "2026-12-20",
     "two_way_source_url": "https://www.hoopsrumors.com/2026/07/2026-27-nba-two-way-contract-tracker.html",
@@ -80,9 +80,9 @@
         "gp": 28,
         "ppg": 52.73,
         "total": 1476.45,
-        "chance": 0.8847,
+        "chance": 0.8854,
         "rank_delta": 0,
-        "chance_delta": 0.2171
+        "chance_delta": 0.2178
       },
       {
         "rank": 2,
@@ -99,9 +99,9 @@
         "gp": 25,
         "ppg": 43.51,
         "total": 1087.7,
-        "chance": 0.0164,
+        "chance": 0.0151,
         "rank_delta": 2,
-        "chance_delta": -0.0012
+        "chance_delta": -0.0025
       },
       {
         "rank": 3,
@@ -119,9 +119,9 @@
         "gp": 26,
         "ppg": 40.75,
         "total": 1059.45,
-        "chance": 0.0015,
+        "chance": 0.0016,
         "rank_delta": 4,
-        "chance_delta": 0.0013
+        "chance_delta": 0.0014
       },
       {
         "rank": 4,
@@ -137,9 +137,9 @@
         "gp": 23,
         "ppg": 45.67,
         "total": 1050.35,
-        "chance": 0.0091,
+        "chance": 0.009,
         "rank_delta": -2,
-        "chance_delta": -0.0418
+        "chance_delta": -0.0419
       },
       {
         "rank": 5,
@@ -155,9 +155,9 @@
         "gp": 26,
         "ppg": 40.2,
         "total": 1045.15,
-        "chance": 0.0857,
+        "chance": 0.0864,
         "rank_delta": -2,
-        "chance_delta": -0.1703
+        "chance_delta": -0.1696
       },
       {
         "rank": 6,
@@ -194,9 +194,9 @@
         "gp": 28,
         "ppg": 52.73,
         "total": 1476.45,
-        "chance": 0.8847,
+        "chance": 0.8854,
         "rank_delta": 0,
-        "chance_delta": 0.2171
+        "chance_delta": 0.2178
       },
       {
         "rank": 2,
@@ -213,9 +213,9 @@
         "gp": 25,
         "ppg": 43.51,
         "total": 1087.7,
-        "chance": 0.0164,
+        "chance": 0.0151,
         "rank_delta": 2,
-        "chance_delta": -0.0012
+        "chance_delta": -0.0025
       },
       {
         "rank": 3,
@@ -233,9 +233,9 @@
         "gp": 26,
         "ppg": 40.75,
         "total": 1059.45,
-        "chance": 0.0015,
+        "chance": 0.0016,
         "rank_delta": 4,
-        "chance_delta": 0.0013
+        "chance_delta": 0.0014
       },
       {
         "rank": 4,
@@ -251,9 +251,9 @@
         "gp": 23,
         "ppg": 45.67,
         "total": 1050.35,
-        "chance": 0.0091,
+        "chance": 0.009,
         "rank_delta": -2,
-        "chance_delta": -0.0418
+        "chance_delta": -0.0419
       },
       {
         "rank": 5,
@@ -269,9 +269,9 @@
         "gp": 26,
         "ppg": 40.2,
         "total": 1045.15,
-        "chance": 0.0857,
+        "chance": 0.0864,
         "rank_delta": -2,
-        "chance_delta": -0.1703
+        "chance_delta": -0.1696
       },
       {
         "rank": 6,
@@ -307,9 +307,9 @@
         "gp": 26,
         "ppg": 38.84,
         "total": 1009.75,
-        "chance": 0.0,
+        "chance": 0.0001,
         "rank_delta": -1,
-        "chance_delta": 0.0
+        "chance_delta": 0.0001
       },
       {
         "rank": 8,
@@ -323,9 +323,9 @@
         "fantasy_team": "The Slim Reapers",
         "injury_status": null,
         "is_two_way": false,
-        "gp": 24,
-        "ppg": 38.88,
-        "total": 933.0,
+        "gp": 25,
+        "ppg": 39.08,
+        "total": 976.95,
         "chance": 0.0,
         "rank_delta": 0,
         "chance_delta": -0.0001
@@ -415,7 +415,7 @@
           "PG"
         ],
         "fantasy_team": "ANTman",
-        "injury_status": null,
+        "injury_status": "Out",
         "is_two_way": false,
         "gp": 28,
         "ppg": 31.61,
@@ -660,6 +660,25 @@
       },
       {
         "rank": 26,
+        "id": "1535",
+        "name": "Julius Randle",
+        "nba_team": "BKN",
+        "positions": [
+          "C",
+          "PF"
+        ],
+        "fantasy_team": "WolfmanSupreme",
+        "injury_status": null,
+        "is_two_way": false,
+        "gp": 28,
+        "ppg": 27.22,
+        "total": 762.25,
+        "chance": 0.0,
+        "rank_delta": 3,
+        "chance_delta": 0.0
+      },
+      {
+        "rank": 27,
         "id": "4891",
         "name": "Darius Acuff Jr.",
         "nba_team": "SAC",
@@ -674,11 +693,29 @@
         "ppg": 29.21,
         "total": 759.55,
         "chance": 0.0,
+        "rank_delta": -3,
+        "chance_delta": 0.0
+      },
+      {
+        "rank": 28,
+        "id": "1945",
+        "name": "Trae Young",
+        "nba_team": "WAS",
+        "positions": [
+          "PG"
+        ],
+        "fantasy_team": "Young and Rested",
+        "injury_status": null,
+        "is_two_way": false,
+        "gp": 29,
+        "ppg": 25.83,
+        "total": 748.95,
+        "chance": 0.0,
         "rank_delta": -2,
         "chance_delta": 0.0
       },
       {
-        "rank": 27,
+        "rank": 29,
         "id": "2135",
         "name": "Jaden McDaniels",
         "nba_team": "MIN",
@@ -693,11 +730,11 @@
         "ppg": 26.69,
         "total": 747.3,
         "chance": 0.0,
-        "rank_delta": 1,
+        "rank_delta": -1,
         "chance_delta": 0.0
       },
       {
-        "rank": 28,
+        "rank": 30,
         "id": "2441",
         "name": "Walker Kessler",
         "nba_team": "LAL",
@@ -711,30 +748,11 @@
         "ppg": 27.5,
         "total": 742.45,
         "chance": 0.0,
-        "rank_delta": 4,
+        "rank_delta": 2,
         "chance_delta": 0.0
       },
       {
-        "rank": 29,
-        "id": "1535",
-        "name": "Julius Randle",
-        "nba_team": "BKN",
-        "positions": [
-          "C",
-          "PF"
-        ],
-        "fantasy_team": "WolfmanSupreme",
-        "injury_status": null,
-        "is_two_way": false,
-        "gp": 27,
-        "ppg": 27.21,
-        "total": 734.65,
-        "chance": 0.0,
-        "rank_delta": 0,
-        "chance_delta": 0.0
-      },
-      {
-        "rank": 30,
+        "rank": 31,
         "id": "2574",
         "name": "Amen Thompson",
         "nba_team": "HOU",
@@ -750,25 +768,7 @@
         "ppg": 27.01,
         "total": 729.2,
         "chance": 0.0,
-        "rank_delta": 9,
-        "chance_delta": 0.0
-      },
-      {
-        "rank": 31,
-        "id": "1945",
-        "name": "Trae Young",
-        "nba_team": "WAS",
-        "positions": [
-          "PG"
-        ],
-        "fantasy_team": "Young and Rested",
-        "injury_status": null,
-        "is_two_way": false,
-        "gp": 28,
-        "ppg": 25.92,
-        "total": 725.65,
-        "chance": 0.0,
-        "rank_delta": -5,
+        "rank_delta": 8,
         "chance_delta": 0.0
       },
       {
@@ -868,9 +868,9 @@
         "gp": 26,
         "ppg": 29.21,
         "total": 759.55,
-        "chance": 0.9164,
+        "chance": 0.9182,
         "rank_delta": 0,
-        "chance_delta": 0.133
+        "chance_delta": 0.1348
       },
       {
         "rank": 2,
@@ -887,9 +887,9 @@
         "gp": 27,
         "ppg": 24.87,
         "total": 671.5,
-        "chance": 0.0818,
+        "chance": 0.0801,
         "rank_delta": 0,
-        "chance_delta": -0.1304
+        "chance_delta": -0.1321
       },
       {
         "rank": 3,
@@ -903,12 +903,12 @@
         ],
         "fantasy_team": "braxtond12",
         "injury_status": null,
-        "gp": 24,
-        "ppg": 23.96,
-        "total": 575.1,
-        "chance": 0.0015,
+        "gp": 25,
+        "ppg": 24.0,
+        "total": 600.1,
+        "chance": 0.0014,
         "rank_delta": 1,
-        "chance_delta": -0.0003
+        "chance_delta": -0.0004
       }
     ],
     "leaderboard": [
@@ -926,9 +926,9 @@
         "gp": 26,
         "ppg": 29.21,
         "total": 759.55,
-        "chance": 0.9164,
+        "chance": 0.9182,
         "rank_delta": 0,
-        "chance_delta": 0.133
+        "chance_delta": 0.1348
       },
       {
         "rank": 2,
@@ -945,9 +945,9 @@
         "gp": 27,
         "ppg": 24.87,
         "total": 671.5,
-        "chance": 0.0818,
+        "chance": 0.0801,
         "rank_delta": 0,
-        "chance_delta": -0.1304
+        "chance_delta": -0.1321
       },
       {
         "rank": 3,
@@ -961,12 +961,12 @@
         ],
         "fantasy_team": "braxtond12",
         "injury_status": null,
-        "gp": 24,
-        "ppg": 23.96,
-        "total": 575.1,
-        "chance": 0.0015,
+        "gp": 25,
+        "ppg": 24.0,
+        "total": 600.1,
+        "chance": 0.0014,
         "rank_delta": 1,
-        "chance_delta": -0.0003
+        "chance_delta": -0.0004
       },
       {
         "rank": 4,
@@ -982,9 +982,9 @@
         "gp": 27,
         "ppg": 21.25,
         "total": 573.65,
-        "chance": 0.0004,
+        "chance": 0.0002,
         "rank_delta": -1,
-        "chance_delta": -0.0021
+        "chance_delta": -0.0023
       },
       {
         "rank": 5,
@@ -1000,9 +1000,9 @@
         "gp": 29,
         "ppg": 19.35,
         "total": 561.25,
-        "chance": 0.0,
+        "chance": 0.0001,
         "rank_delta": 0,
-        "chance_delta": 0.0
+        "chance_delta": 0.0001
       },
       {
         "rank": 6,
@@ -1051,9 +1051,9 @@
         ],
         "fantasy_team": "mclamikey",
         "injury_status": null,
-        "gp": 23,
-        "ppg": 17.13,
-        "total": 393.9,
+        "gp": 24,
+        "ppg": 17.65,
+        "total": 423.6,
         "chance": 0.0,
         "rank_delta": 2,
         "chance_delta": 0.0
@@ -1484,10 +1484,10 @@
         "current_ppg": 52.73,
         "gain_pg": 11.07,
         "combined_score": 9.53,
-        "chance": 0.3734,
+        "chance": 0.3709,
         "on_pace": true,
         "rank_delta": 0,
-        "chance_delta": 0.0854
+        "chance_delta": 0.0829
       },
       {
         "rank": 2,
@@ -1513,10 +1513,10 @@
         "current_ppg": 40.75,
         "gain_pg": 10.06,
         "combined_score": 9.48,
-        "chance": 0.3427,
+        "chance": 0.3415,
         "on_pace": true,
         "rank_delta": 1,
-        "chance_delta": 0.1735
+        "chance_delta": 0.1723
       },
       {
         "rank": 4,
@@ -1541,10 +1541,10 @@
         "current_ppg": 17.69,
         "gain_pg": 5.6,
         "combined_score": 7.24,
-        "chance": 0.0631,
+        "chance": 0.0633,
         "on_pace": true,
         "rank_delta": 0,
-        "chance_delta": 0.0019
+        "chance_delta": 0.0021
       }
     ],
     "leaderboard": [
@@ -1570,10 +1570,10 @@
         "current_ppg": 52.73,
         "gain_pg": 11.07,
         "combined_score": 9.53,
-        "chance": 0.3734,
+        "chance": 0.3709,
         "on_pace": true,
         "rank_delta": 0,
-        "chance_delta": 0.0854
+        "chance_delta": 0.0829
       },
       {
         "rank": 2,
@@ -1599,10 +1599,10 @@
         "current_ppg": 40.75,
         "gain_pg": 10.06,
         "combined_score": 9.48,
-        "chance": 0.3427,
+        "chance": 0.3415,
         "on_pace": true,
         "rank_delta": 1,
-        "chance_delta": 0.1735
+        "chance_delta": 0.1723
       },
       {
         "rank": 3,
@@ -1628,10 +1628,10 @@
         "current_ppg": 39.16,
         "gain_pg": 8.11,
         "combined_score": 7.53,
-        "chance": 0.0449,
+        "chance": 0.0483,
         "on_pace": true,
         "rank_delta": -1,
-        "chance_delta": -0.1072
+        "chance_delta": -0.1038
       },
       {
         "rank": 4,
@@ -1656,10 +1656,10 @@
         "current_ppg": 17.69,
         "gain_pg": 5.6,
         "combined_score": 7.24,
-        "chance": 0.0631,
+        "chance": 0.0633,
         "on_pace": true,
         "rank_delta": 0,
-        "chance_delta": 0.0019
+        "chance_delta": 0.0021
       },
       {
         "rank": 5,
@@ -1684,10 +1684,10 @@
         "current_ppg": 27.53,
         "gain_pg": 7.21,
         "combined_score": 6.22,
-        "chance": 0.0343,
+        "chance": 0.0358,
         "on_pace": true,
         "rank_delta": 3,
-        "chance_delta": 0.0086
+        "chance_delta": 0.0101
       },
       {
         "rank": 6,
@@ -1713,10 +1713,10 @@
         "current_ppg": 27.37,
         "gain_pg": 9.28,
         "combined_score": 5.79,
-        "chance": 0.0222,
+        "chance": 0.0216,
         "on_pace": true,
         "rank_delta": 0,
-        "chance_delta": -0.0139
+        "chance_delta": -0.0145
       },
       {
         "rank": 7,
@@ -1741,10 +1741,10 @@
         "current_ppg": 26.69,
         "gain_pg": 6.49,
         "combined_score": 5.76,
-        "chance": 0.0228,
+        "chance": 0.0221,
         "on_pace": true,
         "rank_delta": 2,
-        "chance_delta": -0.0036
+        "chance_delta": -0.0043
       },
       {
         "rank": 8,
@@ -1770,7 +1770,7 @@
         "current_ppg": 13.86,
         "gain_pg": 6.68,
         "combined_score": 5.26,
-        "chance": 0.0088,
+        "chance": 0.0092,
         "on_pace": true,
         "rank_delta": null,
         "chance_delta": null
@@ -1799,10 +1799,10 @@
         "current_ppg": 12.64,
         "gain_pg": 8.12,
         "combined_score": 5.14,
-        "chance": 0.022,
+        "chance": 0.0218,
         "on_pace": true,
         "rank_delta": 4,
-        "chance_delta": -0.002
+        "chance_delta": -0.0022
       },
       {
         "rank": 10,
@@ -1827,10 +1827,10 @@
         "current_ppg": 24.81,
         "gain_pg": 7.5,
         "combined_score": 5.04,
-        "chance": 0.0061,
+        "chance": 0.006,
         "on_pace": true,
         "rank_delta": 0,
-        "chance_delta": -0.0043
+        "chance_delta": -0.0044
       },
       {
         "rank": 11,
@@ -1855,10 +1855,10 @@
         "current_ppg": 20.44,
         "gain_pg": 4.88,
         "combined_score": 4.86,
-        "chance": 0.0044,
+        "chance": 0.0052,
         "on_pace": true,
         "rank_delta": -4,
-        "chance_delta": -0.0127
+        "chance_delta": -0.0119
       },
       {
         "rank": 12,
@@ -1882,10 +1882,10 @@
         "current_ppg": 17.87,
         "gain_pg": 4.44,
         "combined_score": 4.54,
-        "chance": 0.0101,
+        "chance": 0.0102,
         "on_pace": true,
         "rank_delta": -7,
-        "chance_delta": -0.0443
+        "chance_delta": -0.0442
       },
       {
         "rank": 13,
@@ -1911,10 +1911,10 @@
         "current_ppg": 12.2,
         "gain_pg": 5.08,
         "combined_score": 4.48,
-        "chance": 0.0034,
+        "chance": 0.0032,
         "on_pace": true,
         "rank_delta": -1,
-        "chance_delta": -0.0042
+        "chance_delta": -0.0044
       },
       {
         "rank": 14,
@@ -1939,10 +1939,10 @@
         "current_ppg": 36.59,
         "gain_pg": 4.14,
         "combined_score": 4.45,
-        "chance": 0.0116,
+        "chance": 0.0112,
         "on_pace": true,
         "rank_delta": -3,
-        "chance_delta": -0.016
+        "chance_delta": -0.0164
       },
       {
         "rank": 15,
@@ -1983,7 +1983,7 @@
           "PF"
         ],
         "fantasy_team": "Free Agent",
-        "injury_status": "DTD",
+        "injury_status": null,
         "gp": 23,
         "minutes": 333.5,
         "team_elapsed_gp": 28,
@@ -1996,10 +1996,10 @@
         "current_ppg": 10.42,
         "gain_pg": 3.2,
         "combined_score": 3.6,
-        "chance": 0.0058,
+        "chance": 0.0057,
         "on_pace": true,
         "rank_delta": -1,
-        "chance_delta": -0.0074
+        "chance_delta": -0.0075
       },
       {
         "rank": 17,
@@ -2024,10 +2024,10 @@
         "current_ppg": 13.42,
         "gain_pg": 1.65,
         "combined_score": 3.46,
-        "chance": 0.002,
+        "chance": 0.0024,
         "on_pace": true,
         "rank_delta": 3,
-        "chance_delta": -0.001
+        "chance_delta": -0.0006
       },
       {
         "rank": 18,
@@ -2053,10 +2053,10 @@
         "current_ppg": 18.09,
         "gain_pg": 3.89,
         "combined_score": 3.35,
-        "chance": 0.002,
+        "chance": 0.0015,
         "on_pace": true,
         "rank_delta": 0,
-        "chance_delta": -0.001
+        "chance_delta": -0.0015
       },
       {
         "rank": 19,
@@ -2082,10 +2082,10 @@
         "current_ppg": 17.97,
         "gain_pg": 4.03,
         "combined_score": 2.93,
-        "chance": 0.0028,
+        "chance": 0.0026,
         "on_pace": true,
         "rank_delta": -5,
-        "chance_delta": -0.0111
+        "chance_delta": -0.0113
       },
       {
         "rank": 20,
@@ -2111,10 +2111,10 @@
         "current_ppg": 13.16,
         "gain_pg": 2.58,
         "combined_score": 2.86,
-        "chance": 0.0017,
+        "chance": 0.0016,
         "on_pace": true,
         "rank_delta": 10,
-        "chance_delta": 0.001
+        "chance_delta": 0.0009
       },
       {
         "rank": 21,
@@ -2140,10 +2140,10 @@
         "current_ppg": 25.25,
         "gain_pg": 4.59,
         "combined_score": 2.79,
-        "chance": 0.0007,
+        "chance": 0.0008,
         "on_pace": true,
         "rank_delta": -2,
-        "chance_delta": -0.0036
+        "chance_delta": -0.0035
       },
       {
         "rank": 22,
@@ -2226,10 +2226,10 @@
         "current_ppg": 28.17,
         "gain_pg": 2.87,
         "combined_score": 2.16,
-        "chance": 0.0002,
+        "chance": 0.0004,
         "on_pace": true,
         "rank_delta": -3,
-        "chance_delta": -0.0013
+        "chance_delta": -0.0011
       },
       {
         "rank": 25,
@@ -2254,10 +2254,10 @@
         "current_ppg": 9.06,
         "gain_pg": 1.36,
         "combined_score": 1.79,
-        "chance": 0.0021,
+        "chance": 0.0025,
         "on_pace": true,
         "rank_delta": -2,
-        "chance_delta": -0.0015
+        "chance_delta": -0.0011
       },
       {
         "rank": 26,
@@ -2311,7 +2311,7 @@
         "current_ppg": 19.25,
         "gain_pg": 2.35,
         "combined_score": 1.56,
-        "chance": 0.0,
+        "chance": 0.0001,
         "on_pace": true,
         "rank_delta": null,
         "chance_delta": null
@@ -2368,10 +2368,10 @@
         "current_ppg": 12.22,
         "gain_pg": 0.51,
         "combined_score": 1.07,
-        "chance": 0.0002,
+        "chance": 0.0003,
         "on_pace": true,
         "rank_delta": -4,
-        "chance_delta": -0.0017
+        "chance_delta": -0.0016
       },
       {
         "rank": 30,
@@ -2396,10 +2396,10 @@
         "current_ppg": 13.41,
         "gain_pg": 0.51,
         "combined_score": 0.97,
-        "chance": 0.0,
+        "chance": 0.0001,
         "on_pace": true,
         "rank_delta": -4,
-        "chance_delta": -0.0001
+        "chance_delta": 0.0
       }
     ]
   }
