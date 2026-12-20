@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-20T01:48:44-05:00",
+  "asof_et": "2026-12-20T09:08:31-05:00",
   "current_week": 9,
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
@@ -1390,7 +1390,7 @@
       "roster_id": 1,
       "team_name": "WWJJJD?",
       "owner": "PapaSquat12",
-      "optimal_proj_total": 329.0,
+      "optimal_proj_total": 326.7,
       "weakest_starter_val": 31.2,
       "optimal_lineup": [
         {
@@ -1514,7 +1514,7 @@
             "C",
             "PF"
           ],
-          "value": 38.25,
+          "value": 35.95,
           "age": null,
           "confidence": "unknown",
           "injury_status": null,
@@ -1706,13 +1706,19 @@
           "storage": "active",
           "injury_status": null,
           "current_slot": "F",
-          "locked": null,
-          "mu": 11.72,
-          "sigma": 9.89,
+          "locked": {
+            "pid": "4885",
+            "gid": "1393724016019111936",
+            "slot": 5,
+            "score": 35.95,
+            "date": "2026-12-19"
+          },
+          "mu": 11.65,
+          "sigma": 9.72,
           "play_prob": 0.9,
           "season_n": 26,
-          "season_avg": 11.43,
-          "season_best": 38.25,
+          "season_avg": 11.34,
+          "season_best": 35.95,
           "played_games": [
             {
               "date": "2026-12-14",
@@ -1731,11 +1737,11 @@
             },
             {
               "date": "2026-12-19",
-              "fp": 38.25,
+              "fp": 35.95,
               "opp": "CHI"
             }
           ],
-          "latest_final_fp": 38.25,
+          "latest_final_fp": 35.95,
           "live_fp": null,
           "remaining_games": [],
           "dp_ev_remaining": 0.0,
@@ -2266,7 +2272,7 @@
           "nba_team": "DET",
           "age": 23,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "current_slot": "BN",
           "locked": null,
           "mu": 28.4,
@@ -2366,7 +2372,7 @@
           "nba_team": "WAS",
           "age": 20,
           "storage": "taxi",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "current_slot": "TAXI",
           "locked": null,
           "mu": 10.41,
@@ -3336,7 +3342,7 @@
           "nba_team": "MEM",
           "age": 19,
           "storage": "reserve",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "current_slot": "IR",
           "locked": null,
           "mu": 26.71,
@@ -3472,13 +3478,14 @@
       "optimal_lineup": [
         {
           "slot": "PG",
-          "id": "1830",
-          "name": "Derrick White",
+          "id": "1362",
+          "name": "LeBron James",
           "positions": [
+            "PF",
             "PG",
-            "SG"
+            "SF"
           ],
-          "value": 37.45,
+          "value": 36.8,
           "age": null,
           "confidence": "unknown",
           "injury_status": null,
@@ -3500,6 +3507,34 @@
         },
         {
           "slot": "G",
+          "id": "1830",
+          "name": "Derrick White",
+          "positions": [
+            "PG",
+            "SG"
+          ],
+          "value": 37.45,
+          "age": null,
+          "confidence": "unknown",
+          "injury_status": null,
+          "storage": "active"
+        },
+        {
+          "slot": "SF",
+          "id": "1433",
+          "name": "Kevin Durant",
+          "positions": [
+            "PF",
+            "SF"
+          ],
+          "value": 37.3,
+          "age": null,
+          "confidence": "unknown",
+          "injury_status": null,
+          "storage": "active"
+        },
+        {
+          "slot": "PF",
           "id": "2181",
           "name": "Deni Avdija",
           "positions": [
@@ -3508,35 +3543,6 @@
             "SG"
           ],
           "value": 33.25,
-          "age": null,
-          "confidence": "unknown",
-          "injury_status": null,
-          "storage": "active"
-        },
-        {
-          "slot": "SF",
-          "id": "1362",
-          "name": "LeBron James",
-          "positions": [
-            "PF",
-            "PG",
-            "SF"
-          ],
-          "value": 36.8,
-          "age": null,
-          "confidence": "unknown",
-          "injury_status": null,
-          "storage": "active"
-        },
-        {
-          "slot": "PF",
-          "id": "1433",
-          "name": "Kevin Durant",
-          "positions": [
-            "PF",
-            "SF"
-          ],
-          "value": 37.3,
           "age": null,
           "confidence": "unknown",
           "injury_status": null,
@@ -3670,7 +3676,7 @@
           "nba_team": "WAS",
           "age": 33,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "current_slot": "C",
           "locked": {
             "pid": "1272",
@@ -3994,7 +4000,7 @@
           "nba_team": "MIA",
           "age": 28,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "current_slot": "G",
           "locked": {
             "pid": "2301",
@@ -4347,9 +4353,9 @@
           ],
           "nba_team": "DET",
           "age": 27,
-          "storage": "reserve",
-          "injury_status": "DTD",
-          "current_slot": "IR",
+          "storage": "active",
+          "injury_status": "GTD",
+          "current_slot": "BN",
           "locked": null,
           "mu": 17.52,
           "sigma": 10.63,
@@ -4376,49 +4382,6 @@
           "dp_thresholds": [
             0.0
           ]
-        },
-        {
-          "id": "1640",
-          "name": "Trey Lyles",
-          "positions": [
-            "C",
-            "PF"
-          ],
-          "nba_team": "MIN",
-          "age": 31,
-          "storage": "active",
-          "injury_status": null,
-          "current_slot": "BN",
-          "locked": null,
-          "mu": 13.33,
-          "sigma": 9.03,
-          "play_prob": 0.93,
-          "season_n": 29,
-          "season_avg": 13.53,
-          "season_best": 28.55,
-          "played_games": [
-            {
-              "date": "2026-12-14",
-              "fp": 6.8,
-              "opp": "UTA"
-            },
-            {
-              "date": "2026-12-16",
-              "fp": 28.55,
-              "opp": "LAL"
-            },
-            {
-              "date": "2026-12-18",
-              "fp": 9.1,
-              "opp": "LAL"
-            }
-          ],
-          "latest_final_fp": 9.1,
-          "live_fp": null,
-          "remaining_games": [],
-          "dp_ev_remaining": 0.0,
-          "lock_threshold_next": null,
-          "dp_thresholds": []
         }
       ]
     },
@@ -5179,7 +5142,7 @@
           "nba_team": "LAC",
           "age": 29,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "current_slot": "SG",
           "locked": null,
           "mu": 25.35,
@@ -5229,7 +5192,7 @@
           "nba_team": "TOR",
           "age": 24,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "current_slot": "BN",
           "locked": null,
           "mu": 12.95,
@@ -6020,7 +5983,7 @@
           "nba_team": "TOR",
           "age": 31,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "current_slot": "BN",
           "locked": null,
           "mu": 19.1,
@@ -6076,7 +6039,7 @@
           "nba_team": "MIA",
           "age": 31,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "current_slot": "PF",
           "locked": null,
           "mu": 16.08,
@@ -7007,7 +6970,7 @@
           "nba_team": "MIL",
           "age": 20,
           "storage": "taxi",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "current_slot": "TAXI",
           "locked": null,
           "mu": 9.24,
@@ -7506,7 +7469,7 @@
           "nba_team": "GSW",
           "age": 38,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "current_slot": "PG",
           "locked": {
             "pid": "1085",
@@ -7889,7 +7852,13 @@
           "storage": "active",
           "injury_status": null,
           "current_slot": "F",
-          "locked": null,
+          "locked": {
+            "pid": "2145",
+            "gid": "1393724016019111936",
+            "slot": 5,
+            "score": 26.65,
+            "date": "2026-12-19"
+          },
           "mu": 19.86,
           "sigma": 9.67,
           "play_prob": 0.96,
@@ -8157,7 +8126,7 @@
           "nba_team": "BOS",
           "age": 27,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "current_slot": "BN",
           "locked": null,
           "mu": 18.47,
@@ -9196,7 +9165,7 @@
           "nba_team": "LAC",
           "age": 24,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "current_slot": "BN",
           "locked": null,
           "mu": 12.28,
@@ -9246,7 +9215,7 @@
           "nba_team": "GSW",
           "age": 36,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "current_slot": "BN",
           "locked": null,
           "mu": 12.99,
@@ -9799,7 +9768,7 @@
           "nba_team": "PHX",
           "age": 30,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "current_slot": "PF",
           "locked": {
             "pid": "1792",
@@ -9917,7 +9886,13 @@
           "storage": "active",
           "injury_status": null,
           "current_slot": "UTIL",
-          "locked": null,
+          "locked": {
+            "pid": "2713",
+            "gid": "1393724004249894912",
+            "slot": 8,
+            "score": 27.55,
+            "date": "2026-12-18"
+          },
           "mu": 15.97,
           "sigma": 10.25,
           "play_prob": 0.96,
@@ -9967,7 +9942,7 @@
           "age": 32,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "BN",
+          "current_slot": "F",
           "locked": null,
           "mu": 30.11,
           "sigma": 10.87,
@@ -10255,7 +10230,7 @@
           "age": 28,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "F",
+          "current_slot": "BN",
           "locked": null,
           "mu": 18.86,
           "sigma": 9.04,
@@ -12909,8 +12884,8 @@
           "nba_team": "GSW",
           "age": 28,
           "storage": "active",
-          "injury_status": "DTD",
-          "current_slot": "BN",
+          "injury_status": "GTD",
+          "current_slot": "SG",
           "locked": null,
           "mu": 16.59,
           "sigma": 10.3,
@@ -13046,7 +13021,7 @@
           "age": 25,
           "storage": "active",
           "injury_status": "Out",
-          "current_slot": "SF",
+          "current_slot": "BN",
           "locked": null,
           "mu": 35.62,
           "sigma": 12.16,
@@ -13139,7 +13114,7 @@
           "age": 23,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "SG",
+          "current_slot": "SF",
           "locked": null,
           "mu": 14.91,
           "sigma": 8.51,
