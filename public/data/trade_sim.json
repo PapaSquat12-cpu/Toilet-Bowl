@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-21T16:26:52-05:00",
+  "asof_et": "2026-12-21T17:48:41-05:00",
   "asof_date": "2026-12-21",
   "season_monday": "2026-10-19",
   "current_week": 10,
@@ -306,16 +306,16 @@
           "nba_team": "BKN",
           "age": 25,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "Out",
           "mu": 19.14,
           "sigma": 10.4,
           "mu_unc": 1.59,
           "play_prob": 0.949,
           "inj": {
-            "low": 0,
-            "mode": 0,
+            "low": 1,
+            "mode": 2,
             "high": 6,
-            "kind": "day-to-day"
+            "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 21.45
         },
@@ -2168,7 +2168,7 @@
           "nba_team": "MIA",
           "age": 31,
           "storage": "active",
-          "injury_status": "GTD",
+          "injury_status": null,
           "mu": 16.08,
           "sigma": 10.17,
           "mu_unc": 1.59,
@@ -2176,8 +2176,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "high": 0,
+            "kind": "no current Out tag"
           },
           "dynasty_value": 13.98
         },
@@ -2215,7 +2215,7 @@
           "nba_team": "POR",
           "age": 36,
           "storage": "active",
-          "injury_status": "GTD",
+          "injury_status": null,
           "mu": 22.04,
           "sigma": 10.22,
           "mu_unc": 1.66,
@@ -2223,8 +2223,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "high": 0,
+            "kind": "no current Out tag"
           },
           "dynasty_value": 11.5
         },

@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-21T16:26:52-05:00",
+  "asof_et": "2026-12-21T17:48:41-05:00",
   "current_week": 10,
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
@@ -1342,8 +1342,8 @@
       "roster_id": 1,
       "team_name": "WWJJJD?",
       "owner": "PapaSquat12",
-      "optimal_proj_total": 270.89,
-      "weakest_starter_val": 23.23,
+      "optimal_proj_total": 269.87,
+      "weakest_starter_val": 22.21,
       "optimal_lineup": [
         {
           "slot": "PG",
@@ -1438,7 +1438,7 @@
           "positions": [
             "C"
           ],
-          "value": 23.23,
+          "value": 22.21,
           "age": null,
           "confidence": "unknown",
           "injury_status": null,
@@ -2095,7 +2095,7 @@
           "nba_team": "BKN",
           "age": 25,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "Out",
           "current_slot": "C",
           "locked": null,
           "mu": 19.14,
@@ -2115,7 +2115,7 @@
               "opp": "POR",
               "home": true,
               "b2b": true,
-              "play_prob": 0.63
+              "play_prob": 0.0
             },
             {
               "date_et": "2026-12-23",
@@ -2124,7 +2124,7 @@
               "opp": "SAS",
               "home": true,
               "b2b": false,
-              "play_prob": 0.68
+              "play_prob": 0.19
             },
             {
               "date_et": "2026-12-26",
@@ -2133,7 +2133,7 @@
               "opp": "NOP",
               "home": true,
               "b2b": false,
-              "play_prob": 0.68
+              "play_prob": 0.9
             },
             {
               "date_et": "2026-12-27",
@@ -2142,15 +2142,15 @@
               "opp": "NYK",
               "home": false,
               "b2b": true,
-              "play_prob": 0.63
+              "play_prob": 0.87
             }
           ],
-          "dp_ev_remaining": 23.23,
-          "lock_threshold_next": 21.13,
+          "dp_ev_remaining": 22.21,
+          "lock_threshold_next": 22.21,
           "dp_thresholds": [
-            21.13,
-            17.97,
-            11.62,
+            22.21,
+            21.66,
+            16.16,
             0.0
           ]
         },
@@ -6191,8 +6191,8 @@
       "roster_id": 5,
       "team_name": "braxtond12",
       "owner": "braxtond12",
-      "optimal_proj_total": 256.3,
-      "weakest_starter_val": 24.17,
+      "optimal_proj_total": 259.7,
+      "weakest_starter_val": 24.88,
       "optimal_lineup": [
         {
           "slot": "PG",
@@ -6203,7 +6203,7 @@
             "SF",
             "SG"
           ],
-          "value": 24.17,
+          "value": 27.57,
           "age": null,
           "confidence": "unknown",
           "injury_status": null,
@@ -6671,6 +6671,76 @@
           ]
         },
         {
+          "id": "1265",
+          "name": "Jrue Holiday",
+          "positions": [
+            "PG",
+            "SF",
+            "SG"
+          ],
+          "nba_team": "POR",
+          "age": 36,
+          "storage": "active",
+          "injury_status": null,
+          "current_slot": "PG",
+          "locked": null,
+          "mu": 22.04,
+          "sigma": 10.35,
+          "play_prob": 0.79,
+          "season_n": 23,
+          "season_avg": 21.07,
+          "season_best": 36.55,
+          "played_games": [],
+          "latest_final_fp": null,
+          "live_fp": null,
+          "remaining_games": [
+            {
+              "date_et": "2026-12-21",
+              "day_label": "Mon Dec 21",
+              "time_et": "7:30 PM ET",
+              "opp": "BKN",
+              "home": false,
+              "b2b": false,
+              "play_prob": 0.79
+            },
+            {
+              "date_et": "2026-12-23",
+              "day_label": "Wed Dec 23",
+              "time_et": "7:30 PM ET",
+              "opp": "BOS",
+              "home": false,
+              "b2b": false,
+              "play_prob": 0.79
+            },
+            {
+              "date_et": "2026-12-26",
+              "day_label": "Sat Dec 26",
+              "time_et": "1:00 PM ET",
+              "opp": "WAS",
+              "home": false,
+              "b2b": false,
+              "play_prob": 0.79
+            },
+            {
+              "date_et": "2026-12-27",
+              "day_label": "Sun Dec 27",
+              "time_et": "7:00 PM ET",
+              "opp": "DET",
+              "home": false,
+              "b2b": true,
+              "play_prob": 0.73
+            }
+          ],
+          "dp_ev_remaining": 27.57,
+          "lock_threshold_next": 25.38,
+          "dp_thresholds": [
+            25.38,
+            22.55,
+            15.54,
+            0.0
+          ]
+        },
+        {
           "id": "1803",
           "name": "Josh Hart",
           "positions": [
@@ -6947,25 +7017,25 @@
           ]
         },
         {
-          "id": "1265",
-          "name": "Jrue Holiday",
+          "id": "1525",
+          "name": "Andrew Wiggins",
           "positions": [
-            "PG",
+            "PF",
             "SF",
             "SG"
           ],
-          "nba_team": "POR",
-          "age": 36,
+          "nba_team": "MIA",
+          "age": 31,
           "storage": "active",
-          "injury_status": "GTD",
-          "current_slot": "PG",
+          "injury_status": null,
+          "current_slot": "PF",
           "locked": null,
-          "mu": 22.04,
-          "sigma": 10.35,
-          "play_prob": 0.79,
-          "season_n": 23,
-          "season_avg": 21.07,
-          "season_best": 36.55,
+          "mu": 16.08,
+          "sigma": 10.29,
+          "play_prob": 0.91,
+          "season_n": 26,
+          "season_avg": 12.06,
+          "season_best": 30.1,
           "played_games": [],
           "latest_final_fp": null,
           "live_fp": null,
@@ -6974,45 +7044,45 @@
               "date_et": "2026-12-21",
               "day_label": "Mon Dec 21",
               "time_et": "7:30 PM ET",
-              "opp": "BKN",
-              "home": false,
-              "b2b": false,
-              "play_prob": 0.57
+              "opp": "CHI",
+              "home": true,
+              "b2b": true,
+              "play_prob": 0.83
             },
             {
               "date_et": "2026-12-23",
               "day_label": "Wed Dec 23",
               "time_et": "7:30 PM ET",
+              "opp": "CHI",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.91
+            },
+            {
+              "date_et": "2026-12-25",
+              "day_label": "Fri Dec 25",
+              "time_et": "2:30 PM ET",
               "opp": "BOS",
               "home": false,
               "b2b": false,
-              "play_prob": 0.57
-            },
-            {
-              "date_et": "2026-12-26",
-              "day_label": "Sat Dec 26",
-              "time_et": "1:00 PM ET",
-              "opp": "WAS",
-              "home": false,
-              "b2b": false,
-              "play_prob": 0.57
+              "play_prob": 0.91
             },
             {
               "date_et": "2026-12-27",
               "day_label": "Sun Dec 27",
-              "time_et": "7:00 PM ET",
-              "opp": "DET",
-              "home": false,
-              "b2b": true,
-              "play_prob": 0.52
+              "time_et": "6:00 PM ET",
+              "opp": "CHA",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.91
             }
           ],
-          "dp_ev_remaining": 24.17,
-          "lock_threshold_next": 21.62,
+          "dp_ev_remaining": 23.32,
+          "lock_threshold_next": 21.52,
           "dp_thresholds": [
-            21.62,
-            18.27,
-            11.19,
+            21.52,
+            18.56,
+            14.27,
             0.0
           ]
         },
@@ -7189,76 +7259,6 @@
           "dp_thresholds": [
             16.63,
             11.23,
-            0.0
-          ]
-        },
-        {
-          "id": "1525",
-          "name": "Andrew Wiggins",
-          "positions": [
-            "PF",
-            "SF",
-            "SG"
-          ],
-          "nba_team": "MIA",
-          "age": 31,
-          "storage": "active",
-          "injury_status": "GTD",
-          "current_slot": "PF",
-          "locked": null,
-          "mu": 16.08,
-          "sigma": 10.29,
-          "play_prob": 0.91,
-          "season_n": 26,
-          "season_avg": 12.06,
-          "season_best": 30.1,
-          "played_games": [],
-          "latest_final_fp": null,
-          "live_fp": null,
-          "remaining_games": [
-            {
-              "date_et": "2026-12-21",
-              "day_label": "Mon Dec 21",
-              "time_et": "7:30 PM ET",
-              "opp": "CHI",
-              "home": true,
-              "b2b": true,
-              "play_prob": 0.6
-            },
-            {
-              "date_et": "2026-12-23",
-              "day_label": "Wed Dec 23",
-              "time_et": "7:30 PM ET",
-              "opp": "CHI",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.65
-            },
-            {
-              "date_et": "2026-12-25",
-              "day_label": "Fri Dec 25",
-              "time_et": "2:30 PM ET",
-              "opp": "BOS",
-              "home": false,
-              "b2b": false,
-              "play_prob": 0.65
-            },
-            {
-              "date_et": "2026-12-27",
-              "day_label": "Sun Dec 27",
-              "time_et": "6:00 PM ET",
-              "opp": "CHA",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.65
-            }
-          ],
-          "dp_ev_remaining": 20.31,
-          "lock_threshold_next": 18.28,
-          "dp_thresholds": [
-            18.28,
-            14.99,
-            10.27,
             0.0
           ]
         },
