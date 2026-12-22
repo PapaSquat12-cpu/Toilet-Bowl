@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-22T05:57:04-05:00",
+  "asof_et": "2026-12-22T10:37:37-05:00",
   "current_week": 10,
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
@@ -1485,7 +1485,13 @@
           "storage": "active",
           "injury_status": null,
           "current_slot": "PG",
-          "locked": null,
+          "locked": {
+            "pid": "2305",
+            "gid": "1393724025850560512",
+            "slot": 0,
+            "score": 39.0,
+            "date": "2026-12-21"
+          },
           "mu": 20.6,
           "sigma": 11.22,
           "play_prob": 0.71,
@@ -1599,7 +1605,13 @@
           "storage": "active",
           "injury_status": null,
           "current_slot": "SG",
-          "locked": null,
+          "locked": {
+            "pid": "2313",
+            "gid": "1393724027150794752",
+            "slot": 1,
+            "score": 35.5,
+            "date": "2026-12-21"
+          },
           "mu": 24.76,
           "sigma": 13.96,
           "play_prob": 0.88,
@@ -1654,7 +1666,13 @@
           "storage": "active",
           "injury_status": null,
           "current_slot": "G",
-          "locked": null,
+          "locked": {
+            "pid": "4750",
+            "gid": "1393724030430740480",
+            "slot": 2,
+            "score": 33.25,
+            "date": "2026-12-21"
+          },
           "mu": 20.15,
           "sigma": 11.27,
           "play_prob": 0.97,
@@ -1768,7 +1786,7 @@
           "age": 26,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "SF",
+          "current_slot": "BN",
           "locked": null,
           "mu": 29.24,
           "sigma": 10.61,
@@ -1823,7 +1841,7 @@
           "age": 23,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "BN",
+          "current_slot": "UTIL",
           "locked": null,
           "mu": 23.09,
           "sigma": 10.17,
@@ -2021,7 +2039,7 @@
           "age": 24,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "UTIL",
+          "current_slot": "BN",
           "locked": null,
           "mu": 19.17,
           "sigma": 11.98,
@@ -2194,7 +2212,7 @@
           "age": 22,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "BN",
+          "current_slot": "SF",
           "locked": null,
           "mu": 15.25,
           "sigma": 9.08,
@@ -5258,7 +5276,7 @@
           "age": 32,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "C",
+          "current_slot": "UTIL",
           "locked": null,
           "mu": 27.43,
           "sigma": 10.16,
@@ -5496,8 +5514,14 @@
           "age": 27,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "UTIL",
-          "locked": null,
+          "current_slot": "C",
+          "locked": {
+            "pid": "2032",
+            "gid": "1393724027150794752",
+            "slot": 7,
+            "score": 29.55,
+            "date": "2026-12-21"
+          },
           "mu": 17.35,
           "sigma": 9.74,
           "play_prob": 0.7,
@@ -8596,7 +8620,7 @@
       "roster_id": 7,
       "team_name": "Oui Oui Buckets",
       "owner": "Dawniscoming",
-      "optimal_proj_total": 280.11,
+      "optimal_proj_total": 274.96,
       "weakest_starter_val": 21.8,
       "optimal_lineup": [
         {
@@ -8606,7 +8630,7 @@
           "positions": [
             "PG"
           ],
-          "value": 38.08,
+          "value": 32.93,
           "age": null,
           "confidence": "unknown",
           "injury_status": null,
@@ -8857,74 +8881,6 @@
           ]
         },
         {
-          "id": "1085",
-          "name": "Stephen Curry",
-          "positions": [
-            "PG"
-          ],
-          "nba_team": "GSW",
-          "age": 38,
-          "storage": "active",
-          "injury_status": null,
-          "current_slot": "PG",
-          "locked": null,
-          "mu": 34.38,
-          "sigma": 13.94,
-          "play_prob": 0.62,
-          "season_n": 16,
-          "season_avg": 36.28,
-          "season_best": 62.3,
-          "played_games": [],
-          "latest_final_fp": null,
-          "live_fp": null,
-          "remaining_games": [
-            {
-              "date_et": "2026-12-22",
-              "day_label": "Tue Dec 22",
-              "time_et": "10:30 PM ET",
-              "opp": "DAL",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.62
-            },
-            {
-              "date_et": "2026-12-23",
-              "day_label": "Wed Dec 23",
-              "time_et": "10:30 PM ET",
-              "opp": "LAC",
-              "home": false,
-              "b2b": true,
-              "play_prob": 0.57
-            },
-            {
-              "date_et": "2026-12-25",
-              "day_label": "Fri Dec 25",
-              "time_et": "10:30 PM ET",
-              "opp": "DEN",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.62
-            },
-            {
-              "date_et": "2026-12-27",
-              "day_label": "Sun Dec 27",
-              "time_et": "8:30 PM ET",
-              "opp": "MIN",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.62
-            }
-          ],
-          "dp_ev_remaining": 38.08,
-          "lock_threshold_next": 34.56,
-          "dp_thresholds": [
-            34.56,
-            30.15,
-            21.13,
-            0.0
-          ]
-        },
-        {
           "id": "1845",
           "name": "Donovan Mitchell",
           "positions": [
@@ -8977,6 +8933,74 @@
           "lock_threshold_next": 32.11,
           "dp_thresholds": [
             32.11,
+            0.0
+          ]
+        },
+        {
+          "id": "1085",
+          "name": "Stephen Curry",
+          "positions": [
+            "PG"
+          ],
+          "nba_team": "GSW",
+          "age": 38,
+          "storage": "active",
+          "injury_status": "GTD",
+          "current_slot": "PG",
+          "locked": null,
+          "mu": 34.38,
+          "sigma": 13.94,
+          "play_prob": 0.62,
+          "season_n": 16,
+          "season_avg": 36.28,
+          "season_best": 62.3,
+          "played_games": [],
+          "latest_final_fp": null,
+          "live_fp": null,
+          "remaining_games": [
+            {
+              "date_et": "2026-12-22",
+              "day_label": "Tue Dec 22",
+              "time_et": "10:30 PM ET",
+              "opp": "DAL",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.44
+            },
+            {
+              "date_et": "2026-12-23",
+              "day_label": "Wed Dec 23",
+              "time_et": "10:30 PM ET",
+              "opp": "LAC",
+              "home": false,
+              "b2b": true,
+              "play_prob": 0.41
+            },
+            {
+              "date_et": "2026-12-25",
+              "day_label": "Fri Dec 25",
+              "time_et": "10:30 PM ET",
+              "opp": "DEN",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.44
+            },
+            {
+              "date_et": "2026-12-27",
+              "day_label": "Sun Dec 27",
+              "time_et": "8:30 PM ET",
+              "opp": "MIN",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.44
+            }
+          ],
+          "dp_ev_remaining": 32.93,
+          "lock_threshold_next": 28.92,
+          "dp_thresholds": [
+            28.92,
+            24.02,
+            15.21,
             0.0
           ]
         },
@@ -11278,7 +11302,7 @@
           "age": 28,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "SG",
+          "current_slot": "BN",
           "locked": null,
           "mu": 30.63,
           "sigma": 13.15,
@@ -11342,7 +11366,7 @@
           "age": 28,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "BN",
+          "current_slot": "G",
           "locked": null,
           "mu": 25.75,
           "sigma": 11.5,
@@ -11412,7 +11436,7 @@
           "age": 21,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "PG",
+          "current_slot": "BN",
           "locked": null,
           "mu": 24.62,
           "sigma": 10.85,
@@ -11532,7 +11556,7 @@
           "age": 28,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "UTIL",
+          "current_slot": "PF",
           "locked": null,
           "mu": 19.04,
           "sigma": 9.03,
@@ -11705,7 +11729,7 @@
           "age": 22,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "BN",
+          "current_slot": "PG",
           "locked": null,
           "mu": 16.17,
           "sigma": 10.25,
@@ -11774,7 +11798,7 @@
           "age": 32,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "BN",
+          "current_slot": "SG",
           "locked": null,
           "mu": 18.24,
           "sigma": 8.84,
@@ -11899,7 +11923,7 @@
           "age": 30,
           "storage": "active",
           "injury_status": "Out",
-          "current_slot": "PF",
+          "current_slot": "UTIL",
           "locked": null,
           "mu": 19.41,
           "sigma": 9.86,
@@ -11949,7 +11973,7 @@
           "age": 25,
           "storage": "active",
           "injury_status": "Out",
-          "current_slot": "G",
+          "current_slot": "BN",
           "locked": null,
           "mu": 20.24,
           "sigma": 11.04,
@@ -13497,7 +13521,13 @@
           "storage": "active",
           "injury_status": null,
           "current_slot": "PG",
-          "locked": null,
+          "locked": {
+            "pid": "1648",
+            "gid": "1393724028723658752",
+            "slot": 0,
+            "score": 43.3,
+            "date": "2026-12-21"
+          },
           "mu": 30.9,
           "sigma": 11.28,
           "play_prob": 0.96,
@@ -13682,7 +13712,13 @@
           "storage": "active",
           "injury_status": null,
           "current_slot": "C",
-          "locked": null,
+          "locked": {
+            "pid": "1350",
+            "gid": "1393724028723658752",
+            "slot": 6,
+            "score": 30.8,
+            "date": "2026-12-21"
+          },
           "mu": 22.7,
           "sigma": 11.23,
           "play_prob": 0.93,
@@ -13933,7 +13969,7 @@
           "age": 29,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "BN",
+          "current_slot": "C",
           "locked": null,
           "mu": 18.06,
           "sigma": 10.17,
@@ -14307,7 +14343,7 @@
           "age": 22,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "C",
+          "current_slot": "BN",
           "locked": null,
           "mu": 14.08,
           "sigma": 10.0,
