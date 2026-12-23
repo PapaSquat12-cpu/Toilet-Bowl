@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-23T10:35:33-05:00",
+  "asof_et": "2026-12-23T16:00:03-05:00",
   "players": {
     "2091": {
       "id": "2091",
@@ -1497,16 +1497,16 @@
       ],
       "nba": "BOS",
       "age": 24,
-      "inj_st": null,
+      "inj_st": "Out",
       "mu": 2.21,
       "sigma": 7.26,
       "mu_unc": 1.94,
       "pp": 0.3,
       "iw": {
         "low": 0,
-        "mode": 0,
-        "high": 0,
-        "kind": "no current Out tag"
+        "mode": 7,
+        "high": 42,
+        "kind": "Out; no usable return information"
       },
       "dv": 3.71,
       "sn": 1,
@@ -1797,16 +1797,16 @@
       ],
       "nba": "OKC",
       "age": 24,
-      "inj_st": "GTD",
+      "inj_st": "Out",
       "mu": 11.39,
       "sigma": 10.84,
       "mu_unc": 2.05,
       "pp": 0.497,
       "iw": {
         "low": 0,
-        "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "mode": 7,
+        "high": 42,
+        "kind": "Out; no usable return information"
       },
       "dv": 13.8,
       "sn": 12,
@@ -2794,7 +2794,7 @@
       ],
       "nba": "WAS",
       "age": 33,
-      "inj_st": null,
+      "inj_st": "GTD",
       "mu": 37.71,
       "sigma": 13.72,
       "mu_unc": 2.12,
@@ -2802,8 +2802,8 @@
       "iw": {
         "low": 0,
         "mode": 0,
-        "high": 0,
-        "kind": "no current Out tag"
+        "high": 6,
+        "kind": "day-to-day"
       },
       "dv": 33.25,
       "sn": 26,
@@ -4113,7 +4113,7 @@
       ],
       "nba": "IND",
       "age": 31,
-      "inj_st": null,
+      "inj_st": "GTD",
       "mu": 18.99,
       "sigma": 10.07,
       "mu_unc": 1.54,
@@ -4121,8 +4121,8 @@
       "iw": {
         "low": 0,
         "mode": 0,
-        "high": 0,
-        "kind": "no current Out tag"
+        "high": 6,
+        "kind": "day-to-day"
       },
       "dv": 16.82,
       "sn": 27,
@@ -4914,16 +4914,16 @@
       ],
       "nba": "MIN",
       "age": 26,
-      "inj_st": "GTD",
+      "inj_st": "Out",
       "mu": 12.7,
       "sigma": 10.0,
       "mu_unc": 1.6,
       "pp": 0.715,
       "iw": {
-        "low": 0,
-        "mode": 0,
+        "low": 1,
+        "mode": 2,
         "high": 6,
-        "kind": "day-to-day"
+        "kind": "ESPN estimate / next opportunity"
       },
       "dv": 13.97,
       "sn": 23,
@@ -5609,7 +5609,7 @@
       ],
       "nba": "PHX",
       "age": 28,
-      "inj_st": null,
+      "inj_st": "GTD",
       "mu": 25.24,
       "sigma": 11.93,
       "mu_unc": 1.78,
@@ -5617,8 +5617,8 @@
       "iw": {
         "low": 0,
         "mode": 0,
-        "high": 0,
-        "kind": "no current Out tag"
+        "high": 6,
+        "kind": "day-to-day"
       },
       "dv": 26.99,
       "sn": 29,
@@ -6799,16 +6799,16 @@
       ],
       "nba": "CLE",
       "age": 24,
-      "inj_st": "GTD",
+      "inj_st": "Out",
       "mu": 12.02,
       "sigma": 11.1,
       "mu_unc": 1.93,
       "pp": 0.618,
       "iw": {
         "low": 0,
-        "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "mode": 7,
+        "high": 42,
+        "kind": "Out; no usable return information"
       },
       "dv": 13.61,
       "sn": 17,
@@ -7173,16 +7173,16 @@
       ],
       "nba": "CHI",
       "age": 20,
-      "inj_st": "GTD",
+      "inj_st": "Out",
       "mu": 24.14,
       "sigma": 13.79,
       "mu_unc": 3.34,
       "pp": 0.439,
       "iw": {
-        "low": 0,
-        "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "low": 2,
+        "mode": 3,
+        "high": 7,
+        "kind": "ESPN estimate / next opportunity"
       },
       "dv": 29.73,
       "sn": 10,
@@ -7245,7 +7245,7 @@
       ],
       "nba": "BKN",
       "age": 25,
-      "inj_st": "GTD",
+      "inj_st": null,
       "mu": 19.14,
       "sigma": 10.52,
       "mu_unc": 1.59,
@@ -7253,8 +7253,8 @@
       "iw": {
         "low": 0,
         "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "high": 0,
+        "kind": "no current Out tag"
       },
       "dv": 21.45,
       "sn": 28,
@@ -7641,16 +7641,16 @@
       ],
       "nba": "NOP",
       "age": 25,
-      "inj_st": "GTD",
+      "inj_st": "Out",
       "mu": 9.08,
       "sigma": 8.55,
       "mu_unc": 1.5,
       "pp": 0.67,
       "iw": {
         "low": 0,
-        "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "mode": 7,
+        "high": 42,
+        "kind": "Out; no usable return information"
       },
       "dv": 10.88,
       "sn": 20,
@@ -9286,7 +9286,7 @@
       ],
       "nba": "CHI",
       "age": 25,
-      "inj_st": null,
+      "inj_st": "GTD",
       "mu": 10.85,
       "sigma": 8.84,
       "mu_unc": 1.5,
@@ -9294,8 +9294,8 @@
       "iw": {
         "low": 0,
         "mode": 0,
-        "high": 0,
-        "kind": "no current Out tag"
+        "high": 6,
+        "kind": "day-to-day"
       },
       "dv": 11.83,
       "sn": 22,
@@ -9632,16 +9632,16 @@
       ],
       "nba": "POR",
       "age": 27,
-      "inj_st": "GTD",
+      "inj_st": "Out",
       "mu": 24.33,
       "sigma": 11.55,
       "mu_unc": 2.11,
       "pp": 0.547,
       "iw": {
-        "low": 0,
-        "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "low": 2,
+        "mode": 3,
+        "high": 7,
+        "kind": "ESPN estimate / next opportunity"
       },
       "dv": 25.97,
       "sn": 14,
@@ -10054,16 +10054,16 @@
       ],
       "nba": "MIL",
       "age": 26,
-      "inj_st": "GTD",
+      "inj_st": "Out",
       "mu": 26.35,
       "sigma": 12.66,
       "mu_unc": 1.95,
       "pp": 0.827,
       "iw": {
-        "low": 0,
-        "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "low": 3,
+        "mode": 4,
+        "high": 9,
+        "kind": "ESPN estimate / next opportunity"
       },
       "dv": 28.27,
       "sn": 26,
@@ -10379,16 +10379,16 @@
       ],
       "nba": "NOP",
       "age": 26,
-      "inj_st": null,
+      "inj_st": "Out",
       "mu": 29.24,
       "sigma": 10.61,
       "mu_unc": 1.6,
       "pp": 0.875,
       "iw": {
-        "low": 0,
-        "mode": 0,
-        "high": 0,
-        "kind": "no current Out tag"
+        "low": 2,
+        "mode": 3,
+        "high": 7,
+        "kind": "ESPN estimate / next opportunity"
       },
       "dv": 30.66,
       "sn": 28,
@@ -11277,16 +11277,16 @@
       ],
       "nba": "OKC",
       "age": 32,
-      "inj_st": "GTD",
+      "inj_st": "Out",
       "mu": 15.01,
       "sigma": 8.6,
       "mu_unc": 1.5,
       "pp": 0.693,
       "iw": {
-        "low": 0,
-        "mode": 0,
+        "low": 1,
+        "mode": 2,
         "high": 6,
-        "kind": "day-to-day"
+        "kind": "ESPN estimate / next opportunity"
       },
       "dv": 11.43,
       "sn": 20,
@@ -11630,7 +11630,7 @@
       ],
       "nba": "TOR",
       "age": 25,
-      "inj_st": null,
+      "inj_st": "GTD",
       "mu": 10.28,
       "sigma": 8.03,
       "mu_unc": 1.5,
@@ -11638,8 +11638,8 @@
       "iw": {
         "low": 0,
         "mode": 0,
-        "high": 0,
-        "kind": "no current Out tag"
+        "high": 6,
+        "kind": "day-to-day"
       },
       "dv": 11.95,
       "sn": 27,
@@ -13493,16 +13493,16 @@
       ],
       "nba": "ORL",
       "age": 21,
-      "inj_st": null,
+      "inj_st": "Out",
       "mu": 6.73,
       "sigma": 7.36,
       "mu_unc": 1.5,
       "pp": 0.68,
       "iw": {
         "low": 0,
-        "mode": 0,
-        "high": 0,
-        "kind": "no current Out tag"
+        "mode": 7,
+        "high": 42,
+        "kind": "Out; no usable return information"
       },
       "dv": 8.43,
       "sn": 19,
@@ -13940,16 +13940,16 @@
       ],
       "nba": "DET",
       "age": 23,
-      "inj_st": "GTD",
+      "inj_st": "Out",
       "mu": 28.4,
       "sigma": 12.23,
       "mu_unc": 2.81,
       "pp": 0.3,
       "iw": {
-        "low": 0,
-        "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "low": 2,
+        "mode": 3,
+        "high": 7,
+        "kind": "ESPN estimate / next opportunity"
       },
       "dv": 33.27,
       "sn": 3,
