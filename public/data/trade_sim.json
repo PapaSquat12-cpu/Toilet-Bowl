@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-24T02:39:05-05:00",
+  "asof_et": "2026-12-24T10:29:18-05:00",
   "asof_date": "2026-12-24",
   "season_monday": "2026-10-19",
   "current_week": 10,
@@ -1033,7 +1033,7 @@
           ],
           "nba_team": "WAS",
           "age": 33,
-          "storage": "active",
+          "storage": "reserve",
           "injury_status": "Out",
           "mu": 37.71,
           "sigma": 13.56,
@@ -1384,10 +1384,14 @@
           "value": 4.0
         }
       ],
-      "current_locks_sum": 62.6,
+      "current_locks_sum": 213.2,
       "locked_ids": [
         "1362",
-        "2265"
+        "1433",
+        "1830",
+        "2181",
+        "2265",
+        "4748"
       ]
     },
     {
@@ -1852,11 +1856,13 @@
           "value": 4.0
         }
       ],
-      "current_locks_sum": 102.1,
+      "current_locks_sum": 202.85,
       "locked_ids": [
+        "1613",
         "1913",
         "2032",
-        "2580"
+        "2580",
+        "4760"
       ]
     },
     {
@@ -2881,12 +2887,13 @@
           "value": 4.0
         }
       ],
-      "current_locks_sum": 155.75,
+      "current_locks_sum": 182.0,
       "locked_ids": [
         "1787",
         "1975",
         "2143",
-        "4755"
+        "4755",
+        "4758"
       ]
     },
     {
@@ -5331,11 +5338,13 @@
           "value": 4.0
         }
       ],
-      "current_locks_sum": 118.1,
+      "current_locks_sum": 189.4,
       "locked_ids": [
         "1350",
+        "1526",
         "1648",
-        "2568"
+        "2568",
+        "2752"
       ]
     },
     {
@@ -5362,7 +5371,7 @@
           "nba_team": "LAL",
           "age": 27,
           "storage": "active",
-          "injury_status": "GTD",
+          "injury_status": "DTD",
           "mu": 45.11,
           "sigma": 14.85,
           "mu_unc": 2.35,
