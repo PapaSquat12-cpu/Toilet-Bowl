@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-24T15:58:37-05:00",
+  "asof_et": "2026-12-24T20:07:36-05:00",
   "asof_date": "2026-12-24",
   "season_monday": "2026-10-19",
   "current_week": 10,
@@ -74,7 +74,7 @@
           ],
           "nba_team": "DET",
           "age": 23,
-          "storage": "active",
+          "storage": "reserve",
           "injury_status": "Out",
           "mu": 28.4,
           "sigma": 11.91,
@@ -121,7 +121,7 @@
           ],
           "nba_team": "NOP",
           "age": 26,
-          "storage": "active",
+          "storage": "reserve",
           "injury_status": "Out",
           "mu": 29.24,
           "sigma": 10.49,
@@ -857,12 +857,12 @@
           "mu": 11.44,
           "sigma": 9.66,
           "mu_unc": 1.59,
-          "play_prob": 0.779,
+          "play_prob": 0.719,
           "inj": {
-            "low": 0,
-            "mode": 7,
-            "high": 21,
-            "kind": "reported re-evaluation, not return"
+            "low": 2,
+            "mode": 3,
+            "high": 7,
+            "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 15.01
         },
@@ -877,16 +877,16 @@
           "nba_team": "DEN",
           "age": 37,
           "storage": "active",
-          "injury_status": null,
+          "injury_status": "Out",
           "mu": 17.5,
           "sigma": 12.43,
           "mu_unc": 1.94,
           "play_prob": 0.928,
           "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
+            "low": 8,
+            "mode": 9,
+            "high": 16,
+            "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 6.06
         }
@@ -1148,7 +1148,7 @@
           "nba_team": "MIN",
           "age": 24,
           "storage": "active",
-          "injury_status": null,
+          "injury_status": "DTD",
           "mu": 19.72,
           "sigma": 10.62,
           "mu_unc": 1.58,
@@ -1156,8 +1156,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
+            "high": 6,
+            "kind": "day-to-day"
           },
           "dynasty_value": 21.62
         },
@@ -1296,6 +1296,29 @@
             "kind": "no current Out tag"
           },
           "dynasty_value": 16.2
+        },
+        {
+          "id": "1736",
+          "name": "Derrick Jones Jr.",
+          "positions": [
+            "PF",
+            "SF"
+          ],
+          "nba_team": "DEN",
+          "age": 29,
+          "storage": "active",
+          "injury_status": null,
+          "mu": 16.63,
+          "sigma": 7.82,
+          "mu_unc": 1.5,
+          "play_prob": 0.892,
+          "inj": {
+            "low": 0,
+            "mode": 0,
+            "high": 0,
+            "kind": "no current Out tag"
+          },
+          "dynasty_value": 16.03
         },
         {
           "id": "1362",
@@ -1673,8 +1696,8 @@
           ],
           "nba_team": "MIN",
           "age": 29,
-          "storage": "reserve",
-          "injury_status": null,
+          "storage": "active",
+          "injury_status": "DTD",
           "mu": 19.79,
           "sigma": 9.25,
           "mu_unc": 2.39,
@@ -1682,8 +1705,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
+            "high": 6,
+            "kind": "day-to-day"
           },
           "dynasty_value": 19.55
         },
@@ -1744,16 +1767,16 @@
           "nba_team": "MIN",
           "age": 26,
           "storage": "active",
-          "injury_status": null,
+          "injury_status": "Out",
           "mu": 15.54,
           "sigma": 10.2,
           "mu_unc": 1.54,
           "play_prob": 0.921,
           "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
+            "low": 2,
+            "mode": 3,
+            "high": 7,
+            "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 16.89
         },
@@ -1779,29 +1802,6 @@
             "kind": "no current Out tag"
           },
           "dynasty_value": 15.36
-        },
-        {
-          "id": "2764",
-          "name": "Jamal Shead",
-          "positions": [
-            "PG",
-            "SG"
-          ],
-          "nba_team": "TOR",
-          "age": 24,
-          "storage": "active",
-          "injury_status": null,
-          "mu": 12.97,
-          "sigma": 8.8,
-          "mu_unc": 1.5,
-          "play_prob": 0.97,
-          "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
-          },
-          "dynasty_value": 14.02
         }
       ],
       "picks": [
@@ -2720,16 +2720,16 @@
           "nba_team": "DEN",
           "age": 23,
           "storage": "taxi",
-          "injury_status": "DTD",
+          "injury_status": "Out",
           "mu": 11.21,
           "sigma": 8.32,
           "mu_unc": 1.5,
           "play_prob": 0.843,
           "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "low": 2,
+            "mode": 3,
+            "high": 7,
+            "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 12.49
         },
@@ -3127,7 +3127,7 @@
           "nba_team": "GSW",
           "age": 38,
           "storage": "active",
-          "injury_status": null,
+          "injury_status": "DTD",
           "mu": 34.9,
           "sigma": 13.75,
           "mu_unc": 2.43,
@@ -3135,8 +3135,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
+            "high": 6,
+            "kind": "day-to-day"
           },
           "dynasty_value": 22.34
         },
@@ -3314,16 +3314,16 @@
           "nba_team": "OKC",
           "age": 32,
           "storage": "active",
-          "injury_status": "Out",
+          "injury_status": null,
           "mu": 15.01,
           "sigma": 8.47,
           "mu_unc": 1.5,
           "play_prob": 0.675,
           "inj": {
-            "low": 2,
-            "mode": 3,
-            "high": 7,
-            "kind": "ESPN estimate / next opportunity"
+            "low": 0,
+            "mode": 0,
+            "high": 0,
+            "kind": "no current Out tag"
           },
           "dynasty_value": 11.43
         },
@@ -3812,7 +3812,7 @@
           "nba_team": "GSW",
           "age": 36,
           "storage": "active",
-          "injury_status": null,
+          "injury_status": "DTD",
           "mu": 12.87,
           "sigma": 8.89,
           "mu_unc": 1.5,
@@ -3820,8 +3820,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
+            "high": 6,
+            "kind": "day-to-day"
           },
           "dynasty_value": 2.89
         }
@@ -4271,16 +4271,16 @@
           "nba_team": "MIN",
           "age": 26,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "Out",
           "mu": 12.7,
           "sigma": 9.88,
           "mu_unc": 1.6,
           "play_prob": 0.696,
           "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "low": 2,
+            "mode": 3,
+            "high": 7,
+            "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 13.97
         }
@@ -5723,16 +5723,16 @@
           "nba_team": "GSW",
           "age": 28,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "Out",
           "mu": 16.59,
           "sigma": 10.16,
           "mu_unc": 1.69,
           "play_prob": 0.764,
           "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "low": 2,
+            "mode": 3,
+            "high": 7,
+            "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 17.93
         },
