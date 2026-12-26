@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-26T02:38:54-05:00",
+  "asof_et": "2026-12-26T09:43:59-05:00",
   "asof_date": "2026-12-26",
   "season_monday": "2026-10-19",
   "current_week": 10,
@@ -121,7 +121,7 @@
           ],
           "nba_team": "NOP",
           "age": 26,
-          "storage": "reserve",
+          "storage": "active",
           "injury_status": null,
           "mu": 29.24,
           "sigma": 10.49,
@@ -238,7 +238,7 @@
           "nba_team": "WAS",
           "age": 23,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "mu": 21.23,
           "sigma": 10.87,
           "mu_unc": 1.6,
@@ -478,9 +478,10 @@
           "value": 4.0
         }
       ],
-      "current_locks_sum": 190.95,
+      "current_locks_sum": 231.95,
       "locked_ids": [
         "2305",
+        "2308",
         "2313",
         "2564",
         "4750",
@@ -953,11 +954,12 @@
           "value": 4.0
         }
       ],
-      "current_locks_sum": 220.55,
+      "current_locks_sum": 249.7,
       "locked_ids": [
         "1637",
         "1747",
         "1997",
+        "2135",
         "2146",
         "2259",
         "4754"
@@ -1035,7 +1037,7 @@
           "nba_team": "WAS",
           "age": 33,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "mu": 37.71,
           "sigma": 13.56,
           "mu_unc": 2.12,
@@ -1171,7 +1173,7 @@
           ],
           "nba_team": "MIN",
           "age": 24,
-          "storage": "reserve",
+          "storage": "active",
           "injury_status": "DTD",
           "mu": 19.72,
           "sigma": 10.62,
@@ -1276,28 +1278,6 @@
             "kind": "no current Out tag"
           },
           "dynasty_value": 16.23
-        },
-        {
-          "id": "1887",
-          "name": "Mitchell Robinson",
-          "positions": [
-            "C"
-          ],
-          "nba_team": "BOS",
-          "age": 28,
-          "storage": "active",
-          "injury_status": null,
-          "mu": 14.13,
-          "sigma": 9.27,
-          "mu_unc": 1.5,
-          "play_prob": 0.776,
-          "inj": {
-            "low": 0,
-            "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
-          },
-          "dynasty_value": 16.14
         },
         {
           "id": "2265",
@@ -2100,7 +2080,7 @@
           "nba_team": "TOR",
           "age": 31,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "mu": 19.1,
           "sigma": 11.14,
           "mu_unc": 1.76,
@@ -3015,7 +2995,7 @@
           "nba_team": "CHI",
           "age": 20,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "mu": 24.14,
           "sigma": 13.37,
           "mu_unc": 3.34,
@@ -3244,7 +3224,7 @@
           "nba_team": "PHX",
           "age": 27,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "mu": 18.12,
           "sigma": 10.48,
           "mu_unc": 1.66,
@@ -4520,7 +4500,7 @@
           "nba_team": "UTA",
           "age": 29,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "mu": 28.56,
           "sigma": 12.02,
           "mu_unc": 2.19,
@@ -4796,7 +4776,7 @@
           "nba_team": "CHA",
           "age": 31,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "mu": 19.21,
           "sigma": 10.54,
           "mu_unc": 1.67,
@@ -5776,7 +5756,7 @@
           "nba_team": "UTA",
           "age": 32,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": "GTD",
           "mu": 20.26,
           "sigma": 10.44,
           "mu_unc": 2.01,
