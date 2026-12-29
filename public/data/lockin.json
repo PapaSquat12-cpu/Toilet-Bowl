@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-28T18:11:26-05:00",
+  "asof_et": "2026-12-28T19:24:12-05:00",
   "current_week": 11,
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
@@ -2230,65 +2230,6 @@
           ]
         },
         {
-          "id": "2284",
-          "name": "Jalen Johnson",
-          "positions": [
-            "PF",
-            "SF"
-          ],
-          "nba_team": "ATL",
-          "age": 25,
-          "storage": "reserve",
-          "injury_status": "Out",
-          "current_slot": "IR",
-          "locked": null,
-          "mu": 32.81,
-          "sigma": 13.01,
-          "play_prob": 0.72,
-          "season_n": 21,
-          "season_avg": 29.99,
-          "season_best": 54.45,
-          "played_games": [],
-          "latest_final_fp": null,
-          "live_fp": null,
-          "remaining_games": [
-            {
-              "date_et": "2026-12-29",
-              "day_label": "Tue Dec 29",
-              "time_et": "7:00 PM ET",
-              "opp": "CHI",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.0
-            },
-            {
-              "date_et": "2026-12-31",
-              "day_label": "Thu Dec 31",
-              "time_et": "3:00 PM ET",
-              "opp": "MIL",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.14
-            },
-            {
-              "date_et": "2027-01-02",
-              "day_label": "Sat Jan 2",
-              "time_et": "7:30 PM ET",
-              "opp": "DAL",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.58
-            }
-          ],
-          "dp_ev_remaining": 21.32,
-          "lock_threshold_next": 21.32,
-          "dp_thresholds": [
-            21.32,
-            19.16,
-            0.0
-          ]
-        },
-        {
           "id": "2581",
           "name": "Brice Sensabaugh",
           "positions": [
@@ -2707,6 +2648,65 @@
           "dp_thresholds": [
             12.24,
             8.75,
+            0.0
+          ]
+        },
+        {
+          "id": "2284",
+          "name": "Jalen Johnson",
+          "positions": [
+            "PF",
+            "SF"
+          ],
+          "nba_team": "ATL",
+          "age": 25,
+          "storage": "reserve",
+          "injury_status": "Out",
+          "current_slot": "IR",
+          "locked": null,
+          "mu": 32.81,
+          "sigma": 13.01,
+          "play_prob": 0.72,
+          "season_n": 21,
+          "season_avg": 29.99,
+          "season_best": 54.45,
+          "played_games": [],
+          "latest_final_fp": null,
+          "live_fp": null,
+          "remaining_games": [
+            {
+              "date_et": "2026-12-29",
+              "day_label": "Tue Dec 29",
+              "time_et": "7:00 PM ET",
+              "opp": "CHI",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.0
+            },
+            {
+              "date_et": "2026-12-31",
+              "day_label": "Thu Dec 31",
+              "time_et": "3:00 PM ET",
+              "opp": "MIL",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.0
+            },
+            {
+              "date_et": "2027-01-02",
+              "day_label": "Sat Jan 2",
+              "time_et": "7:30 PM ET",
+              "opp": "DAL",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.0
+            }
+          ],
+          "dp_ev_remaining": 0.0,
+          "lock_threshold_next": 0.0,
+          "dp_thresholds": [
+            0.0,
+            0.0,
             0.0
           ]
         }
@@ -11942,7 +11942,7 @@
           "age": 21,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "PG",
+          "current_slot": "BN",
           "locked": null,
           "mu": 24.31,
           "sigma": 10.96,
@@ -12061,7 +12061,7 @@
           "age": 28,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "BN",
+          "current_slot": "PG",
           "locked": null,
           "mu": 21.3,
           "sigma": 11.26,
@@ -12790,7 +12790,7 @@
       "roster_id": 10,
       "team_name": "mclamikey",
       "owner": "mclamikey",
-      "optimal_proj_total": 300.88,
+      "optimal_proj_total": 305.19,
       "weakest_starter_val": 26.18,
       "optimal_lineup": [
         {
@@ -12801,7 +12801,7 @@
             "PG",
             "SG"
           ],
-          "value": 43.76,
+          "value": 48.07,
           "age": null,
           "confidence": "unknown",
           "injury_status": null,
@@ -12924,6 +12924,75 @@
       ],
       "players": [
         {
+          "id": "1957",
+          "name": "Shai Gilgeous-Alexander",
+          "positions": [
+            "PG",
+            "SG"
+          ],
+          "nba_team": "OKC",
+          "age": 28,
+          "storage": "active",
+          "injury_status": null,
+          "current_slot": "PG",
+          "locked": null,
+          "mu": 40.54,
+          "sigma": 11.24,
+          "play_prob": 0.92,
+          "season_n": 30,
+          "season_avg": 39.07,
+          "season_best": 58.75,
+          "played_games": [],
+          "latest_final_fp": null,
+          "live_fp": null,
+          "remaining_games": [
+            {
+              "date_et": "2026-12-29",
+              "day_label": "Tue Dec 29",
+              "time_et": "8:00 PM ET",
+              "opp": "MIL",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.92
+            },
+            {
+              "date_et": "2026-12-31",
+              "day_label": "Thu Dec 31",
+              "time_et": "8:00 PM ET",
+              "opp": "MIA",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.92
+            },
+            {
+              "date_et": "2027-01-02",
+              "day_label": "Sat Jan 2",
+              "time_et": "8:00 PM ET",
+              "opp": "UTA",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.92
+            },
+            {
+              "date_et": "2027-01-03",
+              "day_label": "Sun Jan 3",
+              "time_et": "8:00 PM ET",
+              "opp": "SAC",
+              "home": true,
+              "b2b": true,
+              "play_prob": 0.84
+            }
+          ],
+          "dp_ev_remaining": 48.07,
+          "lock_threshold_next": 45.79,
+          "dp_thresholds": [
+            45.79,
+            42.5,
+            34.57,
+            0.0
+          ]
+        },
+        {
           "id": "1822",
           "name": "Jayson Tatum",
           "positions": [
@@ -12989,75 +13058,6 @@
             43.43,
             39.69,
             31.25,
-            0.0
-          ]
-        },
-        {
-          "id": "1957",
-          "name": "Shai Gilgeous-Alexander",
-          "positions": [
-            "PG",
-            "SG"
-          ],
-          "nba_team": "OKC",
-          "age": 28,
-          "storage": "active",
-          "injury_status": "DTD",
-          "current_slot": "PG",
-          "locked": null,
-          "mu": 40.54,
-          "sigma": 11.24,
-          "play_prob": 0.92,
-          "season_n": 30,
-          "season_avg": 39.07,
-          "season_best": 58.75,
-          "played_games": [],
-          "latest_final_fp": null,
-          "live_fp": null,
-          "remaining_games": [
-            {
-              "date_et": "2026-12-29",
-              "day_label": "Tue Dec 29",
-              "time_et": "8:00 PM ET",
-              "opp": "MIL",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.66
-            },
-            {
-              "date_et": "2026-12-31",
-              "day_label": "Thu Dec 31",
-              "time_et": "8:00 PM ET",
-              "opp": "MIA",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.66
-            },
-            {
-              "date_et": "2027-01-02",
-              "day_label": "Sat Jan 2",
-              "time_et": "8:00 PM ET",
-              "opp": "UTA",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.66
-            },
-            {
-              "date_et": "2027-01-03",
-              "day_label": "Sun Jan 3",
-              "time_et": "8:00 PM ET",
-              "opp": "SAC",
-              "home": true,
-              "b2b": true,
-              "play_prob": 0.61
-            }
-          ],
-          "dp_ev_remaining": 43.76,
-          "lock_threshold_next": 40.7,
-          "dp_thresholds": [
-            40.7,
-            35.98,
-            24.89,
             0.0
           ]
         },
@@ -15294,7 +15294,7 @@
       "roster_id": 12,
       "team_name": "Luka's Stepback Society",
       "owner": "DTC16",
-      "optimal_proj_total": 256.8,
+      "optimal_proj_total": 260.01,
       "weakest_starter_val": 17.34,
       "optimal_lineup": [
         {
@@ -15389,7 +15389,7 @@
             "C",
             "PF"
           ],
-          "value": 25.25,
+          "value": 28.46,
           "age": null,
           "confidence": "unknown",
           "injury_status": null,
@@ -15702,6 +15702,75 @@
           ]
         },
         {
+          "id": "1934",
+          "name": "Isaiah Hartenstein",
+          "positions": [
+            "C",
+            "PF"
+          ],
+          "nba_team": "OKC",
+          "age": 28,
+          "storage": "active",
+          "injury_status": null,
+          "current_slot": "F",
+          "locked": null,
+          "mu": 22.51,
+          "sigma": 9.47,
+          "play_prob": 0.85,
+          "season_n": 29,
+          "season_avg": 22.25,
+          "season_best": 43.3,
+          "played_games": [],
+          "latest_final_fp": null,
+          "live_fp": null,
+          "remaining_games": [
+            {
+              "date_et": "2026-12-29",
+              "day_label": "Tue Dec 29",
+              "time_et": "8:00 PM ET",
+              "opp": "MIL",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.85
+            },
+            {
+              "date_et": "2026-12-31",
+              "day_label": "Thu Dec 31",
+              "time_et": "8:00 PM ET",
+              "opp": "MIA",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.85
+            },
+            {
+              "date_et": "2027-01-02",
+              "day_label": "Sat Jan 2",
+              "time_et": "8:00 PM ET",
+              "opp": "UTA",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.85
+            },
+            {
+              "date_et": "2027-01-03",
+              "day_label": "Sun Jan 3",
+              "time_et": "8:00 PM ET",
+              "opp": "SAC",
+              "home": true,
+              "b2b": true,
+              "play_prob": 0.78
+            }
+          ],
+          "dp_ev_remaining": 28.46,
+          "lock_threshold_next": 26.56,
+          "dp_thresholds": [
+            26.56,
+            23.9,
+            17.9,
+            0.0
+          ]
+        },
+        {
           "id": "1883",
           "name": "Wendell Carter Jr.",
           "positions": [
@@ -15905,75 +15974,6 @@
             24.36,
             21.85,
             17.92,
-            0.0
-          ]
-        },
-        {
-          "id": "1934",
-          "name": "Isaiah Hartenstein",
-          "positions": [
-            "C",
-            "PF"
-          ],
-          "nba_team": "OKC",
-          "age": 28,
-          "storage": "active",
-          "injury_status": "DTD",
-          "current_slot": "F",
-          "locked": null,
-          "mu": 22.51,
-          "sigma": 9.47,
-          "play_prob": 0.85,
-          "season_n": 29,
-          "season_avg": 22.25,
-          "season_best": 43.3,
-          "played_games": [],
-          "latest_final_fp": null,
-          "live_fp": null,
-          "remaining_games": [
-            {
-              "date_et": "2026-12-29",
-              "day_label": "Tue Dec 29",
-              "time_et": "8:00 PM ET",
-              "opp": "MIL",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.61
-            },
-            {
-              "date_et": "2026-12-31",
-              "day_label": "Thu Dec 31",
-              "time_et": "8:00 PM ET",
-              "opp": "MIA",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.61
-            },
-            {
-              "date_et": "2027-01-02",
-              "day_label": "Sat Jan 2",
-              "time_et": "8:00 PM ET",
-              "opp": "UTA",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.61
-            },
-            {
-              "date_et": "2027-01-03",
-              "day_label": "Sun Jan 3",
-              "time_et": "8:00 PM ET",
-              "opp": "SAC",
-              "home": true,
-              "b2b": true,
-              "play_prob": 0.56
-            }
-          ],
-          "dp_ev_remaining": 25.25,
-          "lock_threshold_next": 22.94,
-          "dp_thresholds": [
-            22.94,
-            19.64,
-            12.89,
             0.0
           ]
         },
@@ -16356,7 +16356,7 @@
           "locked": null,
           "mu": 16.81,
           "sigma": 11.23,
-          "play_prob": 0.93,
+          "play_prob": 0.83,
           "season_n": 26,
           "season_avg": 17.97,
           "season_best": 34.5,
@@ -16380,7 +16380,7 @@
               "opp": "MIL",
               "home": true,
               "b2b": false,
-              "play_prob": 0.03
+              "play_prob": 0.0
             },
             {
               "date_et": "2027-01-02",
@@ -16389,14 +16389,14 @@
               "opp": "DAL",
               "home": true,
               "b2b": false,
-              "play_prob": 0.1
+              "play_prob": 0.0
             }
           ],
-          "dp_ev_remaining": 2.14,
-          "lock_threshold_next": 2.14,
+          "dp_ev_remaining": 0.0,
+          "lock_threshold_next": 0.0,
           "dp_thresholds": [
-            2.14,
-            1.74,
+            0.0,
+            0.0,
             0.0
           ]
         },

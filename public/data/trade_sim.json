@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-28T18:11:26-05:00",
+  "asof_et": "2026-12-28T19:24:12-05:00",
   "asof_date": "2026-12-28",
   "season_monday": "2026-10-19",
   "current_week": 11,
@@ -59,10 +59,10 @@
           "mu_unc": 2.14,
           "play_prob": 0.72,
           "inj": {
-            "low": 2,
-            "mode": 3,
-            "high": 7,
-            "kind": "ESPN estimate / next opportunity"
+            "low": 7,
+            "mode": 14,
+            "high": 28,
+            "kind": "reported re-evaluation, not return"
           },
           "dynasty_value": 34.82
         },
@@ -4429,7 +4429,7 @@
           "nba_team": "OKC",
           "age": 28,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": null,
           "mu": 40.54,
           "sigma": 11.12,
           "mu_unc": 1.66,
@@ -4437,8 +4437,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "high": 0,
+            "kind": "no current Out tag"
           },
           "dynasty_value": 42.12
         },
@@ -5534,7 +5534,7 @@
           "nba_team": "OKC",
           "age": 28,
           "storage": "active",
-          "injury_status": "DTD",
+          "injury_status": null,
           "mu": 22.51,
           "sigma": 9.35,
           "mu_unc": 1.5,
@@ -5542,8 +5542,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 6,
-            "kind": "day-to-day"
+            "high": 0,
+            "kind": "no current Out tag"
           },
           "dynasty_value": 24.55
         },
@@ -5701,11 +5701,11 @@
           "mu": 16.81,
           "sigma": 11.1,
           "mu_unc": 1.73,
-          "play_prob": 0.926,
+          "play_prob": 0.831,
           "inj": {
-            "low": 1,
-            "mode": 8,
-            "high": 22,
+            "low": 7,
+            "mode": 14,
+            "high": 28,
             "kind": "reported re-evaluation, not return"
           },
           "dynasty_value": 18.38
