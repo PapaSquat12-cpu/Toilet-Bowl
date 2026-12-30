@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-30T05:11:16-05:00",
+  "asof_et": "2026-12-30T10:51:38-05:00",
   "current_week": 11,
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
@@ -1774,7 +1774,7 @@
           "age": 23,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "SG",
+          "current_slot": "BN",
           "locked": null,
           "mu": 23.72,
           "sigma": 10.25,
@@ -2191,7 +2191,7 @@
           "age": 22,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "BN",
+          "current_slot": "SG",
           "locked": null,
           "mu": 14.37,
           "sigma": 9.11,
@@ -3784,7 +3784,13 @@
           "storage": "active",
           "injury_status": null,
           "current_slot": "SG",
-          "locked": null,
+          "locked": {
+            "pid": "2181",
+            "gid": "1393724076358369280",
+            "slot": 1,
+            "score": 44.05,
+            "date": "2026-12-29"
+          },
           "mu": 31.67,
           "sigma": 12.32,
           "play_prob": 0.91,
@@ -3830,7 +3836,13 @@
           "storage": "active",
           "injury_status": null,
           "current_slot": "SF",
-          "locked": null,
+          "locked": {
+            "pid": "1362",
+            "gid": "1393724075100078080",
+            "slot": 3,
+            "score": 43.65,
+            "date": "2026-12-29"
+          },
           "mu": 31.37,
           "sigma": 11.24,
           "play_prob": 0.76,
@@ -4003,7 +4015,7 @@
           "age": 20,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "G",
+          "current_slot": "BN",
           "locked": null,
           "mu": 28.65,
           "sigma": 10.55,
@@ -4068,8 +4080,14 @@
           "age": 23,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "UTIL",
-          "locked": null,
+          "current_slot": "G",
+          "locked": {
+            "pid": "4748",
+            "gid": "1393724073372024832",
+            "slot": 2,
+            "score": 33.1,
+            "date": "2026-12-29"
+          },
           "mu": 25.52,
           "sigma": 10.72,
           "play_prob": 0.93,
@@ -4113,7 +4131,7 @@
           "age": 32,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "BN",
+          "current_slot": "PG",
           "locked": null,
           "mu": 24.98,
           "sigma": 9.22,
@@ -4233,7 +4251,7 @@
           "age": 28,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "PG",
+          "current_slot": "BN",
           "locked": null,
           "mu": 21.02,
           "sigma": 8.88,
@@ -4346,7 +4364,7 @@
           "age": 27,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "BN",
+          "current_slot": "C",
           "locked": null,
           "mu": 17.75,
           "sigma": 10.57,
@@ -4405,7 +4423,7 @@
           "age": 27,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "BN",
+          "current_slot": "UTIL",
           "locked": null,
           "mu": 18.17,
           "sigma": 10.7,
@@ -4463,7 +4481,7 @@
           "age": 26,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "C",
+          "current_slot": "BN",
           "locked": null,
           "mu": 13.65,
           "sigma": 9.77,
@@ -4517,7 +4535,7 @@
           "age": 28,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "BN",
+          "current_slot": "C",
           "locked": null,
           "mu": 12.84,
           "sigma": 12.82,
@@ -4575,7 +4593,7 @@
           "age": 29,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "C",
+          "current_slot": "BN",
           "locked": null,
           "mu": 14.61,
           "sigma": 8.47,
@@ -4933,7 +4951,7 @@
           "nba_team": "DAL",
           "age": 20,
           "storage": "active",
-          "injury_status": null,
+          "injury_status": "DTD",
           "current_slot": "SF",
           "locked": {
             "pid": "4760",
@@ -4965,7 +4983,7 @@
               "opp": "HOU",
               "home": false,
               "b2b": false,
-              "play_prob": 0.94
+              "play_prob": 0.68
             },
             {
               "date_et": "2027-01-02",
@@ -4974,13 +4992,13 @@
               "opp": "ATL",
               "home": false,
               "b2b": true,
-              "play_prob": 0.87
+              "play_prob": 0.63
             }
           ],
-          "dp_ev_remaining": 42.46,
-          "lock_threshold_next": 34.24,
+          "dp_ev_remaining": 35.37,
+          "lock_threshold_next": 24.63,
           "dp_thresholds": [
-            34.24,
+            24.63,
             0.0
           ]
         },
@@ -7237,7 +7255,13 @@
           "storage": "active",
           "injury_status": null,
           "current_slot": "SG",
-          "locked": null,
+          "locked": {
+            "pid": "2722",
+            "gid": "1393724073372024832",
+            "slot": 1,
+            "score": 36.95,
+            "date": "2026-12-29"
+          },
           "mu": 26.68,
           "sigma": 11.24,
           "play_prob": 0.95,
@@ -7373,7 +7397,13 @@
           "storage": "active",
           "injury_status": null,
           "current_slot": "UTIL",
-          "locked": null,
+          "locked": {
+            "pid": "1444",
+            "gid": "1393724076358369280",
+            "slot": 8,
+            "score": 34.35,
+            "date": "2026-12-29"
+          },
           "mu": 29.13,
           "sigma": 11.46,
           "play_prob": 0.62,
@@ -7418,7 +7448,7 @@
           "age": 23,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "G",
+          "current_slot": "PG",
           "locked": null,
           "mu": 27.3,
           "sigma": 10.16,
@@ -7484,7 +7514,7 @@
           "age": 28,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "SF",
+          "current_slot": "BN",
           "locked": null,
           "mu": 24.2,
           "sigma": 11.55,
@@ -7679,7 +7709,7 @@
           "age": 30,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "BN",
+          "current_slot": "G",
           "locked": null,
           "mu": 20.16,
           "sigma": 9.91,
@@ -7739,7 +7769,7 @@
           "age": 20,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "BN",
+          "current_slot": "SF",
           "locked": null,
           "mu": 19.82,
           "sigma": 10.02,
@@ -8057,7 +8087,7 @@
           "age": 20,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "PG",
+          "current_slot": "BN",
           "locked": null,
           "mu": 13.06,
           "sigma": 9.67,
@@ -8169,7 +8199,7 @@
           "nba_team": "DAL",
           "age": 22,
           "storage": "active",
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "current_slot": "BN",
           "locked": null,
           "mu": 12.85,
@@ -8189,7 +8219,7 @@
               "opp": "HOU",
               "home": false,
               "b2b": false,
-              "play_prob": 0.06
+              "play_prob": 0.22
             },
             {
               "date_et": "2027-01-02",
@@ -8198,13 +8228,13 @@
               "opp": "ATL",
               "home": false,
               "b2b": true,
-              "play_prob": 0.15
+              "play_prob": 0.2
             }
           ],
-          "dp_ev_remaining": 2.61,
-          "lock_threshold_next": 1.94,
+          "dp_ev_remaining": 4.84,
+          "lock_threshold_next": 2.54,
           "dp_thresholds": [
-            1.94,
+            2.54,
             0.0
           ]
         },
@@ -10409,6 +10439,65 @@
           ]
         },
         {
+          "id": "2456",
+          "name": "Keegan Murray",
+          "positions": [
+            "PF",
+            "SF"
+          ],
+          "nba_team": "SAC",
+          "age": 26,
+          "storage": "active",
+          "injury_status": "DTD",
+          "current_slot": "BN",
+          "locked": null,
+          "mu": 18.46,
+          "sigma": 10.29,
+          "play_prob": 0.6,
+          "season_n": 17,
+          "season_avg": 15.67,
+          "season_best": 31.15,
+          "played_games": [],
+          "latest_final_fp": null,
+          "live_fp": null,
+          "remaining_games": [
+            {
+              "date_et": "2026-12-31",
+              "day_label": "Thu Dec 31",
+              "time_et": "6:00 PM ET",
+              "opp": "BKN",
+              "home": true,
+              "b2b": false,
+              "play_prob": 0.43
+            },
+            {
+              "date_et": "2027-01-02",
+              "day_label": "Sat Jan 2",
+              "time_et": "9:00 PM ET",
+              "opp": "PHX",
+              "home": false,
+              "b2b": false,
+              "play_prob": 0.43
+            },
+            {
+              "date_et": "2027-01-03",
+              "day_label": "Sun Jan 3",
+              "time_et": "8:00 PM ET",
+              "opp": "OKC",
+              "home": false,
+              "b2b": true,
+              "play_prob": 0.39
+            }
+          ],
+          "dp_ev_remaining": 15.62,
+          "lock_threshold_next": 12.07,
+          "dp_thresholds": [
+            12.07,
+            7.03,
+            0.0
+          ]
+        },
+        {
           "id": "1082",
           "name": "Draymond Green",
           "positions": [
@@ -10509,65 +10598,6 @@
           "dp_ev_remaining": 12.25,
           "lock_threshold_next": 12.25,
           "dp_thresholds": [
-            0.0
-          ]
-        },
-        {
-          "id": "2456",
-          "name": "Keegan Murray",
-          "positions": [
-            "PF",
-            "SF"
-          ],
-          "nba_team": "SAC",
-          "age": 26,
-          "storage": "active",
-          "injury_status": "Out",
-          "current_slot": "BN",
-          "locked": null,
-          "mu": 18.46,
-          "sigma": 10.29,
-          "play_prob": 0.63,
-          "season_n": 17,
-          "season_avg": 15.67,
-          "season_best": 31.15,
-          "played_games": [],
-          "latest_final_fp": null,
-          "live_fp": null,
-          "remaining_games": [
-            {
-              "date_et": "2026-12-31",
-              "day_label": "Thu Dec 31",
-              "time_et": "6:00 PM ET",
-              "opp": "BKN",
-              "home": true,
-              "b2b": false,
-              "play_prob": 0.0
-            },
-            {
-              "date_et": "2027-01-02",
-              "day_label": "Sat Jan 2",
-              "time_et": "9:00 PM ET",
-              "opp": "PHX",
-              "home": false,
-              "b2b": false,
-              "play_prob": 0.02
-            },
-            {
-              "date_et": "2027-01-03",
-              "day_label": "Sun Jan 3",
-              "time_et": "8:00 PM ET",
-              "opp": "OKC",
-              "home": false,
-              "b2b": true,
-              "play_prob": 0.04
-            }
-          ],
-          "dp_ev_remaining": 0.92,
-          "lock_threshold_next": 0.92,
-          "dp_thresholds": [
-            0.92,
-            0.62,
             0.0
           ]
         },
@@ -13430,7 +13460,13 @@
           "storage": "active",
           "injury_status": null,
           "current_slot": "SF",
-          "locked": null,
+          "locked": {
+            "pid": "2144",
+            "gid": "1393724070482149376",
+            "slot": 3,
+            "score": 32.35,
+            "date": "2026-12-29"
+          },
           "mu": 17.25,
           "sigma": 9.51,
           "play_prob": 0.82,
@@ -13615,7 +13651,7 @@
           "age": 31,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "G",
+          "current_slot": "BN",
           "locked": null,
           "mu": 22.18,
           "sigma": 11.58,
@@ -13680,7 +13716,7 @@
           "age": 24,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "BN",
+          "current_slot": "G",
           "locked": null,
           "mu": 19.27,
           "sigma": 12.09,
@@ -13968,7 +14004,7 @@
           "age": 22,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "C",
+          "current_slot": "BN",
           "locked": null,
           "mu": 13.77,
           "sigma": 9.88,
@@ -14022,7 +14058,7 @@
           "age": 20,
           "storage": "active",
           "injury_status": null,
-          "current_slot": "BN",
+          "current_slot": "C",
           "locked": null,
           "mu": 11.21,
           "sigma": 8.58,
@@ -15094,12 +15130,12 @@
           "nba_team": "DAL",
           "age": 34,
           "storage": "active",
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "current_slot": "BN",
           "locked": null,
           "mu": 29.44,
           "sigma": 11.03,
-          "play_prob": 0.69,
+          "play_prob": 0.67,
           "season_n": 20,
           "season_avg": 28.1,
           "season_best": 50.45,
@@ -15114,7 +15150,7 @@
               "opp": "HOU",
               "home": false,
               "b2b": false,
-              "play_prob": 0.14
+              "play_prob": 0.48
             },
             {
               "date_et": "2027-01-02",
@@ -15123,13 +15159,13 @@
               "opp": "ATL",
               "home": false,
               "b2b": true,
-              "play_prob": 0.35
+              "play_prob": 0.45
             }
           ],
-          "dp_ev_remaining": 12.86,
-          "lock_threshold_next": 10.24,
+          "dp_ev_remaining": 20.98,
+          "lock_threshold_next": 13.08,
           "dp_thresholds": [
-            10.24,
+            13.08,
             0.0
           ]
         },

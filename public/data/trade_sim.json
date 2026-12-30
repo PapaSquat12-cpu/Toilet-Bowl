@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-30T05:11:16-05:00",
+  "asof_et": "2026-12-30T10:51:38-05:00",
   "asof_date": "2026-12-30",
   "season_monday": "2026-10-19",
   "current_week": 11,
@@ -1443,8 +1443,12 @@
           "value": 4.0
         }
       ],
-      "current_locks_sum": 0,
-      "locked_ids": []
+      "current_locks_sum": 120.8,
+      "locked_ids": [
+        "1362",
+        "2181",
+        "4748"
+      ]
     },
     {
       "roster_id": 4,
@@ -1472,7 +1476,7 @@
           "nba_team": "DAL",
           "age": 20,
           "storage": "active",
-          "injury_status": null,
+          "injury_status": "DTD",
           "mu": 39.51,
           "sigma": 14.76,
           "mu_unc": 2.28,
@@ -1480,8 +1484,8 @@
           "inj": {
             "low": 0,
             "mode": 0,
-            "high": 0,
-            "kind": "no current Out tag"
+            "high": 6,
+            "kind": "day-to-day"
           },
           "dynasty_value": 47.94
         },
@@ -2702,16 +2706,16 @@
           "nba_team": "DAL",
           "age": 22,
           "storage": "active",
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "mu": 12.85,
           "sigma": 9.23,
           "mu_unc": 2.92,
           "play_prob": 0.3,
           "inj": {
-            "low": 1,
-            "mode": 2,
+            "low": 0,
+            "mode": 0,
             "high": 6,
-            "kind": "ESPN estimate / next opportunity"
+            "kind": "day-to-day"
           },
           "dynasty_value": 15.6
         },
@@ -2914,8 +2918,10 @@
           "value": 4.0
         }
       ],
-      "current_locks_sum": 35.05,
+      "current_locks_sum": 106.35,
       "locked_ids": [
+        "1444",
+        "2722",
         "4755"
       ]
     },
@@ -3629,16 +3635,16 @@
           "nba_team": "SAC",
           "age": 26,
           "storage": "active",
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "mu": 18.46,
           "sigma": 10.14,
           "mu_unc": 1.79,
-          "play_prob": 0.628,
+          "play_prob": 0.596,
           "inj": {
-            "low": 1,
-            "mode": 8,
-            "high": 22,
-            "kind": "reported minimum absence"
+            "low": 0,
+            "mode": 0,
+            "high": 6,
+            "kind": "day-to-day"
           },
           "dynasty_value": 19.79
         },
@@ -5379,9 +5385,10 @@
           "value": 4.0
         }
       ],
-      "current_locks_sum": 44.85,
+      "current_locks_sum": 77.2,
       "locked_ids": [
-        "1350"
+        "1350",
+        "2144"
       ]
     },
     {
@@ -5641,16 +5648,16 @@
           "nba_team": "DAL",
           "age": 34,
           "storage": "active",
-          "injury_status": "Out",
+          "injury_status": "DTD",
           "mu": 29.44,
           "sigma": 10.84,
           "mu_unc": 2.05,
-          "play_prob": 0.691,
+          "play_prob": 0.673,
           "inj": {
-            "low": 1,
-            "mode": 2,
+            "low": 0,
+            "mode": 0,
             "high": 6,
-            "kind": "ESPN estimate / next opportunity"
+            "kind": "day-to-day"
           },
           "dynasty_value": 21.95
         },
