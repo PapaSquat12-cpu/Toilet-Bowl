@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-29T16:59:08-05:00",
+  "asof_et": "2026-12-29T21:31:21-05:00",
   "players": {
     "2091": {
       "id": "2091",
@@ -61,20 +61,20 @@
       ],
       "nba": "CHA",
       "age": 24,
-      "inj_st": "GTD",
-      "mu": 20.05,
-      "sigma": 9.97,
-      "mu_unc": 1.56,
-      "pp": 0.823,
+      "inj_st": null,
+      "mu": 20.18,
+      "sigma": 9.96,
+      "mu_unc": 1.54,
+      "pp": 0.827,
       "iw": {
         "low": 0,
         "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "high": 0,
+        "kind": "no current Out tag"
       },
-      "dv": 22.67,
-      "sn": 25,
-      "sa": 21.27,
+      "dv": 22.79,
+      "sn": 26,
+      "sa": 21.43,
       "sb": 35.35
     },
     "1907": {
@@ -485,7 +485,7 @@
       ],
       "nba": "ATL",
       "age": 35,
-      "inj_st": "GTD",
+      "inj_st": null,
       "mu": 22.51,
       "sigma": 10.84,
       "mu_unc": 1.98,
@@ -493,8 +493,8 @@
       "iw": {
         "low": 0,
         "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "high": 0,
+        "kind": "no current Out tag"
       },
       "dv": 13.53,
       "sn": 14,
@@ -560,19 +560,19 @@
       "nba": "ORL",
       "age": 27,
       "inj_st": null,
-      "mu": 5.76,
-      "sigma": 8.78,
+      "mu": 5.89,
+      "sigma": 8.75,
       "mu_unc": 1.5,
-      "pp": 0.722,
+      "pp": 0.729,
       "iw": {
         "low": 0,
         "mode": 0,
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 6.73,
-      "sn": 24,
-      "sa": 4.77,
+      "dv": 6.85,
+      "sn": 25,
+      "sa": 5.01,
       "sb": 28.1
     },
     "1872": {
@@ -1250,7 +1250,7 @@
       ],
       "nba": "TOR",
       "age": 23,
-      "inj_st": null,
+      "inj_st": "DTD",
       "mu": 5.62,
       "sigma": 9.8,
       "mu_unc": 2.45,
@@ -1258,8 +1258,8 @@
       "iw": {
         "low": 0,
         "mode": 0,
-        "high": 0,
-        "kind": "no current Out tag"
+        "high": 6,
+        "kind": "day-to-day"
       },
       "dv": 8.09,
       "sn": 9,
@@ -1275,7 +1275,7 @@
       ],
       "nba": "NYK",
       "age": 29,
-      "inj_st": null,
+      "inj_st": "DTD",
       "mu": 14.13,
       "sigma": 8.81,
       "mu_unc": 1.5,
@@ -1283,8 +1283,8 @@
       "iw": {
         "low": 0,
         "mode": 0,
-        "high": 0,
-        "kind": "no current Out tag"
+        "high": 6,
+        "kind": "day-to-day"
       },
       "dv": 13.76,
       "sn": 28,
@@ -1326,19 +1326,19 @@
       "nba": "ORL",
       "age": 29,
       "inj_st": null,
-      "mu": 3.36,
+      "mu": 3.19,
       "sigma": 7.16,
       "mu_unc": 1.5,
-      "pp": 0.488,
+      "pp": 0.501,
       "iw": {
         "low": 0,
         "mode": 0,
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 2.56,
-      "sn": 16,
-      "sa": 2.89,
+      "dv": 2.39,
+      "sn": 17,
+      "sa": 2.66,
       "sb": 13.75
     },
     "4913": {
@@ -1350,7 +1350,7 @@
       ],
       "nba": "LAC",
       "age": 22,
-      "inj_st": "GTD",
+      "inj_st": null,
       "mu": 7.92,
       "sigma": 8.98,
       "mu_unc": 1.59,
@@ -1358,8 +1358,8 @@
       "iw": {
         "low": 0,
         "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "high": 0,
+        "kind": "no current Out tag"
       },
       "dv": 9.68,
       "sn": 25,
@@ -1449,19 +1449,19 @@
       "nba": "ORL",
       "age": 26,
       "inj_st": null,
-      "mu": 5.66,
-      "sigma": 7.93,
-      "mu_unc": 1.73,
-      "pp": 0.309,
+      "mu": 5.58,
+      "sigma": 7.85,
+      "mu_unc": 1.67,
+      "pp": 0.326,
       "iw": {
         "low": 0,
         "mode": 0,
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 6.4,
-      "sn": 9,
-      "sa": 3.71,
+      "dv": 6.3,
+      "sn": 10,
+      "sa": 3.73,
       "sb": 13.1
     },
     "4933": {
@@ -1973,16 +1973,16 @@
       ],
       "nba": "HOU",
       "age": 25,
-      "inj_st": "GTD",
+      "inj_st": "Out",
       "mu": 18.44,
       "sigma": 9.88,
       "mu_unc": 1.5,
       "pp": 0.948,
       "iw": {
         "low": 0,
-        "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "mode": 1,
+        "high": 5,
+        "kind": "ESPN estimate / next opportunity"
       },
       "dv": 19.68,
       "sn": 31,
@@ -2374,19 +2374,19 @@
       "nba": "ORL",
       "age": 25,
       "inj_st": null,
-      "mu": 16.68,
-      "sigma": 9.44,
+      "mu": 16.62,
+      "sigma": 9.41,
       "mu_unc": 1.5,
-      "pp": 0.934,
+      "pp": 0.935,
       "iw": {
         "low": 0,
         "mode": 0,
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 17.81,
-      "sn": 29,
-      "sa": 17.76,
+      "dv": 17.75,
+      "sn": 30,
+      "sa": 17.64,
       "sb": 38.4
     },
     "1846": {
@@ -2794,16 +2794,16 @@
       ],
       "nba": "GSW",
       "age": 33,
-      "inj_st": "DTD",
+      "inj_st": "Out",
       "mu": 37.34,
       "sigma": 13.75,
       "mu_unc": 2.1,
       "pp": 0.811,
       "iw": {
-        "low": 0,
-        "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "low": 3,
+        "mode": 4,
+        "high": 9,
+        "kind": "ESPN estimate / next opportunity"
       },
       "dv": 32.88,
       "sn": 27,
@@ -3166,19 +3166,19 @@
       "nba": "CHA",
       "age": 21,
       "inj_st": null,
-      "mu": 9.56,
+      "mu": 9.39,
       "sigma": 7.66,
       "mu_unc": 1.5,
-      "pp": 0.83,
+      "pp": 0.834,
       "iw": {
         "low": 0,
         "mode": 0,
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 12.24,
-      "sn": 27,
-      "sa": 9.29,
+      "dv": 12.07,
+      "sn": 28,
+      "sa": 9.04,
       "sb": 21.95
     },
     "1822": {
@@ -3318,19 +3318,19 @@
       "nba": "ORL",
       "age": 22,
       "inj_st": null,
-      "mu": 20.96,
-      "sigma": 11.39,
-      "mu_unc": 1.74,
-      "pp": 0.854,
+      "mu": 20.65,
+      "sigma": 11.4,
+      "mu_unc": 1.72,
+      "pp": 0.858,
       "iw": {
         "low": 0,
         "mode": 0,
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 24.53,
-      "sn": 27,
-      "sa": 21.74,
+      "dv": 24.22,
+      "sn": 28,
+      "sa": 21.23,
       "sb": 39.25
     },
     "2090": {
@@ -3540,7 +3540,7 @@
       ],
       "nba": "SAS",
       "age": 30,
-      "inj_st": "GTD",
+      "inj_st": null,
       "mu": 5.53,
       "sigma": 7.16,
       "mu_unc": 1.5,
@@ -3548,8 +3548,8 @@
       "iw": {
         "low": 0,
         "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "high": 0,
+        "kind": "no current Out tag"
       },
       "dv": 3.68,
       "sn": 25,
@@ -3589,7 +3589,7 @@
         "SG"
       ],
       "nba": "MIA",
-      "age": 28,
+      "age": 29,
       "inj_st": null,
       "mu": 8.41,
       "sigma": 8.87,
@@ -3601,7 +3601,7 @@
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 9.4,
+      "dv": 8.05,
       "sn": 16,
       "sa": 5.2,
       "sb": 28.7
@@ -3666,19 +3666,19 @@
       "nba": "CHA",
       "age": 24,
       "inj_st": null,
-      "mu": 8.89,
-      "sigma": 7.76,
+      "mu": 8.96,
+      "sigma": 7.73,
       "mu_unc": 1.5,
-      "pp": 0.964,
+      "pp": 0.965,
       "iw": {
         "low": 0,
         "mode": 0,
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 9.64,
-      "sn": 30,
-      "sa": 8.31,
+      "dv": 9.71,
+      "sn": 31,
+      "sa": 8.44,
       "sb": 27.0
     },
     "1535": {
@@ -4341,16 +4341,16 @@
       ],
       "nba": "GSW",
       "age": 28,
-      "inj_st": "DTD",
+      "inj_st": "Out",
       "mu": 16.59,
       "sigma": 10.3,
       "mu_unc": 1.69,
       "pp": 0.708,
       "iw": {
-        "low": 0,
-        "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "low": 3,
+        "mode": 4,
+        "high": 9,
+        "kind": "ESPN estimate / next opportunity"
       },
       "dv": 17.93,
       "sn": 24,
@@ -4943,19 +4943,19 @@
       "nba": "CHA",
       "age": 20,
       "inj_st": null,
-      "mu": 10.09,
-      "sigma": 9.34,
-      "mu_unc": 1.53,
-      "pp": 0.907,
+      "mu": 10.45,
+      "sigma": 9.37,
+      "mu_unc": 1.52,
+      "pp": 0.909,
       "iw": {
         "low": 0,
         "mode": 0,
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 12.64,
-      "sn": 30,
-      "sa": 9.51,
+      "dv": 13.01,
+      "sn": 31,
+      "sa": 9.86,
       "sb": 31.35
     },
     "4738": {
@@ -5094,19 +5094,19 @@
       "nba": "ORL",
       "age": 28,
       "inj_st": null,
-      "mu": 24.84,
-      "sigma": 11.31,
-      "mu_unc": 1.67,
-      "pp": 0.964,
+      "mu": 24.2,
+      "sigma": 11.55,
+      "mu_unc": 1.68,
+      "pp": 0.965,
       "iw": {
         "low": 0,
         "mode": 0,
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 26.44,
-      "sn": 30,
-      "sa": 24.04,
+      "dv": 25.86,
+      "sn": 31,
+      "sa": 23.12,
       "sb": 41.05
     },
     "1658": {
@@ -5365,19 +5365,19 @@
       "nba": "CHA",
       "age": 33,
       "inj_st": null,
-      "mu": 14.46,
-      "sigma": 9.63,
-      "mu_unc": 1.61,
-      "pp": 0.688,
+      "mu": 14.63,
+      "sigma": 9.6,
+      "mu_unc": 1.58,
+      "pp": 0.696,
       "iw": {
         "low": 0,
         "mode": 0,
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 8.08,
-      "sn": 20,
-      "sa": 12.96,
+      "dv": 8.25,
+      "sn": 21,
+      "sa": 13.34,
       "sb": 28.0
     },
     "1444": {
@@ -5440,19 +5440,19 @@
       "nba": "CHA",
       "age": 20,
       "inj_st": null,
-      "mu": 9.54,
-      "sigma": 9.0,
-      "mu_unc": 2.12,
-      "pp": 0.389,
+      "mu": 8.96,
+      "sigma": 8.9,
+      "mu_unc": 2.04,
+      "pp": 0.404,
       "iw": {
         "low": 0,
         "mode": 0,
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 12.87,
-      "sn": 11,
-      "sa": 9.25,
+      "dv": 12.28,
+      "sn": 12,
+      "sa": 8.67,
       "sb": 22.9
     },
     "2458": {
@@ -5688,7 +5688,7 @@
       ],
       "nba": "LAC",
       "age": 24,
-      "inj_st": "GTD",
+      "inj_st": null,
       "mu": 12.18,
       "sigma": 9.24,
       "mu_unc": 1.5,
@@ -5696,8 +5696,8 @@
       "iw": {
         "low": 0,
         "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "high": 0,
+        "kind": "no current Out tag"
       },
       "dv": 14.21,
       "sn": 26,
@@ -5810,7 +5810,7 @@
       ],
       "nba": "POR",
       "age": 22,
-      "inj_st": "GTD",
+      "inj_st": null,
       "mu": 24.37,
       "sigma": 10.89,
       "mu_unc": 1.57,
@@ -5818,8 +5818,8 @@
       "iw": {
         "low": 0,
         "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "high": 0,
+        "kind": "no current Out tag"
       },
       "dv": 28.72,
       "sn": 32,
@@ -5835,20 +5835,20 @@
       ],
       "nba": "CHA",
       "age": 27,
-      "inj_st": "GTD",
-      "mu": 23.4,
-      "sigma": 10.47,
-      "mu_unc": 1.54,
-      "pp": 0.96,
+      "inj_st": null,
+      "mu": 23.74,
+      "sigma": 10.52,
+      "mu_unc": 1.53,
+      "pp": 0.961,
       "iw": {
         "low": 0,
         "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "high": 0,
+        "kind": "no current Out tag"
       },
-      "dv": 25.69,
-      "sn": 30,
-      "sa": 24.43,
+      "dv": 26.05,
+      "sn": 31,
+      "sa": 24.91,
       "sb": 45.35
     },
     "2841": {
@@ -6061,19 +6061,19 @@
       "nba": "ORL",
       "age": 36,
       "inj_st": null,
-      "mu": 16.89,
-      "sigma": 13.04,
-      "mu_unc": 1.97,
-      "pp": 0.88,
+      "mu": 17.03,
+      "sigma": 12.99,
+      "mu_unc": 1.94,
+      "pp": 0.883,
       "iw": {
         "low": 0,
         "mode": 0,
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 7.91,
-      "sn": 28,
-      "sa": 11.3,
+      "dv": 8.04,
+      "sn": 29,
+      "sa": 11.71,
       "sb": 29.65
     },
     "1690": {
@@ -6231,16 +6231,16 @@
       ],
       "nba": "NYK",
       "age": 26,
-      "inj_st": "DTD",
+      "inj_st": "Out",
       "mu": 12.97,
       "sigma": 9.72,
       "mu_unc": 1.6,
       "pp": 0.681,
       "iw": {
         "low": 0,
-        "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "mode": 7,
+        "high": 42,
+        "kind": "Out; no usable return information"
       },
       "dv": 14.17,
       "sn": 21,
@@ -6380,7 +6380,7 @@
       ],
       "nba": "IND",
       "age": 32,
-      "inj_st": "GTD",
+      "inj_st": null,
       "mu": 29.84,
       "sigma": 10.72,
       "mu_unc": 1.58,
@@ -6388,8 +6388,8 @@
       "iw": {
         "low": 0,
         "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "high": 0,
+        "kind": "no current Out tag"
       },
       "dv": 27.69,
       "sn": 30,
@@ -6407,10 +6407,10 @@
       "nba": "CHA",
       "age": 24,
       "inj_st": null,
-      "mu": 24.34,
-      "sigma": 11.57,
-      "mu_unc": 1.72,
-      "pp": 0.908,
+      "mu": 24.35,
+      "sigma": 11.52,
+      "mu_unc": 1.7,
+      "pp": 0.91,
       "iw": {
         "low": 0,
         "mode": 0,
@@ -6418,8 +6418,8 @@
         "kind": "no current Out tag"
       },
       "dv": 26.45,
-      "sn": 29,
-      "sa": 23.72,
+      "sn": 30,
+      "sa": 23.74,
       "sb": 51.65
     },
     "1759": {
@@ -6480,7 +6480,7 @@
       ],
       "nba": "CHI",
       "age": 29,
-      "inj_st": "GTD",
+      "inj_st": null,
       "mu": 9.61,
       "sigma": 11.07,
       "mu_unc": 1.93,
@@ -6488,8 +6488,8 @@
       "iw": {
         "low": 0,
         "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "high": 0,
+        "kind": "no current Out tag"
       },
       "dv": 10.68,
       "sn": 19,
@@ -6553,16 +6553,16 @@
       ],
       "nba": "LAC",
       "age": 26,
-      "inj_st": "GTD",
+      "inj_st": "Out",
       "mu": 22.49,
       "sigma": 9.65,
       "mu_unc": 1.5,
       "pp": 0.841,
       "iw": {
-        "low": 0,
-        "mode": 0,
+        "low": 1,
+        "mode": 2,
         "high": 6,
-        "kind": "day-to-day"
+        "kind": "ESPN estimate / next opportunity"
       },
       "dv": 23.67,
       "sn": 28,
@@ -6777,16 +6777,16 @@
       ],
       "nba": "UTA",
       "age": 32,
-      "inj_st": "DTD",
+      "inj_st": "Out",
       "mu": 20.26,
       "sigma": 10.63,
       "mu_unc": 2.01,
       "pp": 0.445,
       "iw": {
-        "low": 0,
-        "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "low": 2,
+        "mode": 3,
+        "high": 7,
+        "kind": "ESPN estimate / next opportunity"
       },
       "dv": 18.07,
       "sn": 12,
@@ -7326,19 +7326,19 @@
       "nba": "ORL",
       "age": 27,
       "inj_st": null,
-      "mu": 20.42,
-      "sigma": 8.53,
+      "mu": 20.18,
+      "sigma": 8.54,
       "mu_unc": 1.5,
-      "pp": 0.962,
+      "pp": 0.963,
       "iw": {
         "low": 0,
         "mode": 0,
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 22.22,
-      "sn": 30,
-      "sa": 21.02,
+      "dv": 21.98,
+      "sn": 31,
+      "sa": 20.63,
       "sb": 39.05
     },
     "4775": {
@@ -7448,16 +7448,16 @@
       ],
       "nba": "GSW",
       "age": 38,
-      "inj_st": "DTD",
+      "inj_st": "Out",
       "mu": 34.42,
       "sigma": 13.99,
       "mu_unc": 2.37,
       "pp": 0.616,
       "iw": {
-        "low": 0,
-        "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "low": 3,
+        "mode": 4,
+        "high": 9,
+        "kind": "ESPN estimate / next opportunity"
       },
       "dv": 21.87,
       "sn": 19,
@@ -7473,19 +7473,19 @@
       "nba": "CHA",
       "age": 24,
       "inj_st": null,
-      "mu": 12.55,
-      "sigma": 7.96,
+      "mu": 12.46,
+      "sigma": 7.94,
       "mu_unc": 1.5,
-      "pp": 0.942,
+      "pp": 0.944,
       "iw": {
         "low": 0,
         "mode": 0,
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 14.25,
-      "sn": 30,
-      "sa": 11.79,
+      "dv": 14.16,
+      "sn": 31,
+      "sa": 11.69,
       "sb": 29.55
     },
     "2416": {
@@ -7795,16 +7795,16 @@
       ],
       "nba": "MEM",
       "age": 26,
-      "inj_st": "GTD",
+      "inj_st": "Out",
       "mu": 10.33,
       "sigma": 8.98,
       "mu_unc": 1.5,
       "pp": 0.827,
       "iw": {
         "low": 0,
-        "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "mode": 7,
+        "high": 42,
+        "kind": "Out; no usable return information"
       },
       "dv": 11.34,
       "sn": 29,
@@ -7971,7 +7971,7 @@
       ],
       "nba": "UTA",
       "age": 28,
-      "inj_st": "DTD",
+      "inj_st": null,
       "mu": 7.18,
       "sigma": 8.07,
       "mu_unc": 1.5,
@@ -7979,8 +7979,8 @@
       "iw": {
         "low": 0,
         "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "high": 0,
+        "kind": "no current Out tag"
       },
       "dv": 7.96,
       "sn": 32,
@@ -8220,7 +8220,7 @@
       ],
       "nba": "ATL",
       "age": 27,
-      "inj_st": "GTD",
+      "inj_st": null,
       "mu": 12.84,
       "sigma": 8.71,
       "mu_unc": 1.5,
@@ -8228,8 +8228,8 @@
       "iw": {
         "low": 0,
         "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "high": 0,
+        "kind": "no current Out tag"
       },
       "dv": 13.78,
       "sn": 23,
@@ -8717,19 +8717,19 @@
       "nba": "ORL",
       "age": 25,
       "inj_st": null,
-      "mu": 20.56,
-      "sigma": 11.14,
-      "mu_unc": 1.78,
-      "pp": 0.736,
+      "mu": 20.39,
+      "sigma": 11.11,
+      "mu_unc": 1.76,
+      "pp": 0.743,
       "iw": {
         "low": 0,
         "mode": 0,
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 22.11,
-      "sn": 23,
-      "sa": 19.83,
+      "dv": 21.93,
+      "sn": 24,
+      "sa": 19.58,
       "sb": 57.0
     },
     "1841": {
@@ -8745,7 +8745,7 @@
       "mu": 11.29,
       "sigma": 9.07,
       "mu_unc": 1.51,
-      "pp": 0.705,
+      "pp": 0.688,
       "iw": {
         "low": 0,
         "mode": 0,
@@ -9415,19 +9415,19 @@
       "nba": "CHA",
       "age": 31,
       "inj_st": null,
-      "mu": 19.4,
-      "sigma": 10.65,
-      "mu_unc": 1.64,
-      "pp": 0.8,
+      "mu": 19.3,
+      "sigma": 10.61,
+      "mu_unc": 1.62,
+      "pp": 0.805,
       "iw": {
         "low": 0,
         "mode": 0,
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 17.38,
-      "sn": 26,
-      "sa": 18.51,
+      "dv": 17.27,
+      "sn": 27,
+      "sa": 18.39,
       "sb": 35.8
     },
     "2268": {
@@ -9686,7 +9686,7 @@
       ],
       "nba": "IND",
       "age": 23,
-      "inj_st": "GTD",
+      "inj_st": null,
       "mu": 11.78,
       "sigma": 9.84,
       "mu_unc": 1.56,
@@ -9694,8 +9694,8 @@
       "iw": {
         "low": 0,
         "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "high": 0,
+        "kind": "no current Out tag"
       },
       "dv": 13.4,
       "sn": 24,
@@ -9762,19 +9762,19 @@
       "nba": "CHA",
       "age": 28,
       "inj_st": null,
-      "mu": 11.49,
-      "sigma": 8.0,
+      "mu": 11.26,
+      "sigma": 8.02,
       "mu_unc": 1.5,
-      "pp": 0.599,
+      "pp": 0.609,
       "iw": {
         "low": 0,
         "mode": 0,
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 12.26,
-      "sn": 18,
-      "sa": 10.07,
+      "dv": 12.03,
+      "sn": 19,
+      "sa": 9.72,
       "sb": 22.35
     },
     "2597": {
@@ -9885,7 +9885,7 @@
       ],
       "nba": "GSW",
       "age": 40,
-      "inj_st": "DTD",
+      "inj_st": null,
       "mu": 12.79,
       "sigma": 9.79,
       "mu_unc": 1.5,
@@ -9893,8 +9893,8 @@
       "iw": {
         "low": 0,
         "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "high": 0,
+        "kind": "no current Out tag"
       },
       "dv": 1.0,
       "sn": 28,
@@ -10733,7 +10733,7 @@
       ],
       "nba": "SAS",
       "age": 22,
-      "inj_st": "GTD",
+      "inj_st": null,
       "mu": 48.23,
       "sigma": 14.27,
       "mu_unc": 2.08,
@@ -10741,8 +10741,8 @@
       "iw": {
         "low": 0,
         "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "high": 0,
+        "kind": "no current Out tag"
       },
       "dv": 54.91,
       "sn": 31,
@@ -10912,7 +10912,7 @@
       "mu": 12.44,
       "sigma": 8.68,
       "mu_unc": 1.5,
-      "pp": 0.803,
+      "pp": 0.783,
       "iw": {
         "low": 275,
         "mode": 276,
@@ -11012,7 +11012,7 @@
       "mu": 20.56,
       "sigma": 11.96,
       "mu_unc": 1.97,
-      "pp": 0.67,
+      "pp": 0.653,
       "iw": {
         "low": 14,
         "mode": 21,
@@ -12603,19 +12603,19 @@
       "nba": "ORL",
       "age": 31,
       "inj_st": null,
-      "mu": 7.65,
-      "sigma": 8.09,
+      "mu": 7.51,
+      "sigma": 8.08,
       "mu_unc": 1.5,
-      "pp": 0.779,
+      "pp": 0.784,
       "iw": {
         "low": 0,
         "mode": 0,
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 4.99,
-      "sn": 25,
-      "sa": 6.76,
+      "dv": 4.84,
+      "sn": 26,
+      "sa": 6.58,
       "sb": 26.65
     },
     "2505": {
@@ -13199,7 +13199,7 @@
       ],
       "nba": "CHI",
       "age": 27,
-      "inj_st": "GTD",
+      "inj_st": null,
       "mu": 17.82,
       "sigma": 9.71,
       "mu_unc": 1.6,
@@ -13207,8 +13207,8 @@
       "iw": {
         "low": 0,
         "mode": 0,
-        "high": 6,
-        "kind": "day-to-day"
+        "high": 0,
+        "kind": "no current Out tag"
       },
       "dv": 19.92,
       "sn": 21,
@@ -13523,19 +13523,19 @@
       "nba": "ORL",
       "age": 21,
       "inj_st": null,
-      "mu": 6.73,
-      "sigma": 7.36,
+      "mu": 6.54,
+      "sigma": 7.35,
       "mu_unc": 1.5,
-      "pp": 0.627,
+      "pp": 0.637,
       "iw": {
         "low": 0,
         "mode": 0,
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 8.43,
-      "sn": 19,
-      "sa": 7.14,
+      "dv": 8.24,
+      "sn": 20,
+      "sa": 6.83,
       "sb": 19.2
     },
     "2730": {
@@ -13671,19 +13671,19 @@
       "nba": "CHA",
       "age": 21,
       "inj_st": null,
-      "mu": 4.68,
+      "mu": 4.48,
       "sigma": 7.16,
       "mu_unc": 1.5,
-      "pp": 0.389,
+      "pp": 0.404,
       "iw": {
         "low": 0,
         "mode": 0,
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 6.33,
-      "sn": 11,
-      "sa": 2.63,
+      "dv": 6.13,
+      "sn": 12,
+      "sa": 2.4,
       "sb": 11.25
     },
     "4812": {
@@ -13847,19 +13847,19 @@
       "nba": "ORL",
       "age": 26,
       "inj_st": null,
-      "mu": 21.3,
-      "sigma": 13.86,
-      "mu_unc": 2.62,
-      "pp": 0.468,
+      "mu": 21.36,
+      "sigma": 13.77,
+      "mu_unc": 2.56,
+      "pp": 0.481,
       "iw": {
         "low": 0,
         "mode": 0,
         "high": 0,
         "kind": "no current Out tag"
       },
-      "dv": 23.5,
-      "sn": 12,
-      "sa": 14.8,
+      "dv": 23.55,
+      "sn": 13,
+      "sa": 15.45,
       "sb": 41.85
     },
     "1987": {
