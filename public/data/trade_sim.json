@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-31T04:41:43-05:00",
+  "asof_et": "2026-12-31T11:03:21-05:00",
   "asof_date": "2026-12-31",
   "season_monday": "2026-10-19",
   "current_week": 11,
@@ -328,7 +328,7 @@
           ],
           "nba_team": "MIL",
           "age": 24,
-          "storage": "active",
+          "storage": "reserve",
           "injury_status": "Out",
           "mu": 19.16,
           "sigma": 11.81,
@@ -341,6 +341,29 @@
             "kind": "ESPN estimate / next opportunity"
           },
           "dynasty_value": 21.36
+        },
+        {
+          "id": "2711",
+          "name": "Tristan da Silva",
+          "positions": [
+            "PF",
+            "SF"
+          ],
+          "nba_team": "ORL",
+          "age": 25,
+          "storage": "active",
+          "injury_status": null,
+          "mu": 16.62,
+          "sigma": 9.29,
+          "mu_unc": 1.5,
+          "play_prob": 0.935,
+          "inj": {
+            "low": 0,
+            "mode": 0,
+            "high": 0,
+            "kind": "no current Out tag"
+          },
+          "dynasty_value": 17.75
         },
         {
           "id": "2581",
@@ -2925,10 +2948,11 @@
           "value": 4.0
         }
       ],
-      "current_locks_sum": 106.35,
+      "current_locks_sum": 136.2,
       "locked_ids": [
         "1444",
         "2722",
+        "4751",
         "4755"
       ]
     },
@@ -3426,9 +3450,10 @@
           "value": 4.0
         }
       ],
-      "current_locks_sum": 37.6,
+      "current_locks_sum": 72.9,
       "locked_ids": [
-        "1713"
+        "1713",
+        "2445"
       ]
     },
     {
@@ -4932,7 +4957,7 @@
           ],
           "nba_team": "OKC",
           "age": 24,
-          "storage": "reserve",
+          "storage": "active",
           "injury_status": "Out",
           "mu": 27.46,
           "sigma": 10.67,
@@ -5186,7 +5211,7 @@
           ],
           "nba_team": "DET",
           "age": 29,
-          "storage": "active",
+          "storage": "reserve",
           "injury_status": "Out",
           "mu": 17.41,
           "sigma": 10.13,
